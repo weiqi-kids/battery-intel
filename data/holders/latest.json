@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:42:46.899894+00:00",
+  "updated_at": "2026-11-29T16:49:27.237566+00:00",
   "companies": {
     "panasonic": {
       "name": "Panasonic",
@@ -214,19 +214,6 @@
           "shares": 6000,
           "pct_held": 0.0,
           "value": 354000
-        }
-      ]
-    },
-    "umicore": {
-      "name": "Umicore",
-      "short_name": "優美科",
-      "ticker": "UMI.BR",
-      "holders": [
-        {
-          "holder": "Pacer Advisors, Inc.",
-          "shares": 1222,
-          "pct_held": 0.0,
-          "value": 20126
         }
       ]
     },

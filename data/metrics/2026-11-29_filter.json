@@ -1,0 +1,16 @@
+{
+  "total_raw": 414,
+  "dup_title": 267,
+  "no_date": 0,
+  "too_old": 77,
+  "gate1_fail": 27,
+  "gate2_fail": 18,
+  "passed": 25,
+  "gate2_samples": [
+    "Samsung SDI Wins Majority of 2 Trillion Won ESS Tender - THE ELEC, Korea Electronics Industry Media",
+    "Samsung SDI, SK On win lion’s share of S.Korea’s record-volume third ESS tender - KED Global",
+    "SK On Marks Third Year of 'Mutual Growth Through Music' in Hungary - 파이낸셜뉴스",
+    "First Sentier Group Lifts Voting Power in Pilbara Minerals to 9.82% with 316.9 Million Shares - Kalk",
+    "Pilbara Minerals Subject to State Street Substantial Holder Notice Disclosing 14.06% Voting Power as"
+  ]
+}
