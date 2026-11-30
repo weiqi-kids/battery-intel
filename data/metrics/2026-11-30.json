@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-30",
+  "total_events": 51,
+  "by_company": {
+    "catl": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "lg_energy": {
+      "count": 3,
+      "sentiment_avg": -0.17
+    },
+    "samsung_sdi": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "eve": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "rivian": {
+      "count": 6,
+      "sentiment_avg": -0.08
+    },
+    "volkswagen": {
+      "count": 3,
+      "sentiment_avg": -0.17
+    },
+    "tesla": {
+      "count": 6,
+      "sentiment_avg": 0.08
+    },
+    "nio": {
+      "count": 4,
+      "sentiment_avg": 0.12
+    },
+    "byd": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 43,
+      "sentiment_avg": 0.0
+    },
+    "cathode_material": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "recycling": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

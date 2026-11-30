@@ -1,0 +1,235 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:57:58.208441Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_energy-2026-11-30-006",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Hana Securities: ESS Fears Overdone — South Korean Battery Giants LG Energy Solution, Samsung SDI Seen Rising 40%+ - BigGo Finance",
+      "companies": [
+        "lg_energy",
+        "samsung_sdi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YlM0ak96eTJrMDhoZEJTVmFWZjF1Znc2R3FTdElwZEZKM3M3NFRWWUlKYnprOEVBT0FpTGdGQWgwZGx2VlAxdEVpUF9aR21BNGpIY1ZLLXE3VnNuWUI0VGk2akFPNjRna2p2MjVBOEoxWTl2cUE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rivian-2026-11-30-010",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Rivian, Volkswagen JV snap up more Palo Alto offices as first joint tech product launch looms - The Real Deal",
+      "companies": [
+        "rivian",
+        "volkswagen"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVZFNWJyV3dTaThPM3NacDd6MW51Rk5mamFUY3lJSlowQWg3VWJOY1lucmhaZzNSTVVaZmYxS1Z5QTEyaFNpeVdsN2h1Xzh4c292RTd5YTVLQy1uVUdydHFLY21iTUFGVTdqNHZ6dDJYb2FUeDFNSmE5bHVqVnBQdGdaMDlTcjlES3d2cHVWRWlHTk5HSWlCSjdVMnRseVJYSFN4SmJOa1U?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rivian-2026-11-30-014",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Rivian recalls 1,619 R1S, R1T and R2 EVs over incorrect tire labels - Drive Tesla Canada",
+      "companies": [
+        "rivian",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KOFZ5dlNhakFoNFNWOGlGeE1iaW04SG0xWENYdlFKS2dYTE1XMjZteGl5VVhUUE5ndFg5U3J4cXZreFo4OFlFM1JRcUJXa0NBbG1QcWhzN1BVa1RyZDVWQ2JYZkg5d1ZneXRzeUpBaUlZVG9pMEZxSw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "catl-2026-11-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Analysts unpack CATL’s rise; Ford hunts Fathom EV flaws - Automotive News",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0VGVGp0TDAzVF9SOTMwZXkxbHExT0xOY1Mxb2NXTWlYTlFaU3gwZmpEbnJmOWFDRGFrelFvRjhtQzI0ZHVhaHAtQmdnazlOUUV6eUVkTU9uTmlYMFBISjRPT3Z5SmE1Mm5uOGtrV3RzTTFValNEVTJHQVM5NzdnNkFPN3QwSGlBenJNNnQwYVFPWFVIb0dWRVpHQzBXZjhBb3BZY1dXRlVqY0E?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "catl-2026-11-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Beijing Hyundai and CATL Sign Battery-Swapping Agreement for IONIQ M - Shanghai Metals Market",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUVZVWtVeUhFLTRleWRmdlRJdUVsRF8tdENwcWpYOVg1cUI4dmllQ3dzbHJERzlSQ25xN3I5RG9JcklSTS1SbHN2cEhrUVNNa3F5ZG1CMlh0SXZvekQzQkJKZlBNaXQ5WUp0TDV1YUZUenhZR0ZoTlA1WEhxTzBmWUxVaDRYZWloMlNzWDhxNkdfMURocFlJSDI2WGxrVm4zRFlJaTJuN05FLXpReFFtNHVUbTFESE5nRF9jWmNPTlFOUEJKd0YyOE9QSXowWjB2eHAyWFhPc3YzMXc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 43,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "recycling": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 51,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 47,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "rivian",
+        "count": 6
+      },
+      {
+        "id": "tesla",
+        "count": 6
+      },
+      {
+        "id": "nio",
+        "count": 4
+      },
+      {
+        "id": "catl",
+        "count": 3
+      },
+      {
+        "id": "lg_energy",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 43
+      },
+      {
+        "id": "cathode_material",
+        "count": 1
+      },
+      {
+        "id": "recycling",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 416,
+    "dup_title": 240,
+    "too_old": 67,
+    "gate1_blocked": 23,
+    "gate2_blocked": 23,
+    "passed": 63,
+    "pass_rate": "35.8%",
+    "gate2_block_rate": "13.1%",
+    "gate2_samples": [
+      "Beijing Enterprises Holdings, CATL Sign Strategic Cooperation Agreement - Gasgoo",
+      "Samsung SDI Wins Majority of 2 Trillion Won ESS Tender - THE ELEC, Korea Electronics Industry Media",
+      "SK On Holds Music Festival in Hungary for Third Year - THE ELEC, Korea Electronics Industry Media",
+      "Samsung SDI, SK On win lion’s share of S.Korea’s record-volume third ESS tender - KED Global",
+      "Mitsubishi UFJ Financial Group Changes Substantial Holding in Pilbara Minerals to 9.79% as at 25 Nov"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 51 則事件，焦點為Rivian、特斯拉、蔚來相關動態：「Hana Securities: ESS Fears Overdone — South Korean Batter...」。主要關注主題為電池產業通用、正極材料、電池回收，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Hana Securities: ESS Fears Overdone — South Korean Battery Giants LG Energy S...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Rivian, Volkswagen JV snap up more Palo Alto offices as first joint tech prod...（電池產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
