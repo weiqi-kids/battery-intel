@@ -1,0 +1,16 @@
+{
+  "total_raw": 411,
+  "dup_title": 179,
+  "no_date": 0,
+  "too_old": 72,
+  "gate1_fail": 27,
+  "gate2_fail": 17,
+  "passed": 116,
+  "gate2_samples": [
+    "NIO Reports November Deliveries of 34,323 Vehicles as Year-to-Date Volumes Increase 32.7% - Yahoo Fi",
+    "BYD vs. NIO: Which Chinese Automaker Stock Is a Better Buy for 2027? - The Motley Fool",
+    "NIO Showcases Its Latest Innovative Technologies at NIO IN 2026 - NIO - Home",
+    "Nio’s Solid Quarter Came With A Softer Q4 View - Finimize",
+    "Volkswagen of America Faces Crunch Time with New Models on the Horizon - Car and Driver"
+  ]
+}

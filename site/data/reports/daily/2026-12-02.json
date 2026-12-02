@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:32:57.471604Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "byd-2026-12-02-001",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6% - CnEVPost",
+      "companies": [
+        "byd",
+        "catl"
+      ],
+      "related": {
+        "customers": [
+          "byd"
+        ],
+        "suppliers": [
+          "catl"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlFOYkNaZVRmMDVsNTlhaWw3bVRnY2FZNWdsSUVoYjVOQXJ2SXBkaTNlaGl0NlZvWGVmZ2JBbHRCZGpqendWSWFtZ1BsTXByRGIxQmlLNkpMRHN5UGRENFFsZk41VEhUVXd4UzBvM2JFX0NvdU52VkJtdGtRUmZxUXB3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "byd-2026-12-02-011",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "companies": [
+        "byd",
+        "catl"
+      ],
+      "related": {
+        "customers": [
+          "byd"
+        ],
+        "suppliers": [
+          "catl"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/"
+    },
+    {
+      "rank": 3,
+      "event_id": "catl-2026-12-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SGMW’s Huajing joins CATL’s EV battery swap ecosystem, first model due in Q2 2027 - CarNewsChina.com",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUzZ2Rk1mZm9kYzcxM0pJVnNwWEs5YVpZMC16amJxZTRQM3drYVBGSWNtaFJOaEtyQTkzSnN1M1ZhZDdfdmY1RG50d0gwSmE4b21SR2Y1RmlCa1k4OW1aSVlLeE91UktxTEJrNTNfcXJzeS1tOUFwdHQzN1FGUFgtUjhqc3FGRmZQQ0dDODV2dmRlMmhpVWducnZNcXNzbmczWGoyS3gyekdiMm92UURVSmdGVVFyZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "catl-2026-12-02-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem - CnEVPost",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeFZEcTR0enZJSlE2VkwzZHNxSTRZOXM2eDVxSjNTc2dGbVBYNnl5ekQydGNSMk1TdVRralJsU3hWWmw0NUczUnN6WU56aEhOajZkVXRRc0ZQcWRsdWt6dHZMNkE5TFpiS001SXBWQ180X2RxN21mdkVqcm9uR2tFNmlqWmduRGlnbWp1ZzU3RDZJR0drV0d2eHJKNF84eTg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "samsung_sdi-2026-12-02-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung SDI reports 18-fold increase in sodium battery life - mkbn.mk.co.kr",
+      "companies": [
+        "samsung_sdi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRc19TOG9nX3NyU190b25rcDVOTnZFcWJFM3l2d0RDQU5Cc1g0SzA4V1h2X2JVWVRHSFhXS2VGd2lhcDZIbEN2d0RKNVU3Y0JkWE5Jbmxn?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 17,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "byd",
+      "to": "catl",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 14,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "catl",
+        "count": 5
+      },
+      {
+        "id": "byd",
+        "count": 3
+      },
+      {
+        "id": "nio",
+        "count": 2
+      },
+      {
+        "id": "samsung_sdi",
+        "count": 1
+      },
+      {
+        "id": "rivian",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 17
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 411,
+    "dup_title": 179,
+    "too_old": 72,
+    "gate1_blocked": 27,
+    "gate2_blocked": 17,
+    "passed": 116,
+    "pass_rate": "50.0%",
+    "gate2_block_rate": "7.3%",
+    "gate2_samples": [
+      "NIO Reports November Deliveries of 34,323 Vehicles as Year-to-Date Volumes Increase 32.7% - Yahoo Fi",
+      "BYD vs. NIO: Which Chinese Automaker Stock Is a Better Buy for 2027? - The Motley Fool",
+      "NIO Showcases Its Latest Innovative Technologies at NIO IN 2026 - NIO - Home",
+      "Nio’s Solid Quarter Came With A Softer Q4 View - Finimize",
+      "Volkswagen of America Faces Crunch Time with New Models on the Horizon - Car and Driver"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為寧德時代、比亞迪、蔚來相關動態：「Global EV battery market share in January-October 2026: C...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%（電池產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
