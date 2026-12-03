@@ -1,0 +1,16 @@
+{
+  "total_raw": 410,
+  "dup_title": 184,
+  "no_date": 0,
+  "too_old": 84,
+  "gate1_fail": 28,
+  "gate2_fail": 14,
+  "passed": 100,
+  "gate2_samples": [
+    "Samsung SDI Ships First U.S.-Made SBB 2.0 - Businesskorea",
+    "Mitsubishi UFJ Financial Group Changes Substantial Holding in Pilbara Minerals to 9.79% as at 25 Nov",
+    "First Sentier Group Lifts Voting Power in Pilbara Minerals to 9.82% with 316.9 Million Shares - Kalk",
+    "Rivian R2 Is Edmunds Top Rated Electric SUV for 2027 - Edmunds",
+    "Rivian’s Toughest Rivals May Be Closing The Gap On Price, But Not On Adventure - CarBuzz"
+  ]
+}
