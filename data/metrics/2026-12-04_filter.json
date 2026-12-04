@@ -1,0 +1,16 @@
+{
+  "total_raw": 411,
+  "dup_title": 184,
+  "no_date": 0,
+  "too_old": 81,
+  "gate1_fail": 28,
+  "gate2_fail": 28,
+  "passed": 90,
+  "gate2_samples": [
+    "SK On Holds Music Festival in Hungary for Third Year - THE ELEC, Korea Electronics Industry Media",
+    "UBS Group AG Ceases to Be Substantial Holder in Pilbara Minerals on 2 December 2026 - Kalkine",
+    "Mitsubishi UFJ Financial Group Changes Substantial Holding in Pilbara Minerals to 9.79% as at 25 Nov",
+    "First Sentier Group Lifts Voting Power in Pilbara Minerals to 9.82% with 316.9 Million Shares - Kalk",
+    "The 2027 Rivian R2 Borrows From the Past To Blaze a Trail Into the Future - Road & Track"
+  ]
+}

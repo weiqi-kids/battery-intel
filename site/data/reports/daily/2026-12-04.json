@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:43:46.716409Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "panasonic-2026-12-04-007",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Panasonic Sues China’s EVE Energy in U.S. Over Battery Patents - Caixin Global",
+      "companies": [
+        "panasonic",
+        "eve"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkJ3SGZKU0Rnc3pIc0ZHaHBGVDMtTGVrTFZYWTJzYVAyM2hLdjFzbUNpNTNJM2N5MFl6SDA0NzlJWHJMMjEzUENzNURKVlhsSVdCRDNSUlQ3N0hmTmNLRFIzM0piLWVBbFdKdzg4LVc3Mm1HYk1ZUmE5Uy1vbkpBRTc3RFV6QW1nZnNCVE5NeXpldEJEM3lUWXNNTUU4ZDduZVBtelpsb29xNUUwLTdIbEJ5LWg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "panasonic-2026-12-04-008",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Panasonic Energy Sues EVE Energy for Parent Infringement in US - marketscreener.com",
+      "companies": [
+        "panasonic",
+        "eve"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMU1uT01sMmFzTVhKYXZ4T1RzT2taM0F1a2RmZjNMNUNoRGs5OThoM2Vna2hKZDJCUmNLejc0NG8tMjhOWkhWMlVzTGtIS3ZTU0xCc3p3Vi1TMklGYjA5LTM0SFItZHZDTkpGLU05WnJVR3BuSTVkVEhyMThnYXhjajZZTGFMZmFzeGtONV9IMmpWTEhZYnRNZHE3aHNEWnRTZkdHRHd4ZHZXSXJKTEw0SnA0N1NjUQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "panasonic-2026-12-04-009",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Eve Energy Vows Defense Against Panasonic Patent Suit in US - News and Statistics - IndexBox",
+      "companies": [
+        "panasonic",
+        "eve"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGtJUjlzOFFYUU1WLUE3MmFLUzllLVpMakxTNkxlTTN1a2ptVm03Wk5XcElROFQ2eXpPUE1ZSFFObUhoYjcwM09zU214WHBWbWdZVEV3cGI2S0x6ZnFTejJpcFBWMHdfTi0zX2EzQnYzMDRFT0dsRndJQjRaYUtHVDBkMkduR2luN0ZBbDB5Zi1zV0N1Qk1WZ0VBQXpRckNVcnlWdGZwd1lfQUVXZVE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rivian-2026-12-04-013",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Tesla, Rivian U.S. Sales Climb in November as Lucid Slips, MI Says - Electric Vehicles",
+      "companies": [
+        "rivian",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0tDYjBBZXdZRFd5dWFvMlo0aHd1dndNWkRKN29YZGwxRUVaOHpkS202VlpUeEJVZE1IMS11cmlDbGlZMzJBUlVVX3ZpdEJMZkNtT1NoVWtHdTZxYXg2M1lqSWszWWRvUm1zSGdUS1JTNkNCNnk4bnhWcDBkNTNhMDlOUm51aTNlcWNxeUtTUF8tN2pxYWRlblhxZkh1Zm9Wa3c?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-04-043",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "November irradiance rises in northern Europe as storms cloud the south",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 41,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "eve",
+      "to": "panasonic",
+      "relation": "co_mention",
+      "co_mention_count": 3,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 43,
+    "sentiment_distribution": {
+      "positive": 7,
+      "neutral": 33,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "tesla",
+        "count": 6
+      },
+      {
+        "id": "eve",
+        "count": 4
+      },
+      {
+        "id": "samsung_sdi",
+        "count": 3
+      },
+      {
+        "id": "panasonic",
+        "count": 3
+      },
+      {
+        "id": "rivian",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 41
+      },
+      {
+        "id": "cathode_material",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 411,
+    "dup_title": 184,
+    "too_old": 81,
+    "gate1_blocked": 28,
+    "gate2_blocked": 28,
+    "passed": 90,
+    "pass_rate": "39.6%",
+    "gate2_block_rate": "12.3%",
+    "gate2_samples": [
+      "SK On Holds Music Festival in Hungary for Third Year - THE ELEC, Korea Electronics Industry Media",
+      "UBS Group AG Ceases to Be Substantial Holder in Pilbara Minerals on 2 December 2026 - Kalkine",
+      "Mitsubishi UFJ Financial Group Changes Substantial Holding in Pilbara Minerals to 9.79% as at 25 Nov",
+      "First Sentier Group Lifts Voting Power in Pilbara Minerals to 9.82% with 316.9 Million Shares - Kalk",
+      "The 2027 Rivian R2 Borrows From the Past To Blaze a Trail Into the Future - Road & Track"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 43 則事件，焦點為特斯拉、億緯鋰能、三星SDI相關動態：「Panasonic Sues China’s EVE Energy in U.S. Over Battery Pa...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Panasonic Sues China’s EVE Energy in U.S. Over Battery Patents - Caixin Global（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Panasonic Energy Sues EVE Energy for Parent Infringement in US - marketscreen...（電池產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

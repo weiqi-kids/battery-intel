@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-04",
+  "date_range": {
+    "start": "2026-11-28",
+    "end": "2026-12-04"
+  },
+  "generated_at": "2026-12-04T16:43:46.811772Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "catl-2026-12-01-002",
+      "date": "2026-12-01",
+      "title": "Nio Sets 2027 for First Geely Swap Car, Says CATL Network Merger Not Needed - Electric Vehicles",
+      "importance_score": 0.9
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "eve",
+      "company_b": "panasonic",
+      "co_mention_count": 7,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "sk_on",
+      "company_b": "volkswagen",
+      "co_mention_count": 4,
+      "rank": 3
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 170,
+      "last_week": 249,
+      "week_over_week_change": "-32%",
+      "sentiment_this_week": 0.05
+    },
+    "cathode_material": {
+      "this_week": 14,
+      "last_week": 11,
+      "week_over_week_change": "+27%",
+      "sentiment_this_week": 0.0
+    },
+    "recycling": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "catl": {
+      "event_count": 16,
+      "sentiment_avg": 0.09,
+      "rank": 2
+    },
+    "tesla": {
+      "event_count": 16,
+      "sentiment_avg": 0.01,
+      "rank": 3
+    },
+    "rivian": {
+      "event_count": 11,
+      "sentiment_avg": -0.04,
+      "rank": 5
+    },
+    "nio": {
+      "event_count": 19,
+      "sentiment_avg": -0.01,
+      "rank": 1
+    },
+    "volkswagen": {
+      "event_count": 11,
+      "sentiment_avg": 0.09,
+      "rank": 6
+    },
+    "lg_energy": {
+      "event_count": 4,
+      "sentiment_avg": -0.13,
+      "rank": 9
+    },
+    "samsung_sdi": {
+      "event_count": 15,
+      "sentiment_avg": 0.03,
+      "rank": 4
+    },
+    "eve": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "byd": {
+      "event_count": 8,
+      "sentiment_avg": 0.15,
+      "rank": 7
+    },
+    "sk_on": {
+      "event_count": 3,
+      "sentiment_avg": -0.33,
+      "rank": 10
+    },
+    "pilbara": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "panasonic": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 401,
+        "last": 386,
+        "change_pct": 3.9
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-28",
+      "event_count": 26,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 23,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 59,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 96,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 71,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 83,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 43,
+      "sentiment_avg": 0.06
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-28 ~ 2026-12-04）共 401 則事件，重點為「Nio Sets 2027 for First Geely Swap Car, Says CA...」。SK創新情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "SK創新",
+        "reason": "本週情緒偏負面（-0.3），共 3 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "寧德時代",
+        "reason": "本週出現 16 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "特斯拉",
+        "reason": "本週出現 16 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

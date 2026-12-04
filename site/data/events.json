@@ -1,5 +1,836 @@
 [
   {
+    "id": "eve-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eve Energy vows to fight second US patent claim as Chinese rivals gain ground - South China Morning Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmFwQl94bUtjVlVKbXgybXgzRXBoMTJjRW5Hajg2LWxGeVhaM3BLbTZnSlZuWjUwa3A5R0VPVjhqOEp5MnhtRDNNdldYaExHQjVQYmhRNUIxQmpkZ1hfMHBzVjk5QW1nOERsdzhmU1",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmFwQl94bUtjVlVKbXgybXgzRXBoMTJjRW5Hajg2LWxGeVhaM3BLbTZnSlZuWjUwa3A5R0VPVjhqOEp5MnhtRDNNdldYaExHQjVQYmhRNUIxQmpkZ1hfMHBzVjk5QW1nOERsdzhmU1pJZFZJcmtaTmJ0OWQzeTVsc1BOMERrdTZPenQ4ektvYTl5MXB5eHBaY1ZlT0pRZEl6X3U3SlBJWDNPaEpiQU8yVC0yVWNSUmpWQnpJRGJwYldPYmJNZ0FxMdIByAFBVV95cUxPSjFocEthOEVJWEVsbWV1aTV4cGotZVB0bWdtaG8tN0d2ZG9uNlRZZDBTV3FMd0ZNRWhNaWtQdWIxSk5iMV9JekNpT0owdEwyLU9VYU1VTlNpNndEdlV5VTZYdml2cUlDeTJLdVJkZE9vWmxLbEYyWUxoV2szQnVzXy1fWldIM1V4TVRIU2N2SmRfYmJRd3hkeW9SNThlamEwS09QOGxGUmZHQ0hRMlJiLW9nc2RVRFdvS2hYbGVDRnd5YlhzZk84Zg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market - CnEVPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPMUxPMi1JQTg1ZjV4cG5DWGNtOVpMYUNPVFd4U25xWFhTclVjNzdZWWZ0NXAwYldXY0p6YmtWZmJnR1Y5MDloSURBNHpJVlAtZlhsRlBMcFh1V1d3aV9VZHU5cUdFY3pUMVR6R3NtTU",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMUxPMi1JQTg1ZjV4cG5DWGNtOVpMYUNPVFd4U25xWFhTclVjNzdZWWZ0NXAwYldXY0p6YmtWZmJnR1Y5MDloSURBNHpJVlAtZlhsRlBMcFh1V1d3aV9VZHU5cUdFY3pUMVR6R3NtTUJxRW1obGhiNENTazBaUnYzTkxWVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_energy-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [
+      "lg_energy"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "LG Energy Solution diversifying into energy storage in Poland - Renewables Now",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2RFOWVtX0xRVmYyQmNjZ3Z6MlBNemZoYk9aT0VYXzZIU1Y5amNybGxVaE5weDZPczJaNGxxdjNTN093amhfQ3o0STlaQUY2M0dyLS1Bd194QjhrdHdNUjJXWkMxcTI5VzU1NFRfU0",
+    "sources": [
+      {
+        "name": "lg_energy",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2RFOWVtX0xRVmYyQmNjZ3Z6MlBNemZoYk9aT0VYXzZIU1Y5amNybGxVaE5weDZPczJaNGxxdjNTN093amhfQ3o0STlaQUY2M0dyLS1Bd194QjhrdHdNUjJXWkMxcTI5VzU1NFRfU0RCWTFRWklSb25NN1lCdGh5clJoLWxfazVGRk1fcGRNcFFsdkNGV2gxN2V1Rm1OOHUyU1Zn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI Begins US Shipments Of LFP Battery Storage System - TaiyangNews",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQbjBwZDJlNlo4VG1UREZmVTZSMmhlVE5kQzlzSm4tZzkyOHpGc2RsS1FJOGN5c1NOdnh3YklxZHRReUZMN19jMEVMZ3ZsVzdDQXNWUVBZWVJsNE45MFZBWkpTci1pTGdYTHBCOWZvLW",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbjBwZDJlNlo4VG1UREZmVTZSMmhlVE5kQzlzSm4tZzkyOHpGc2RsS1FJOGN5c1NOdnh3YklxZHRReUZMN19jMEVMZ3ZsVzdDQXNWUVBZWVJsNE45MFZBWkpTci1pTGdYTHBCOWZvLWFhVWgxN1czRVNGMUkwUVN2YW5WZVBaTEVGUG9aWTFpUENLNTltWWFVYzV1VQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI ships first LFP-based SBB 2.0 ESS solution in the US - Evertiq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxORjRyWXR6eWU3Y1VPR2FIOERIdGVzRVdMUmIzS0ktOHpqbmNaaVBPRV9CMVItZHhNRW9nMk5Ta09QSlZtTG40ZXNtQnBlOWg3NHhZMUEzSXFjUmVzRkdFN0FtOVZ2d1RLb1VzQXJkaT",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjRyWXR6eWU3Y1VPR2FIOERIdGVzRVdMUmIzS0ktOHpqbmNaaVBPRV9CMVItZHhNRW9nMk5Ta09QSlZtTG40ZXNtQnBlOWg3NHhZMUEzSXFjUmVzRkdFN0FtOVZ2d1RLb1VzQXJkaTE3YU81eE90X3dxeFAzX2lLRzktRjJyQzZLaXI5THlEQ21YQm8xS0duU29JUUh3bWpj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI ships first U.S.-made LFP batteries for energy storage systems - 매일경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IVGF2SEZvYldYQlNIdzdZaDFkM21XMi10NmRZZC1pbkRXeXFEYl9leXpweGNWT3EzX3Z4XzEwWkdQc3JLLVoxOGZNcF9zbUVtV1E?oc=5\" target=\"_blank\">Samsung SDI ship",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IVGF2SEZvYldYQlNIdzdZaDFkM21XMi10NmRZZC1pbkRXeXFEYl9leXpweGNWT3EzX3Z4XzEwWkdQc3JLLVoxOGZNcF9zbUVtV1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "panasonic-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [
+      "panasonic",
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Panasonic Sues China’s EVE Energy in U.S. Over Battery Patents - Caixin Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkJ3SGZKU0Rnc3pIc0ZHaHBGVDMtTGVrTFZYWTJzYVAyM2hLdjFzbUNpNTNJM2N5MFl6SDA0NzlJWHJMMjEzUENzNURKVlhsSVdCRDNSUlQ3N0hmTmNLRFIzM0piLWVBbFdKdzg4LV",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkJ3SGZKU0Rnc3pIc0ZHaHBGVDMtTGVrTFZYWTJzYVAyM2hLdjFzbUNpNTNJM2N5MFl6SDA0NzlJWHJMMjEzUENzNURKVlhsSVdCRDNSUlQ3N0hmTmNLRFIzM0piLWVBbFdKdzg4LVc3Mm1HYk1ZUmE5Uy1vbkpBRTc3RFV6QW1nZnNCVE5NeXpldEJEM3lUWXNNTUU4ZDduZVBtelpsb29xNUUwLTdIbEJ5LWg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "panasonic-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [
+      "panasonic",
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Panasonic Energy Sues EVE Energy for Parent Infringement in US - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNMU1uT01sMmFzTVhKYXZ4T1RzT2taM0F1a2RmZjNMNUNoRGs5OThoM2Vna2hKZDJCUmNLejc0NG8tMjhOWkhWMlVzTGtIS3ZTU0xCc3p3Vi1TMklGYjA5LTM0SFItZHZDTkpGLU05Wn",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMU1uT01sMmFzTVhKYXZ4T1RzT2taM0F1a2RmZjNMNUNoRGs5OThoM2Vna2hKZDJCUmNLejc0NG8tMjhOWkhWMlVzTGtIS3ZTU0xCc3p3Vi1TMklGYjA5LTM0SFItZHZDTkpGLU05WnJVR3BuSTVkVEhyMThnYXhjajZZTGFMZmFzeGtONV9IMmpWTEhZYnRNZHE3aHNEWnRTZkdHRHd4ZHZXSXJKTEw0SnA0N1NjUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "panasonic-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [
+      "panasonic",
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eve Energy Vows Defense Against Panasonic Patent Suit in US - News and Statistics - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxORGtJUjlzOFFYUU1WLUE3MmFLUzllLVpMakxTNkxlTTN1a2ptVm03Wk5XcElROFQ2eXpPUE1ZSFFObUhoYjcwM09zU214WHBWbWdZVEV3cGI2S0x6ZnFTejJpcFBWMHdfTi0zX2EzQn",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGtJUjlzOFFYUU1WLUE3MmFLUzllLVpMakxTNkxlTTN1a2ptVm03Wk5XcElROFQ2eXpPUE1ZSFFObUhoYjcwM09zU214WHBWbWdZVEV3cGI2S0x6ZnFTejJpcFBWMHdfTi0zX2EzQnYzMDRFT0dsRndJQjRaYUtHVDBkMkduR2luN0ZBbDB5Zi1zV0N1Qk1WZ0VBQXpRckNVcnlWdGZwd1lfQUVXZVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sk_on-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [
+      "sk_on"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SK On sells entire 49% stake in Chinese battery JV for $50 mn, completing production restructuring - KED Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBFbzdGT2J6YlpwbVhsQjN5X2xZMDVuTzkxUEZnSDdwTlpybnUxM0pxYVpxNG9QQktlc0lqblgxR3QyQi0zV2ZyQ3B5Z1Y2OGRWRUthdVlMWU13ZmVETVU0blplM200U2VjQUpOWQ?oc=",
+    "sources": [
+      {
+        "name": "sk_on",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFbzdGT2J6YlpwbVhsQjN5X2xZMDVuTzkxUEZnSDdwTlpybnUxM0pxYVpxNG9QQktlc0lqblgxR3QyQi0zV2ZyQ3B5Z1Y2OGRWRUthdVlMWU13ZmVETVU0blplM200U2VjQUpOWQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sk_on-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [
+      "sk_on"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SK On to Consolidate China Battery Plants from Three to One, Focus Production in Yancheng - 아시아경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CbWhvTXlwbTV0ejJoRkVNYms0a3h3X1JoaG9qdkhqVU1iU3poZkdoZjlZOUZ5UHdEUlJCQnNqUWVaaTdYLWdpNTN3eDhqZFk1ajZiNkZkdmtvZ0ZYMVBEbXFqNTU?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "sk_on",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CbWhvTXlwbTV0ejJoRkVNYms0a3h3X1JoaG9qdkhqVU1iU3poZkdoZjlZOUZ5UHdEUlJCQnNqUWVaaTdYLWdpNTN3eDhqZFk1ajZiNkZkdmtvZ0ZYMVBEbXFqNTU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Loose Ground Connection Could Make Rivian R1S and R1T Doors and Frunk Open Unexpectedly - autoevolution",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVhMbFEtLV96czV1cWp4d3g1UTlDVkJXcnBCakpWN2lPWmdkN1hQT0prU0RSM2lYeW9yNjhpS0pQWDZiQWNzeXl1UWRURFZIMExqYkFyTTA5d3hJWUNUVWlLbE5NZm52X1Jqel9MbG",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVhMbFEtLV96czV1cWp4d3g1UTlDVkJXcnBCakpWN2lPWmdkN1hQT0prU0RSM2lYeW9yNjhpS0pQWDZiQWNzeXl1UWRURFZIMExqYkFyTTA5d3hJWUNUVWlLbE5NZm52X1Jqel9MbGFlOVBNbGNodlExa2M3andIS1M4a1BpYmE0UlNqdDBoV3cxclo3cVpGWGQ5RjVOQ01sUUVzaGdISzB6c3VCMXhCaEdNVk5tbTh1cnRiTUgycTVqenFFenFXbXBLWi1jMmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [
+      "rivian",
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tesla, Rivian U.S. Sales Climb in November as Lucid Slips, MI Says - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0tDYjBBZXdZRFd5dWFvMlo0aHd1dndNWkRKN29YZGwxRUVaOHpkS202VlpUeEJVZE1IMS11cmlDbGlZMzJBUlVVX3ZpdEJMZkNtT1NoVWtHdTZxYXg2M1lqSWszWWRvUm1zSGdUS1",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0tDYjBBZXdZRFd5dWFvMlo0aHd1dndNWkRKN29YZGwxRUVaOHpkS202VlpUeEJVZE1IMS11cmlDbGlZMzJBUlVVX3ZpdEJMZkNtT1NoVWtHdTZxYXg2M1lqSWszWWRvUm1zSGdUS1JTNkNCNnk4bnhWcDBkNTNhMDlOUm51aTNlcWNxeUtTUF8tN2pxYWRlblhxZkh1Zm9Wa3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-04-014",
+    "date": "2026-12-04",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rivian, Ford Win Morgan Stanley Upgrades, Lucid Target Cut to $2 - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNaEYyaTU2aklFX3FCeUlDQWcybktVMENSMFk2aGxSRFJHa2NiN2R2OXM4NHhTR1M4bWxWdGVFYWNjcUE0d3hJMkJBODB6TWxmQ256aGpCYjZaZlVuMGxaQUJJSVdIMzJEQW9LR1lOWC",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaEYyaTU2aklFX3FCeUlDQWcybktVMENSMFk2aGxSRFJHa2NiN2R2OXM4NHhTR1M4bWxWdGVFYWNjcUE0d3hJMkJBODB6TWxmQ256aGpCYjZaZlVuMGxaQUJJSVdIMzJEQW9LR1lOWC00Q3hPVmlKaVpCV3ROS1FNcWJhNFowcF8xMXdsX0ZIWk0ySW5MczUzcERuOWRPTW9j?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Firefly Chief Says Nio CEO Asked Him for a Million Small Cars a Year - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPa210TWlHd3BoWkpVNlJLeFlXcE1aUTJrMmdjQlpDZVpjZ1dfUHFmYkU0QjBzQkduS2NRTFFaYTZTRlBSWWNsNWFka0dtSXFUcWdncURnWXdzd0ltU3kxNnFwMW5hbUxVbjI3Y1lkOT",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa210TWlHd3BoWkpVNlJLeFlXcE1aUTJrMmdjQlpDZVpjZ1dfUHFmYkU0QjBzQkduS2NRTFFaYTZTRlBSWWNsNWFka0dtSXFUcWdncURnWXdzd0ltU3kxNnFwMW5hbUxVbjI3Y1lkOTNuT3Jia2pnbDJLOTlHTEVnMUwtNzFoeXR6OG92a1VxeGpmc0VkenZtcHF5QWNGYmdOX2JuRlFkNGV3Z0JnV3Jz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-04-016",
+    "date": "2026-12-04",
+    "companies": [
+      "nio"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Freedom Broker Upgrades NIO Inc. - Depositary Receipt to Buy from Hold - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjFiek1XR2Y5bmdHd3FrRUFOd1dGR2N4UkhSbmVSOE9wUTdQWFZaUlhCVnB6UDdKNW9FcUZyNEYxNGZ5OEh5QmFISXNzenlTMXh5OEFKUjRUU3p2czY4R05OWjV0VnJLUnhtTlJyZG",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjFiek1XR2Y5bmdHd3FrRUFOd1dGR2N4UkhSbmVSOE9wUTdQWFZaUlhCVnB6UDdKNW9FcUZyNEYxNGZ5OEh5QmFISXNzenlTMXh5OEFKUjRUU3p2czY4R05OWjV0VnJLUnhtTlJyZGhrUGNPUjc5TGxzbXJIRk5oSGdTdV9XTXpwUVF5eWRERkJJNGJjMUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-2026-12-04-017",
+    "date": "2026-12-04",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [
+      "cathode_material"
+    ],
+    "impact": "neutral",
+    "title": "Volkswagen ID. Cross named best electric family car - The Independent",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHpBVlU3YjZEYUh0SUFNSWY2T2JORDhRWWd0amg5dVljTlFPTGZJbW5FWi1fM3BTRWp4Sks5b2UzVG9TRXVzVjl5Q0pFSnZPR1pVSk04ZHNUeGc0bHB3YlZpTzFkUDZTc2hDVkZqYU",
+    "sources": [
+      {
+        "name": "volkswagen",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHpBVlU3YjZEYUh0SUFNSWY2T2JORDhRWWd0amg5dVljTlFPTGZJbW5FWi1fM3BTRWp4Sks5b2UzVG9TRXVzVjl5Q0pFSnZPR1pVSk04ZHNUeGc0bHB3YlZpTzFkUDZTc2hDVkZqYURMMVE0ckZiMktKU2NYOU12WEtNNnBGOWtCeDBTZWZXMUo0MmtUQ25RUHc0M2ExR3hhWEhXMHZDT2tOR1JraEdXdXppTmR1dDA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-2026-12-04-018",
+    "date": "2026-12-04",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "This luxury brand could be making a sudden US exit",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/10/Volkswagen-EV-recall-Audi-1.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">T",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-019",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NYC just voted to ban its fastest street-legal e-bikes",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2025/07/nyc-bike-lane-header.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">New York ",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/04/nyc-just-voted-to-ban-its-fastest-street-legal-e-bikes/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-04-020",
+    "date": "2026-12-04",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
+    "summary": "The Tesla Model 3 squeezed more miles out of each kilowatt-hour, but it still finished 71 miles behind the BMW on a drive from England into Scotland.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-04-021",
+    "date": "2026-12-04",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026120411554576.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>European lithium-ion energy storage battery shipments rose 74%",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/04/catl-10-gwh-energy-storage-deal-dutch-return/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-04-022",
+    "date": "2026-12-04",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026120410533498.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>BYD is expanding its Brazil plant, with annual production capa",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/04/byd-brazil-plant-10000-employees-cumulative-production-160000/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-04-023",
+    "date": "2026-12-04",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026120410173961.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Tesla has removed the EAP package purchase option from its Chi",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-04-024",
+    "date": "2026-12-04",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026120408314449.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>BYD said its sodium-ion battery energy storage system passed t",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/04/byd-sodium-ion-energy-storage-fire-test/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-025",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lynk & Co to officially launch 900L 7-seat SUV on December 12",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026120406113583.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The Lynk &#038; Co 900L began pre-sales in China on November 2",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/04/lynk-co-launch-900l-dec-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-04-026",
+    "date": "2026-12-04",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026120402310418.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Musk said at Tesla's 2026 annual shareholder meeting that he h",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-04-027",
+    "date": "2026-12-04",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
+    "summary": "<p>Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin, Texas, stating, “Gettin",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-04-028",
+    "date": "2026-12-04",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
+    "summary": "<p>SpaceX defends its Boca Chica State Park offer as Texas officials schedule a closed meeting.</p>\n<p>The post <a href=\"https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-029",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president",
+    "summary": "Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on interconnection delays, tax credits, and data centres.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-030",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘Multi-day’ energy storage startup Noon Energy deploys first commercial-scale ESS in California pilot",
+    "summary": "US long-duration energy storage (LDES) startup Noon Energy has deployed its first commercial-scale energy storage system (ESS) as part of a pilot project in East Palo Alto, California, US.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-031",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030",
+    "summary": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/philippines-regulator-sets-comprehensive-rules-for-energy-storage-as-nation-targets-65gwh-of-deployments-by-2030/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-032",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
+    "summary": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-033",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Battery Boom Does Not Make Seabed Mining a Good Metals Business",
+    "summary": "<p>Copper has one of the strongest long-term demand cases in the energy transition. Electricity networks, electric vehicles and industrial electrification will need more of it. The International Energ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/04/the-battery-boom-does-not-make-seabed-mining-a-good-metals-business/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-034",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Power Boom Hits Deep Red State, Even Before BAAJA",
+    "summary": "<p>The politically conservative state of Missouri illustrates how solar power has already flexed its muscles, even before the new BAAJA permitting reform bill was signed into law.</p>\n<p>The post <a h",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-035",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode",
+    "summary": "<p>Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone.</p>\n<p>The post <a href=\"https://cleantec",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-036",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Behind-the-Meter Energy Storage INSIDE Residential Multifamily Buildings — A Year of Success",
+    "summary": "<p>In this episode, Scott Cooney sits down with Jon Williams, CEO of Viridi Energy, a multinational corporation with energy storage manufacturing in Buffalo and California, to discuss the future of ma",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/behind-the-meter-energy-storage-inside-residential-multifamily-buildings-a-year-of-success/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-037",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sustainability Partners Begins Delivery of 130 Electric Vehicles Ordered by New Mexico DOT",
+    "summary": "<p>Sustainability Partners (SP), a Public Benefit Company, announced today that the New Mexico Department of Transportation (NMDOT) executed its first order of 130 vehicles through SP&#8217;s Electric",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/sustainability-partners-begins-delivery-of-130-electric-vehicles-ordered-by-new-mexico-dot/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-038",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "From Solar EBOS to Rapidly Deployable Power: Voltage Energy Addresses Evolving Infrastructure Challenges",
+    "summary": "<p>After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve proj",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-039",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners",
+    "summary": "<p>With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local home",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-040",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korea to fund grid storage and solar in 2027 climate budget",
+    "summary": "<p>The South Korean energy ministry says it will spend 15.8% more next year, with new money for transmission-side batteries, virtual transmission lines, factory-roof solar and 1,500 community solar vi",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-041",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+    "summary": "<p>The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs. </p>\n<p>The post <a href=\"https://www.pv-magazine.c",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-042",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Researchers use historical cloud patterns to improve solar forecasting",
+    "summary": "<p>Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, de",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/researchers-use-historical-cloud-patterns-to-improve-solar-forecasting/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-043",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "November irradiance rises in northern Europe as storms cloud the south",
+    "summary": "<p>In a new weekly update for <b>pv magazine</b>, Solcast, a DNV company, reports that November saw a sharp north–south divide in European solar irradiance, with clear skies driving levels 20–30% abov",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "catl-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [
@@ -762,6 +1593,831 @@
       {
         "name": "pv_magazine",
         "url": "https://www.pv-magazine.com/2026/12/03/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-03-041",
+    "date": "2026-12-03",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries - CleanTechnica",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQW1FcDJ4bU5md3FzWGFyTkIwdTNPbmhsTXJKRnY2VC1pTkdTUzZ2QkNSXzNtSmtVc1JybmdwVkNMcGtuYVJFa0lHZHBGS3NwVjhJWW9nb2dtNUtSNmpkMTdyM2w2U0d1eE5XdVpkNz",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQW1FcDJ4bU5md3FzWGFyTkIwdTNPbmhsTXJKRnY2VC1pTkdTUzZ2QkNSXzNtSmtVc1JybmdwVkNMcGtuYVJFa0lHZHBGS3NwVjhJWW9nb2dtNUtSNmpkMTdyM2w2U0d1eE5XdVpkNzBucjlLLVZkc2pWSEUzdHdzLTRhSHlEaVFtWW53?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-03-042",
+    "date": "2026-12-03",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "CATL expands electric aviation push with Vision Aero eVTOL battery deal - CnEVPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE52NUk2dk9EOGlDa0NvdEpkOXVrSkIybUdWQnNUdnpzWDdKdnNsVFA0ZmtweFF4OVJtWl8xUnlxaGdmU3RNb0tSdDRfWkJjQ2hFbHl4Vy14cjdtR2JtVEFwQ2xXQkdhVk1nWXBiMllFam",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52NUk2dk9EOGlDa0NvdEpkOXVrSkIybUdWQnNUdnpzWDdKdnNsVFA0ZmtweFF4OVJtWl8xUnlxaGdmU3RNb0tSdDRfWkJjQ2hFbHl4Vy14cjdtR2JtVEFwQ2xXQkdhVk1nWXBiMllFam5VRWhyR3Ew?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-043",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "In Depth: China’s Battery Expansion Boom Tests Beijing’s Push to Curb Overcapacity - Caixin Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNME5DNGRZSVMyc3plMlhrdEp2TldpNkh1cVc4aENaSUFpWkZ4VnowdkRCeUJiZkRESEhSdDZ6eUlETzZvYnZ3U3N3ZEEyM1VLYTRhc25IY0l2WGdFOG9tTDFmQTQ2Vzg2NHpfb3pVUz",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNME5DNGRZSVMyc3plMlhrdEp2TldpNkh1cVc4aENaSUFpWkZ4VnowdkRCeUJiZkRESEhSdDZ6eUlETzZvYnZ3U3N3ZEEyM1VLYTRhc25IY0l2WGdFOG9tTDFmQTQ2Vzg2NHpfb3pVUzBCYWNDb2hPSVBlLVNSZENVX2dkbUVMQXRsUjdERy1JNWRmSWo4VjEyM3ZzU2t0NktDMldxUjNoeGdQNUJRVUphNWJJb2M4Smd4UmxUTjJhMlgtekRkbVRUQ0NjSW1PeEU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-03-044",
+    "date": "2026-12-03",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CATL and SAIC-GM-Wuling form battery swap partnership - electrive.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlJVRGxxdVNDMUg5WFdaQ2xsU25famJ1b2pHcmk0MDNSVERZdTZSbTFpVGhBcjltdHpGU0UwaFVRcVl6UnRXU2dlNU5oVi1rVG45eHBLdUJsUUNGdVE5Ry1abWVSaGdhWFZqbVdFWD",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlJVRGxxdVNDMUg5WFdaQ2xsU25famJ1b2pHcmk0MDNSVERZdTZSbTFpVGhBcjltdHpGU0UwaFVRcVl6UnRXU2dlNU5oVi1rVG45eHBLdUJsUUNGdVE5Ry1abWVSaGdhWFZqbVdFWDk0UG92QkJRYkxFTmttZnV4aXZTNmN5VmVxUGVkMk54WUowNmNNVnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-03-045",
+    "date": "2026-12-03",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CATL's battery-swap alliance adds four brands in a week, with 11 Chinese automakers now on board, reshaping the EV recharging landscape - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBuNk1uLXB5YTBXZUxHcGNuaGNNLXJKWnYtbU00M1VTbFAtLWllWjlZWDQ2dERBcURlWmNUMlBmM3VBWVRsR3FZLU9NVzkwYUoxaElURVFZLTh6VGdkX25fZlN6SXVZTXBnY3hLZjRjR1",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuNk1uLXB5YTBXZUxHcGNuaGNNLXJKWnYtbU00M1VTbFAtLWllWjlZWDQ2dERBcURlWmNUMlBmM3VBWVRsR3FZLU9NVzkwYUoxaElURVFZLTh6VGdkX25fZlN6SXVZTXBnY3hLZjRjR1RQQXFDY1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_energy-2026-12-03-046",
+    "date": "2026-12-03",
+    "companies": [
+      "lg_energy",
+      "panasonic",
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Panasonic Energy Joins LG Energy Solution in Suing EVE Energy - THE ELEC, Korea Electronics Industry Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VWnVXUGs2QV9PSjh0YmpYSjctdmFLeE94NmxndlM1N2cyMFc3ZlRSNVF5WVVvcGxxd0V2dFNPQVBXTlEtYXhCZl9xM29zSGhvWGd3V0VubXh5RW1YUWFhbDJyNW41YVU?oc=5\" targ",
+    "sources": [
+      {
+        "name": "lg_energy",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VWnVXUGs2QV9PSjh0YmpYSjctdmFLeE94NmxndlM1N2cyMFc3ZlRSNVF5WVVvcGxxd0V2dFNPQVBXTlEtYXhCZl9xM29zSGhvWGd3V0VubXh5RW1YUWFhbDJyNW41YVU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-03-047",
+    "date": "2026-12-03",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI Begins US Shipments of LFP-Based SBB 2.0 - THE ELEC, Korea Electronics Industry Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rZ0dkTURPZkUwcG9HazVIX2NuNUNjMTJzOHphSHZjZ09iYnctc2JfTWRza3JCbV9MaTIzVHFwdzN3UE9QcEtTRzNaTmZUUUNiOFF2Y2p6ZEVQNUJIMm5tWmlRREpuUEU?oc=5\" targ",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rZ0dkTURPZkUwcG9HazVIX2NuNUNjMTJzOHphSHZjZ09iYnctc2JfTWRza3JCbV9MaTIzVHFwdzN3UE9QcEtTRzNaTmZUUUNiOFF2Y2p6ZEVQNUJIMm5tWmlRREpuUEU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-048",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korean battery maker ships first US-made LFP storage system - Energy Storage - ESS News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUDA4bjlOemIyYlp3Y3FSa0VuWDM4N1E0NDdNbWM3VXFOM2s5Zi12ZzZPbVU4LUxIUW5uWGlRQjNNWmxXQUMwR3FPX0xnZS1ZUUV3QlFQV2lsNnBvNWhIR21jV3pNOUZRWjFDYzVqQk",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUDA4bjlOemIyYlp3Y3FSa0VuWDM4N1E0NDdNbWM3VXFOM2s5Zi12ZzZPbVU4LUxIUW5uWGlRQjNNWmxXQUMwR3FPX0xnZS1ZUUV3QlFQV2lsNnBvNWhIR21jV3pNOUZRWjFDYzVqQklQWHhtcEJEREtuZkR2b0xWckR3UTZZVmhxc2ExRHdrSlFYTDFTN3Bwa0hQSjFxdU1NSUVLQw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-03-049",
+    "date": "2026-12-03",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI Develops Coating To Extend Anode-Free Sodium Battery Life By 18 Times - BW Auto World",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFhfSkRfb08teGRyUmRIbnhjeVE0MzdHLTdxSzFUQWJ6YktVX0stdmNCRVI1WHNkVzNPcTl2WmRyQ3FXXzJZMU55SDN6YUtITTFOa29jY2lTSnVZRUgtS2NGNG5ORG1KcjlBSVFZOW",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFhfSkRfb08teGRyUmRIbnhjeVE0MzdHLTdxSzFUQWJ6YktVX0stdmNCRVI1WHNkVzNPcTl2WmRyQ3FXXzJZMU55SDN6YUtITTFOa29jY2lTSnVZRUgtS2NGNG5ORG1KcjlBSVFZOW1rQ1BEbGtvOWlHR3RsTEdMRUNRM1l2NHBUY3NMU0lmQkdLbXRweXFIR2lmcG5UVWo3R1FyQ3U3ekVPTzAtT2dfT3pVbDlaS0g0NE5BUw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "panasonic-2026-12-03-050",
+    "date": "2026-12-03",
+    "companies": [
+      "panasonic",
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EVE Energy Hit with Panasonic's US Section 337 Complaint; Company Says No Infringement, Will Fight Charges - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5OUE5IdW5BWXJJQWZYNkdQdUV2aDlreWRSdjdPeUt0YmxZdnZGMmc2bGlSeS1QTU0zRUo4ZFBJaDVaNl9GZEw1ckVaU3ZTTTBsT2Z1dGxpbDQwUm1ZWEZURHUtMFJ6b2MtTW9PMF9mQl",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OUE5IdW5BWXJJQWZYNkdQdUV2aDlreWRSdjdPeUt0YmxZdnZGMmc2bGlSeS1QTU0zRUo4ZFBJaDVaNl9GZEw1ckVaU3ZTTTBsT2Z1dGxpbDQwUm1ZWEZURHUtMFJ6b2MtTW9PMF9mQlhIR2VEeWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "panasonic-2026-12-03-051",
+    "date": "2026-12-03",
+    "companies": [
+      "panasonic",
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Panasonic Energy Sues China's EVE Energy in U.S. for Patent Infringement; BMW, Bosch Named Co-Defendants as Section 337 Probe Threatens Supply Chain Storm - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNWdDMWRmZU1IYXVLa1I3WkJHZk5qWUVzNGdONlBTOVM4a0FDWUUtelNyMVRrYjJaWlZGb09TcWRENnZVdU1FZVYtQ3BJTnl3XzF6aFBhdWJ2cGFrUVhxOXc4VVgwSHd6dlpndl9ZRm",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNWdDMWRmZU1IYXVLa1I3WkJHZk5qWUVzNGdONlBTOVM4a0FDWUUtelNyMVRrYjJaWlZGb09TcWRENnZVdU1FZVYtQ3BJTnl3XzF6aFBhdWJ2cGFrUVhxOXc4VVgwSHd6dlpndl9ZRmJPVEJJOFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-052",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China Solar PV News Snippets: NST Awards JinkoSolar Chairman Xiande Li & More - TaiyangNews",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxORmZqVXd6Q2ZkNElMVmx5dTFZTTNna2VfVE1UdWJ4cThDeVJfYnYyWWhFQU0xY096TjkwMVlheHk4dWJucDNncHhlX1RpRGtVVjllVko4RU9IY2RFaGU2UjBaVWhrcEl6QjdBOFpVUz",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORmZqVXd6Q2ZkNElMVmx5dTFZTTNna2VfVE1UdWJ4cThDeVJfYnYyWWhFQU0xY096TjkwMVlheHk4dWJucDNncHhlX1RpRGtVVjllVko4RU9IY2RFaGU2UjBaVWhrcEl6QjdBOFpVUzNLcWUxQmwxaEdLdXBaQVFrMjBaZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sk_on-2026-12-03-053",
+    "date": "2026-12-03",
+    "companies": [
+      "sk_on",
+      "volkswagen"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SK On Wins $75M Volkswagen EV Battery Supply Deal - Fuel Cells Works",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTnl6RmpobVY2SmdRM3ZNa2NqWXFKWGJad3llT0JmTUZmcjJFUW16ZmtISVNhU1BsRTYySG8teVgwOHpDVVJxT1RLaTlfeVZMWVZheERvMk1CWHRhY0x6eEZyM0U4aHZuWlFhZ3hmdn",
+    "sources": [
+      {
+        "name": "sk_on",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTnl6RmpobVY2SmdRM3ZNa2NqWXFKWGJad3llT0JmTUZmcjJFUW16ZmtISVNhU1BsRTYySG8teVgwOHpDVVJxT1RLaTlfeVZMWVZheERvMk1CWHRhY0x6eEZyM0U4aHZuWlFhZ3hmdnlfdTZmeXhOUXhLYjFPelRzZDQwX01KTHQ5SUlfaTlZVnMyalZzTTQ2bUVaQnlCcGdBbUZNMzhTWTBFQzMxd21abGFBZXZ2VXh4eTIxZkN2VDJlQk8wd1hrWnB3elJzU19zUTMtZklQSnBhanBPbC1yVGNpNndEN25qS04zVg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sk_on-2026-12-03-054",
+    "date": "2026-12-03",
+    "companies": [
+      "sk_on"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "South Korea's SK On Trips on Frequent Leadership Changes, Only Battery Maker Among Big Three to Post Loss - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5pUmpUMDBGalVDN180ZGVRX1BoMG1teWstdER2U1F0YXBlUk9zQ0FqWTlyY25YMkpBVWxZWVlnU0p6NDFHY3hNeU5kTy1SZm1ma1ZVM2NYUXBMRHJkQUlwYmI5VUlaNWg0amdGT0VRaX",
+    "sources": [
+      {
+        "name": "sk_on",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pUmpUMDBGalVDN180ZGVRX1BoMG1teWstdER2U1F0YXBlUk9zQ0FqWTlyY25YMkpBVWxZWVlnU0p6NDFHY3hNeU5kTy1SZm1ma1ZVM2NYUXBMRHJkQUlwYmI5VUlaNWg0amdGT0VRaXZPVTNGbkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-03-055",
+    "date": "2026-12-03",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD reaffirms Hungary EV factory, but production slips to 2027 - Electrek",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE4wWVdpUjdEcVl1OFpVM1NSYmF6czhVVFR5aXdiZC1IMFRUSkhwUnphbUxTbGF2ZDc3R2IyX3RiaU9ldnpvYVY5aTZ0LVQ0dTB0Sl90NEFTVTFTN0dBM3JPRlBKOGMwY3pSdFQ5bVlKRj",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wWVdpUjdEcVl1OFpVM1NSYmF6czhVVFR5aXdiZC1IMFRUSkhwUnphbUxTbGF2ZDc3R2IyX3RiaU9ldnpvYVY5aTZ0LVQ0dTB0Sl90NEFTVTFTN0dBM3JPRlBKOGMwY3pSdFQ5bVlKRjdBZ0dJU192Zg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-03-056",
+    "date": "2026-12-03",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rivian R2: The Best SUV Of 2026 - Motor1.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9xQTdjTkZEQVZMcFdkb1RrMExKbm5FczIxUTFhT3FmVk1WR0I5UFB0MXBwTXhpQjYyMkVWWERMb3JmNlBZcjVfQzFoQTBIRkllZURaNEVZaS1VR3p6X1RHMWV6WXVVbE02SkFr?oc=5\"",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xQTdjTkZEQVZMcFdkb1RrMExKbm5FczIxUTFhT3FmVk1WR0I5UFB0MXBwTXhpQjYyMkVWWERMb3JmNlBZcjVfQzFoQTBIRkllZURaNEVZaS1VR3p6X1RHMWV6WXVVbE02SkFr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-03-057",
+    "date": "2026-12-03",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NIO Stock Slumped This Year Amid China’s Auto Woes. It’s Too Late to Sell Now. - Barchart.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQNy1WUzNIYmUtdXVRNFZhcW5LaGtJaDdmLUV3VHhORzNTbU5XR1JBWnpUaVdvOWt3QjRxSXJfLVEtM0MyQjVnNjlySFVTNDFONndvNUJwcHBEU1NFNkp5ZmdycXBteUhNVXpEaUZ6QW",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNy1WUzNIYmUtdXVRNFZhcW5LaGtJaDdmLUV3VHhORzNTbU5XR1JBWnpUaVdvOWt3QjRxSXJfLVEtM0MyQjVnNjlySFVTNDFONndvNUJwcHBEU1NFNkp5ZmdycXBteUhNVXpEaUZ6QWpTREVVOGY1U09uekszT2ZOcm9uUEpmUDhCdEdvMkRkajlLOS04ZTFKRVl3RHhPOExmZHRHTWNRWVdiVjRzTHotUzgtY1lTdm1XSnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-03-058",
+    "date": "2026-12-03",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio EVs can drive off to escape fire but didn't move during money burn - Notebookcheck",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPcVBlNmEzYXFsa01ublpjdFg0bWZYV1R5YUZ6RV9zVGNmRGdCN0lEYjludTRJNkU1Q1Z2OGpqTFVreWZZOERWOFBPVXFwLS02N3hjbmt2b1QzU0phc3VTSmJGUWg1ci05Z1NXV1VaVE",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcVBlNmEzYXFsa01ublpjdFg0bWZYV1R5YUZ6RV9zVGNmRGdCN0lEYjludTRJNkU1Q1Z2OGpqTFVreWZZOERWOFBPVXFwLS02N3hjbmt2b1QzU0phc3VTSmJGUWg1ci05Z1NXV1VaVEQwTUpvWHJ0Ty03LVVwdXpad3JHVzBCSmY3d0pibndXR1o4WmswbUV5eXhKSUZFVUlIVXBIeTNzNDZKel9sQm1lWEh0QTBnQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-03-059",
+    "date": "2026-12-03",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio’s Top Investor Moves Stake to New Abu Dhabi Unit, Filing Shows - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUFDTm5TMnVrRGZOMzh4YWRNc3ZYMGpJTUNTRDFMRFNUWW4yeGw0dXVlQWJoV21FZnN5Mk1OSGVWeDFDWmpCZlE4UUowaUFVbmlMYTdlU1FsclZaQ2lYWl92YlA3bnBTNHVVMERuaH",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUFDTm5TMnVrRGZOMzh4YWRNc3ZYMGpJTUNTRDFMRFNUWW4yeGw0dXVlQWJoV21FZnN5Mk1OSGVWeDFDWmpCZlE4UUowaUFVbmlMYTdlU1FsclZaQ2lYWl92YlA3bnBTNHVVMERuaHN3Z3Ffd0NuTlJpZV9UdFNYWmJwanNjZDJxY2ZhWnlMMUhIOWcxUmVBWFVKcDV0OHM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-03-060",
+    "date": "2026-12-03",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio to Deliver Revamped ET5T in China From April, ES6 SUV to Follow - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEtzV3FoVnFydjU5V0VPdUZSa1hXcVdQLUNQV09BRHJNWUxnTERJamxrNGZ3MTFpYmtwckFDNmFuR1hPNWhXRjFDMmxEUnd4WHZkanlVUG5oN0pVNm1rdDFYUngtM1l3UGVpb1d6N2",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEtzV3FoVnFydjU5V0VPdUZSa1hXcVdQLUNQV09BRHJNWUxnTERJamxrNGZ3MTFpYmtwckFDNmFuR1hPNWhXRjFDMmxEUnd4WHZkanlVUG5oN0pVNm1rdDFYUngtM1l3UGVpb1d6N2JqUXIwQ3FwbkMyNDVwSHRVR0RoU3ZEbEV5YW5hc0o5Y3FtenNYMGd6WEN4SDA1RE1YUFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-061",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Audi Q4 e-tron: Entry-level EV exits US for 2027 - Notebookcheck",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPM05hTWppTW1OeDRiQmJHZ3BSSFBKaHpKMGZxbHp3Y3czTnJxM3E4b1hDVEVONWRJcDhyOFR6eXNUY1VTaktEV24xNklQWTFmZl9iWG1XRi04d1dzSWpzdHRWMGJDQ2w5TXlMZ0kxND",
+    "sources": [
+      {
+        "name": "volkswagen",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM05hTWppTW1OeDRiQmJHZ3BSSFBKaHpKMGZxbHp3Y3czTnJxM3E4b1hDVEVONWRJcDhyOFR6eXNUY1VTaktEV24xNklQWTFmZl9iWG1XRi04d1dzSWpzdHRWMGJDQ2w5TXlMZ0kxNDEtTm83M011aTVzUWs3WkFPUDJOTGFlR0hxYmxPenZ3UUNpS2FjeTRv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-062",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/03/enphase_battery.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\" id=\"h-\">Some T",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-03-063",
+    "date": "2026-12-03",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2025/01/Tesla-Self-driving-Fremont-factory.png?w=1600\" /></div><p class=\"wp-block-paragraph\">Elon Musk said “yes” at Te",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-064",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chevy’s newest EV is an entry-level electric hatch called Joy [Images]",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-Joy-EV.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\"><a href=\"https:/",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-03-065",
+    "date": "2026-12-03",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "cathode_material"
+    ],
+    "impact": "neutral",
+    "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2020/04/tesla-fremont-1200.jpg?quality=82&#038;strip=all&#038;w=1200\" /></div><p class=\"wp-block-paragraph\">A Californi",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-066",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/EcoFlow-Anker-eufy-ECOVACS-EGO-GDs-FI.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-par",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/03/ecoflow-cyber-week-sale-titan-5000-station-anker-s4-4-cam-kit-display-ego-more/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-03-067",
+    "date": "2026-12-03",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/11/byd-tai-9-steer-by-wire-chassis.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-068",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Ford-Fathom-hands-free-driving.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-069",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-Ulsan-EV-plant.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\"><a hre",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-070",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
+    "summary": "The chip was reportedly developed specifically for Toyota. But the automaker is still figuring out its self-driving roadmap.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/817702/toyota-ev-self-driving-chip/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-071",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say",
+    "summary": "Owners of older EVs say they still get close to the range they remember from new.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/817700/used-ev-owners-range-loss/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-03-072",
+    "date": "2026-12-03",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
+    "summary": "Ford's $28,350 EV pickup will offer hands-free driving from highway on-ramp to off-ramp at launch, the company announced on Thursday. ",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-073",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’",
+    "summary": "Under proposed EU subsidy rules, where a car’s parts come from could matter as much as where workers put it together.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/817667/eu-made-evs-new-rules/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-074",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "China November NEV retail sales fall 10%, penetration exceeds 70% for first time, preliminary CPCA data shows",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026120314534583.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>China's passenger NEV retail sales stood at 1.189 million unit",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-03-075",
+    "date": "2026-12-03",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "CATL expands electric aviation push with Vision Aero eVTOL battery deal",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026120311213437.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>CATL becomes Vision Aero's exclusive battery partner to supply",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/03/catl-vision-aero-evtol-battery-deal/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-076",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
+    "summary": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-077",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US startup Group14 positions silicon carbon composite anodes for AI data centre stationary BESS applications",
+    "summary": "Liam Critchley takes a deep dive into US-based startup Group 14's silicon anode technology, now being produced at commercial scale.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-078",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
+    "summary": "Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in response to a grid signal sent over NVIDI",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-079",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026",
+    "summary": "<p>American families and businesses are feeling the pressure of rising electricity costs, while demand for power continues to grow. Meeting that demand will require building more energy infrastructure",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/5-things-to-know-about-the-bipartisan-american-affordability-jobs-act-of-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-080",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Chinese Brands At Auto Guangzhou Compete For The Future",
+    "summary": "<p>Chinese automakers at the Guangzhou Auto Show are increasingly focused on establishing themselves in an EV-dominated future, even if the rate of new model introductions seems to have slowed versus ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/chinese-brands-at-auto-guangzhou-compete-for-the-future/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-081",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "First Drive of the Volvo XC90 Long-Range Plug-In Hybrid",
+    "summary": "<p>Volvo first showed off the new XC90 Long-Range Plug-In Hybrid at an exclusive global event in London we attended back in September. They&#8217;ve had a few months to get it sorted, so they invited ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/first-drive-of-the-volvo-xc90-long-range-plug-in-hybrid/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-082",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?",
+    "summary": "<p>GM is adding to its roster of grid services through an EV charging program managed by the US startup WeaveGrid, aimed at avoiding excess stress when grids are saturated with EVs.</p>\n<p>The post <a",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/more-ev-charging-avoids-grid-stress-gm-gridweave/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-03-083",
+    "date": "2026-12-03",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries",
+    "summary": "<p>The first UK battery-swapping hubs from Octopus Energy and CATL&#8217;s Swaptopus venture are planned for 2027. Swapping a depleted pack for a charged one in minutes is the obvious attraction. The ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/catl-octopus-trucking-fleets-battery-swapping/",
         "type": "rss"
       }
     ]
@@ -2092,6 +3748,26 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/02/a-busier-electric-barge-can-displace-2-8-times-the-diesel-for-e200000-more/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-02-071",
+    "date": "2026-12-02",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Samsung SDI reports 18-fold increase in sodium battery life - 매일경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE0ycVgyTVlBRFVPdkFhY1VqQTJhMVdvbmJlMkRUU0VSMEhaZXB6eGZwdVJDSEEwWk5ONW5lc3JRQ21meTJQOTNWMm5iV0tQbDJ1REJCalRTTQ?oc=5\" target=\"_blank\">Samsung S",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0ycVgyTVlBRFVPdkFhY1VqQTJhMVdvbmJlMkRUU0VSMEhaZXB6eGZwdVJDSEEwWk5ONW5lc3JRQ21meTJQOTNWMm5iV0tQbDJ1REJCalRTTQ?oc=5",
         "type": "rss"
       }
     ]
@@ -3908,6 +5584,44 @@
     ]
   },
   {
+    "id": "eve-2026-12-01-095",
+    "date": "2026-12-01",
+    "companies": [
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Propow Energy Deepens Long-Term Strategic Partnership with EVE Energy: Joint R&D, Shared Laboratories and Production Capacity Assurance - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQVXByajcxblJTZU5QOE1CbFVkRG8tSVVBRGdfZG1YczBESHBTQXpNbXpoamg0d3hjLVRkSDAyajRHbTdjenJnS2pDTHlSVjQ1djVvV0RBc3Z6UDhPUWJZNmFOdFJBRHo2YXhYX0VLYU",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVXByajcxblJTZU5QOE1CbFVkRG8tSVVBRGdfZG1YczBESHBTQXpNbXpoamg0d3hjLVRkSDAyajRHbTdjenJnS2pDTHlSVjQ1djVvV0RBc3Z6UDhPUWJZNmFOdFJBRHo2YXhYX0VLYUZObTlYSTdqMTAybEkzOTY0Ny1oR2VXcjJlTVJiRWgtdzgzUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-01-096",
+    "date": "2026-12-01",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Why You Need To Pay Attention To Rivian Stock? - Trefis",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0VjejVzakpnUGtLaHU4MkZxWHBTam5WT0FCX2ZMVXp0TUxUVUpSdFNmREFXOTNreWo4c3k0M3BHQjRiTnJPNnRiU2lBdXB2S0g4Q2ZaWTJTcHVmODRna0RuSEJ1VmJIVEdnYkFGRU",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0VjejVzakpnUGtLaHU4MkZxWHBTam5WT0FCX2ZMVXp0TUxUVUpSdFNmREFXOTNreWo4c3k0M3BHQjRiTnJPNnRiU2lBdXB2S0g4Q2ZaWTJTcHVmODRna0RuSEJ1VmJIVEdnYkFGRUUyN0lPc1FEQ2RXbWxQTlJINm51Y3lVeHZjY2thbmQxYjEtT3VENExPdV90V2lPOG81N3c5ZzZnNGMtQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "catl-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -4999,6 +6713,26 @@
       {
         "name": "sk_on",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcTA0b1VNWl9YM2YzQ1ZUcENveUl6T1BtR0RmdWdKcExGa2R1Z2Q3XzRBb1N4QWVmM3NEVWhSM25iV3dLRWtiWFJwQlo4cC14ZjdVbjJDaVQ2Y2JjOEtsTFZRT0szal9ZN1JXVnYwZmlFR1ZyaHB5Z1FEMXFCOUY5cWY5T2F5b2pPQmFIOTdTTFYwNGZJb1NmUjdNbjkzLUE4aS1mbk1MdE1wS2xZYWs4dUNEb2ZUNmRvckUwT3lVMUl3ajJTdG5XZjBDVXVyVDg2cnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-11-30-059",
+    "date": "2026-11-30",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A Rivian R1T Owner Reached 100,000 Miles Expecting Battery Degradation, Then Says His Truck Showed More Range Than When New - Torque News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1NqbVFCNHJ2T0p4RjBuaXpSMmY2QmhZd3F1dElYY0NjZUZMUTBVY0swY2ZNUVM3RUpSOEtCbTRoVmZ3ZTBGYXItNXJqcHNVOFFyb0R5UHR5NjNMQ0ZEaUIweTdqZVBWdG41M3FfbT",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1NqbVFCNHJ2T0p4RjBuaXpSMmY2QmhZd3F1dElYY0NjZUZMUTBVY0swY2ZNUVM3RUpSOEtCbTRoVmZ3ZTBGYXItNXJqcHNVOFFyb0R5UHR5NjNMQ0ZEaUIweTdqZVBWdG41M3FfbTVjME1aYk5vXzRvcTluODZMVmIwcllJVHJOSlRsZ3lCV25FdlBPSnNNU1RfRXdXSTRycndES2t0em4zbWZjdTFuZF9yV3k5NmFPZnN3R3BQbw?oc=5",
         "type": "rss"
       }
     ]
