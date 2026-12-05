@@ -1,0 +1,16 @@
+{
+  "total_raw": 413,
+  "dup_title": 247,
+  "no_date": 0,
+  "too_old": 66,
+  "gate1_fail": 20,
+  "gate2_fail": 34,
+  "passed": 46,
+  "gate2_samples": [
+    "SK On Holds Music Festival in Hungary for Third Year - THE ELEC, Korea Electronics Industry Media",
+    "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance Australia",
+    "UBS Group AG Ceases to Be Substantial Holder in Pilbara Minerals on 2 December 2026 - Kalkine",
+    "Mitsubishi UFJ Financial Group Changes Substantial Holding in Pilbara Minerals to 9.79% as at 25 Nov",
+    "The 2027 Rivian R2 Borrows From the Past To Blaze a Trail Into the Future - Road & Track"
+  ]
+}
