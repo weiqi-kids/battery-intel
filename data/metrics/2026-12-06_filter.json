@@ -1,0 +1,16 @@
+{
+  "total_raw": 412,
+  "dup_title": 262,
+  "no_date": 0,
+  "too_old": 61,
+  "gate1_fail": 23,
+  "gate2_fail": 35,
+  "passed": 31,
+  "gate2_samples": [
+    "SINVO Korea Wins Gold Prize at Samsung SDI Innovation Competition - THE ELEC, Korea Electronics Indu",
+    "Samsung SDI Co Ltd (XSDG.HA) latest press releases and corporate news - Yahoo Finance UK",
+    "SK On Holds Music Festival in Hungary for Third Year - THE ELEC, Korea Electronics Industry Media",
+    "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance Australia",
+    "UBS Group AG Ceases to Be Substantial Holder in Pilbara Minerals on 2 December 2026 - Kalkine"
+  ]
+}

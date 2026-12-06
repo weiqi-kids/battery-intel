@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:54:12.222192Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "catl-2026-12-06-001",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October - CnEVPost",
+      "companies": [
+        "catl",
+        "byd"
+      ],
+      "related": {
+        "customers": [
+          "byd"
+        ],
+        "suppliers": [
+          "catl"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkY2S0tTWnc4X2pyaWQwQWNxV09YTFFVcDMwWWtjVThfT24zdWEtcUYwRmhFbDA2RGctT3lsenZ2X3JfRXdrSWJxUGhQZUd1SGxsMTNZVTFOeXc0QnNlTVc5UG40b1NYMTkzMlNIQTZoQVhQRXM4M0lIVm1vQ05XMENFOGQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "catl-2026-12-06-010",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
+      "companies": [
+        "catl",
+        "byd"
+      ],
+      "related": {
+        "customers": [
+          "byd"
+        ],
+        "suppliers": [
+          "catl"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-06-013",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_sales",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/"
+    },
+    {
+      "rank": 4,
+      "event_id": "catl-2026-12-06-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Why CATL Stock Matters As Chinese EV Battery Makers Push Into Europe - Yahoo Finance",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc3hSWGZzNnpWNW1kTzVlRkFBWms5emZUZE9VbzI2dllLYkxIVkxfUWpqeG5EbE1fWGNIMF9tZ2NTX2MyYmNSWnRGNWpOaG13cVB4NjZIZ2YxaE9BTGVPdXhXS3h2R01kUEdfaE95Ty1yaXoyNlpuQkMweWxJLWxrRUVjVGhDTTFBRnk4aGxrSHJxQ08wRjFhQzRMNA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "lg_energy-2026-12-06-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "LG Energy Solution shuts down global IT systems after cyberattack - The Korea Herald",
+      "companies": [
+        "lg_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ev_sales": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.75,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "byd",
+      "to": "catl",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 11,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "byd",
+        "count": 4
+      },
+      {
+        "id": "catl",
+        "count": 3
+      },
+      {
+        "id": "lg_energy",
+        "count": 2
+      },
+      {
+        "id": "samsung_sdi",
+        "count": 1
+      },
+      {
+        "id": "eve",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      },
+      {
+        "id": "cathode_material",
+        "count": 1
+      },
+      {
+        "id": "ev_sales",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 412,
+    "dup_title": 262,
+    "too_old": 61,
+    "gate1_blocked": 23,
+    "gate2_blocked": 35,
+    "passed": 31,
+    "pass_rate": "20.7%",
+    "gate2_block_rate": "23.3%",
+    "gate2_samples": [
+      "SINVO Korea Wins Gold Prize at Samsung SDI Innovation Competition - THE ELEC, Korea Electronics Indu",
+      "Samsung SDI Co Ltd (XSDG.HA) latest press releases and corporate news - Yahoo Finance UK",
+      "SK On Holds Music Festival in Hungary for Third Year - THE ELEC, Korea Electronics Industry Media",
+      "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance Australia",
+      "UBS Group AG Ceases to Be Substantial Holder in Pilbara Minerals on 2 December 2026 - Kalkine"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為比亞迪、寧德時代、LG新能源相關動態：「CATL, BYD lead ex-China EV battery market as Chinese supp...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps t...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps t...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "電動車銷量持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
