@@ -1,0 +1,16 @@
+{
+  "total_raw": 339,
+  "dup_title": 169,
+  "no_date": 0,
+  "too_old": 39,
+  "gate1_fail": 23,
+  "gate2_fail": 27,
+  "passed": 81,
+  "gate2_samples": [
+    "LG Energy Solution Restarts Factories After Cyberattack - Environment+Energy Leader",
+    "LG Energy Solution begins restoring global manufacturing operations following cyberattack - Intellig",
+    "Samsung SDI Co Ltd (XSDG.HA) latest press releases and corporate news - Yahoo Finance UK",
+    "SINVO Korea Wins Gold Prize at Samsung SDI Innovation Competition - THE ELEC, Korea Electronics Indu",
+    "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance Australia"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:32:32.328203Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "eve-2026-12-07-021",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Panasonic Energy sues EVE Energy in the US, extending battery patent fight to EVs - digitimes",
+      "companies": [
+        "eve",
+        "panasonic"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYklNMjBBRUc0bTQ0YW9hQnJiWHJPdTB0NTNfWVdyNXdiYUlqY3A3QjlnQktMUnlZN25kTkVJcXJ2U3lxOVNFdVhUaHN3YXB5cEdvYnJuYlJ3WEJvWXBrcVpxQUVOQ29EbTBJYWc3UUtkX2UzdlM1TG85THpoQWlKTU1sdWh4V1E?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_energy-2026-12-07-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production - The Record from Recorded Future News",
+      "companies": [
+        "lg_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtOWZfTzRCcE1nWUhSUVdfWUFBWjFEb3J2VWl0VFpqWUxicG1TTXN1cHZKRUxCVXNzbkpzTTdqakNOYkNJQXV1ajE5OVN2eFozc3luNzFKWXNZMGp2UmxuODNIUVk5UQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-07-040",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "New GM patent extends winter range by using brakes to heat the cabin",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/"
+    },
+    {
+      "rank": 4,
+      "event_id": "tesla-2026-12-07-052",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Tesla's Giga Shanghai rolls off 5 millionth vehicle, adding 1 million units in a year",
+      "companies": [
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-07-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Korean battery makers face weak EV outlook as Chinese rivals gain ground - Chosunbiz",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1lydW5maF9IUEphT28zZFFzWjRlR182Mkw4WGJxd0NnU3JEVjljLWVyT2J4MlJlcXppU2hNZVl3WjFpVTRIRWlrMzlDTW9HSnRxdDF0S1Ftc25aU0t0TjVQSlBUeEtVVDhKdmhFd041X044TkpSaXl6SFVpUG40bWt30gGWAUFVX3lxTE5tRVhHU0QybDVoRzZCTlRuTXBDeU9ZNUozU2FxenUxaERSSEdvVHdsck1MN3BMTlhMdjBrdERtb1dSSkJVMmVBOE11aDRJTDdoRTZLREo1YVVFSEhFZFBidzNqdGRPd1hLc1otLUJ5RGtfNGdiTHQ0R2U3REVEcmdhX0o2WF91VU9STDVUVGxrdlJwSWE3dw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 53,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 65,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 59,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "lg_energy",
+        "count": 18
+      },
+      {
+        "id": "tesla",
+        "count": 9
+      },
+      {
+        "id": "nio",
+        "count": 4
+      },
+      {
+        "id": "eve",
+        "count": 2
+      },
+      {
+        "id": "byd",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 53
+      },
+      {
+        "id": "cathode_material",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 339,
+    "dup_title": 169,
+    "too_old": 39,
+    "gate1_blocked": 23,
+    "gate2_blocked": 27,
+    "passed": 81,
+    "pass_rate": "47.6%",
+    "gate2_block_rate": "15.9%",
+    "gate2_samples": [
+      "LG Energy Solution Restarts Factories After Cyberattack - Environment+Energy Leader",
+      "LG Energy Solution begins restoring global manufacturing operations following cyberattack - Intellig",
+      "Samsung SDI Co Ltd (XSDG.HA) latest press releases and corporate news - Yahoo Finance UK",
+      "SINVO Korea Wins Gold Prize at Samsung SDI Innovation Competition - THE ELEC, Korea Electronics Indu",
+      "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 65 則事件，焦點為LG新能源、特斯拉、蔚來相關動態：「Panasonic Energy sues EVE Energy in the US, extending bat...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Panasonic Energy sues EVE Energy in the US, extending battery patent fight to...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Battery giant LG Energy Solution restarts some factories after cyberattack ha...（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
