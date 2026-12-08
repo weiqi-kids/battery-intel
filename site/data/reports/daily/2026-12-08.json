@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:07:54.004185Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "byd-2026-12-08-075",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Six Months With A BYD Sealion 7 BEV",
+      "companies": [
+        "byd",
+        "tesla"
+      ],
+      "related": {
+        "customers": [
+          "tesla"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/07/six-months-with-a-byd-sealion-7-bev/"
+    },
+    {
+      "rank": 2,
+      "event_id": "byd-2026-12-08-004",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "CATL and BYD Expand Global Lead as Chinese Battery Share Jumps 57% Outside China - CarbonCredits.com",
+      "companies": [
+        "byd",
+        "catl"
+      ],
+      "related": {
+        "customers": [
+          "byd"
+        ],
+        "suppliers": [
+          "catl"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzJ6eFN2VnJINlQ1U3VVZzBXeFNNNkw0ZkpRYWdwSEExSTZuM3dhWmhpakxNYWdHWV9qNkR0dkxkdWdldmZOaWhHX3lDdjdvd3AwMFQ2SlNrYk9TdldYOTNjeE8yUldXWWRSWkVFVEZNTmZmZTYyS25xTnE2bmNsa3g1TWZ1LTFpMHc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "basf-2026-12-08-005",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "BASF begins delivering cathode active materials to CATL from its German plant - Charged EVs",
+      "companies": [
+        "basf",
+        "catl"
+      ],
+      "related": {
+        "customers": [
+          "catl"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "cathode_material",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1ZjaExETU1ZTElKMUdmaE5DY3kyQlk5VUd3QUhwWEJ0UzZIM2locEFQYmxlQkZ5d19GUjBjVy1sVGY5eGJiZGdCakJaUzFFSnhoZm1kOXpBbk1tZXg5ckItQTJsSU9SbV9WZ2hGNzFwVnhGRFhSc0tMNkYyU1pqUTZ1VjdqTjJFY1JVN1gzLUNIUEhiV29pSm5UVXJ0ckFCcGdUeWVzcjdGM0IzdklF?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rivian-2026-12-08-030",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Rivian's Autonomy & AI Day Is an Event Entirely Dedicated to Tesla Owners, Showing What's at Stake - autoevolution",
+      "companies": [
+        "rivian",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcGJHc3BxOEY2SHg1ZGRJUWpCcVd1MHhxQVVxOUl6c2tWUnYzSEdScF9uWHdvaHBGUzN1X1l1anBDSHhNeEQ0ZkFKcTFBdmxoVjVXWUk3Xy05ZlJRV3pPUC1PSDRIbGUzc1Rmd09fZ2dkdVF2OWJSYk9ka2JvNGxQZHJVM1dTUktyVFFTNmpwUjA0azFHUkhSeFZtSUZBbGp1OFlrV1RCZ2ZaR0ZsdXhoS1gxRklBZG9VcUtzbHRtTWxNWVpaUEU3TERqbGxBbGlpZDQ2Ui1HT1Y5Zw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "volkswagen-2026-12-08-031",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Rivian-VW Software Deal Faces Boardroom ‘Power Struggle’: Report - Electric Vehicles",
+      "companies": [
+        "volkswagen",
+        "rivian"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cathode_material",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXNTa2E0aWUwTEhZSDdDMkVPbHZQRVhfdzBxa1dyeEg3UHVySi0tVkk3SWZzcGpTamFrSXQwNVFFUVFoVGJCdThlV3liZENMZDFsX3RhaVZrUE9zR1Z2YzBxZjNiWmdDbERlVVUzMXN6WVVncml3WkJYMmlLMFZNWE1jOGFpTkxWV1U2aTJNMnBLQWdRXzFsU21xU1pDYVk?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 80,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 83,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 73,
+      "negative": 6
+    },
+    "top_companies": [
+      {
+        "id": "catl",
+        "count": 8
+      },
+      {
+        "id": "tesla",
+        "count": 8
+      },
+      {
+        "id": "volkswagen",
+        "count": 8
+      },
+      {
+        "id": "lg_energy",
+        "count": 7
+      },
+      {
+        "id": "nio",
+        "count": 6
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 80
+      },
+      {
+        "id": "cathode_material",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 416,
+    "dup_title": 219,
+    "too_old": 52,
+    "gate1_blocked": 21,
+    "gate2_blocked": 26,
+    "passed": 98,
+    "pass_rate": "49.7%",
+    "gate2_block_rate": "13.2%",
+    "gate2_samples": [
+      "Did LG Energy Solution Have Core Data Compromised? Samsung and SK Also Urged to Conduct Emergency Ch",
+      "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
+      "LG Energy Solution Restarts Factories After Cyberattack - Environment+Energy Leader",
+      "Samsung SDI Co Ltd (XSDG.HA) latest press releases and corporate news - Yahoo Finance UK",
+      "SINVO Korea Wins Gold Prize at Samsung SDI Innovation Competition - THE ELEC, Korea Electronics Indu"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 83 則事件，焦點為寧德時代、特斯拉、福斯相關動態：「Six Months With A BYD Sealion 7 BEV」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Six Months With A BYD Sealion 7 BEV（電池產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "CATL and BYD Expand Global Lead as Chinese Battery Share Jumps 57% Outside Ch...（電池產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

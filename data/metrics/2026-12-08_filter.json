@@ -1,0 +1,16 @@
+{
+  "total_raw": 416,
+  "dup_title": 219,
+  "no_date": 0,
+  "too_old": 52,
+  "gate1_fail": 21,
+  "gate2_fail": 26,
+  "passed": 98,
+  "gate2_samples": [
+    "Did LG Energy Solution Have Core Data Compromised? Samsung and SK Also Urged to Conduct Emergency Ch",
+    "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
+    "LG Energy Solution Restarts Factories After Cyberattack - Environment+Energy Leader",
+    "Samsung SDI Co Ltd (XSDG.HA) latest press releases and corporate news - Yahoo Finance UK",
+    "SINVO Korea Wins Gold Prize at Samsung SDI Innovation Competition - THE ELEC, Korea Electronics Indu"
+  ]
+}

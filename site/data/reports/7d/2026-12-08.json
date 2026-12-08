@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-08",
+  "date_range": {
+    "start": "2026-12-02",
+    "end": "2026-12-08"
+  },
+  "generated_at": "2026-12-08T20:07:54.126686Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "tesla-2026-12-02-023",
+      "date": "2026-12-02",
+      "title": "LG Energy Solution Adds Honda HEV Prismatic Battery Deal After Tesla Win - BASENOR - Tesla Accessories",
+      "importance_score": 0.9
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "byd",
+      "company_b": "catl",
+      "co_mention_count": 5,
+      "rank": 2
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 254,
+      "last_week": 206,
+      "week_over_week_change": "+23%",
+      "sentiment_this_week": 0.02
+    },
+    "cathode_material": {
+      "this_week": 20,
+      "last_week": 7,
+      "week_over_week_change": "+186%",
+      "sentiment_this_week": 0.0
+    },
+    "ev_sales": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.75
+    }
+  },
+  "company_7d_summary": {
+    "byd": {
+      "event_count": 18,
+      "sentiment_avg": 0.09,
+      "rank": 6
+    },
+    "catl": {
+      "event_count": 21,
+      "sentiment_avg": 0.07,
+      "rank": 3
+    },
+    "samsung_sdi": {
+      "event_count": 19,
+      "sentiment_avg": 0.03,
+      "rank": 5
+    },
+    "rivian": {
+      "event_count": 10,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "nio": {
+      "event_count": 21,
+      "sentiment_avg": -0.08,
+      "rank": 4
+    },
+    "sk_on": {
+      "event_count": 4,
+      "sentiment_avg": -0.25,
+      "rank": 10
+    },
+    "pilbara": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "volkswagen": {
+      "event_count": 14,
+      "sentiment_avg": 0.04,
+      "rank": 7
+    },
+    "tesla": {
+      "event_count": 28,
+      "sentiment_avg": 0.03,
+      "rank": 1
+    },
+    "eve": {
+      "event_count": 9,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "lg_energy": {
+      "event_count": 28,
+      "sentiment_avg": 0.04,
+      "rank": 2
+    },
+    "panasonic": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "ganfeng": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "basf": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 14
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 449,
+        "last": 401,
+        "change_pct": 12.0
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-02",
+      "event_count": 78,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 95,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 66,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-05",
+      "event_count": 26,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-06",
+      "event_count": 25,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-07",
+      "event_count": 76,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-08",
+      "event_count": 83,
+      "sentiment_avg": -0.03
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-02 ~ 2026-12-08）共 449 則事件，重點為「LG Energy Solution Adds Honda HEV Prismatic Bat...」。SK創新情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "SK創新",
+        "reason": "本週情緒偏負面（-0.2），共 4 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "比亞迪",
+        "reason": "本週出現 18 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "寧德時代",
+        "reason": "本週出現 21 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
