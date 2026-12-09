@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-09",
+  "total_events": 86,
+  "by_company": {
+    "catl": {
+      "count": 6,
+      "sentiment_avg": 0.0
+    },
+    "eve": {
+      "count": 9,
+      "sentiment_avg": 0.0
+    },
+    "lg_energy": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "samsung_sdi": {
+      "count": 7,
+      "sentiment_avg": 0.0
+    },
+    "sqm": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "pilbara": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "byd": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "rivian": {
+      "count": 13,
+      "sentiment_avg": 0.0
+    },
+    "tesla": {
+      "count": 8,
+      "sentiment_avg": 0.06
+    },
+    "nio": {
+      "count": 6,
+      "sentiment_avg": -0.33
+    },
+    "volkswagen": {
+      "count": 6,
+      "sentiment_avg": 0.08
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 77,
+      "sentiment_avg": -0.02
+    },
+    "cathode_material": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "byd",
+      "to": "tesla",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ]
+}

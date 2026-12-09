@@ -1,0 +1,16 @@
+{
+  "total_raw": 416,
+  "dup_title": 212,
+  "no_date": 0,
+  "too_old": 49,
+  "gate1_fail": 27,
+  "gate2_fail": 24,
+  "passed": 104,
+  "gate2_samples": [
+    "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
+    "LG Energy Solution Restarts Factories After Cyberattack - Environment+Energy Leader",
+    "SINVO Korea Wins Gold Prize at Samsung SDI Innovation Competition - THE ELEC, Korea Electronics Indu",
+    "Northern Trust Company Ceases to Be Substantial Holder in Pilbara Minerals on 3 December 2026 - Kalk",
+    "UBS Group AG Ceases to Be Substantial Holder in Pilbara Minerals on 2 December 2026 - Kalkine"
+  ]
+}

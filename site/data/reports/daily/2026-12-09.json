@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:12:53.930315Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tesla-2026-12-09-063",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Automakers' November shares of China's NEV exports: BYD leads with 30.7%, Tesla falls to 5.7%",
+      "companies": [
+        "tesla",
+        "byd"
+      ],
+      "related": {
+        "customers": [
+          "tesla"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports/"
+    },
+    {
+      "rank": 2,
+      "event_id": "tesla-2026-12-09-065",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Automakers' share in China's NEV market in November: BYD leads with 22%, Tesla returns to top 10",
+      "companies": [
+        "tesla",
+        "byd"
+      ],
+      "related": {
+        "customers": [
+          "tesla"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/09/automakers-share-china-nev-market-nov-2026/"
+    },
+    {
+      "rank": 3,
+      "event_id": "catl-2026-12-09-002",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "CATL, EVE Unveil Smart Heavy-Truck Battery Tech - Battery Technology",
+      "companies": [
+        "catl",
+        "eve"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3Z6M1MyczdhandrNW1BRXBjM0lROURrV0NGb1RMOEZDV2V0RHlnaWs5eVN4ZU5nUlFrODBkVVB5VVFaRDlFVHJ3MmJVSnR0RG16el9pOWMwaFhVUjVwTF9pY2xGTDRVQWhVUkJxOV9CcDlDWjFuY3NqUDIwY0o0aHBPMHR2bE1GdTN6bHZINWpNNkd5dlBpSjc4eHlzMTBJaXc4OHRqQ2h0cDF5Mzh5d1hOSV9DUkc0RTVwaTg4YUFqTXpWSXUwdmowTEx1cnc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rivian-2026-12-09-031",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Rivian rolls out supervised self-driving tech to catch Tesla, unveils R2-based robotaxi for Uber - Automotive News",
+      "companies": [
+        "rivian",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTF6VDNOcHdTZEl4a055QXJhQWlmLTN4ZWNQQXE5ZHByUnZSTC1wb3FFYjFxY0g5b0tHa1BOOXpYS2xVcVhBRDBfQnpHOVkyYzAtQVh2NDVHazBYVzF5bE1GVDB1NW5TT2pFdFdJc0kzUk9IaWRDUzdTb3dXejNndGVYaHJvZmtWRzVOOFRYMA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "nio-2026-12-09-041",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "NIO on track to extend losses to seventh straight session (NIO:NYSE) - Seeking Alpha",
+      "companies": [
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkZDR1BMTmQxekRkZTlaSXd3OFFuSXVvbzVBWlRnTUNMOG54YkFYUVNFVXFCNUx1bG9idGczUlF0Vm9KbkFLQm9oN2NWTVg0cTNwVW96TW9rTDVLeVNJSXkzcXhfOHpKbUNHbHFtbUllczFUVzR2QUtpWUJvQ0pnNTZ3cFVoZnZ1Y1hnVkc2cm1leHBRTkcxa2tJbw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 77,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "byd",
+      "to": "tesla",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 86,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 75,
+      "negative": 6
+    },
+    "top_companies": [
+      {
+        "id": "rivian",
+        "count": 13
+      },
+      {
+        "id": "eve",
+        "count": 9
+      },
+      {
+        "id": "tesla",
+        "count": 8
+      },
+      {
+        "id": "samsung_sdi",
+        "count": 7
+      },
+      {
+        "id": "catl",
+        "count": 6
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 77
+      },
+      {
+        "id": "cathode_material",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 416,
+    "dup_title": 212,
+    "too_old": 49,
+    "gate1_blocked": 27,
+    "gate2_blocked": 24,
+    "passed": 104,
+    "pass_rate": "51.0%",
+    "gate2_block_rate": "11.8%",
+    "gate2_samples": [
+      "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
+      "LG Energy Solution Restarts Factories After Cyberattack - Environment+Energy Leader",
+      "SINVO Korea Wins Gold Prize at Samsung SDI Innovation Competition - THE ELEC, Korea Electronics Indu",
+      "Northern Trust Company Ceases to Be Substantial Holder in Pilbara Minerals on 3 December 2026 - Kalk",
+      "UBS Group AG Ceases to Be Substantial Holder in Pilbara Minerals on 2 December 2026 - Kalkine"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 86 則事件，焦點為Rivian、億緯鋰能、特斯拉相關動態：「Automakers' November shares of China's NEV exports: BYD l...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Automakers' November shares of China's NEV exports: BYD leads with 30.7%, Tes...（電池產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Automakers' share in China's NEV market in November: BYD leads with 22%, Tesl...（電池產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
