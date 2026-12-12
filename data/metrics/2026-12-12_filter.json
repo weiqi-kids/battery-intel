@@ -1,11 +1,11 @@
 {
-  "total_raw": 417,
-  "dup_title": 245,
+  "total_raw": 835,
+  "dup_title": 529,
   "no_date": 0,
-  "too_old": 50,
-  "gate1_fail": 20,
-  "gate2_fail": 28,
-  "passed": 74,
+  "too_old": 99,
+  "gate1_fail": 40,
+  "gate2_fail": 58,
+  "passed": 109,
   "gate2_samples": [
     "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
     "LG Energy Solution Restarts Factories After Cyberattack - Environment+Energy Leader",

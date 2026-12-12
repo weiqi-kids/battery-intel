@@ -1,5 +1,462 @@
 [
   {
+    "id": "lg_energy-2026-12-12-001",
+    "date": "2026-12-12",
+    "companies": [
+      "lg_energy"
+    ],
+    "topics": [
+      "ev_sales",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TEN 610 | EV Sales Grow Globally, LiveWire’s Chapter 11, LG Energy Solution Hacked - Transport Evolved",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFI3dDhlVlIyM2NBbW9RQlNtUF92MkhNTGpQdFE0eTM2U2NqNUYwbDI0UEY0bnR1dXRGZmpORkQ1bnpRSGIyNHFlOEY3X2RTOWFEc2Rfc3RVUVBud2FoMHN0QlR3b0s5QWVCaU01c2",
+    "sources": [
+      {
+        "name": "lg_energy",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFI3dDhlVlIyM2NBbW9RQlNtUF92MkhNTGpQdFE0eTM2U2NqNUYwbDI0UEY0bnR1dXRGZmpORkQ1bnpRSGIyNHFlOEY3X2RTOWFEc2Rfc3RVUVBud2FoMHN0QlR3b0s5QWVCaU01c2dSTnVRSkJHdmpmMWlUeHNVdDBsOUlHZ1ZGMHJuZ3A4b0FhMUtxaXo2UDBFa2tQWndyYjNsZnlfd1VxdWxpaEpBdmYtUFgyN1BmVTg2Qm55QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_energy-2026-12-12-002",
+    "date": "2026-12-12",
+    "companies": [
+      "lg_energy"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "LG Energy Solution Cyberattack: 87 Hours Down, Chips Next? - shattered.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFVha3dwU0lWRmpYeVJqZ0FtcWNVangzcXJrbzhhckZHY2h6SUJUMWNqZ2N6LXZOSHJSVi1XWE1HWUtWQkU2cHpXcFU3TXF0RDdHSXVCRHFHaml5d3R4ZG1BUElGUklySF9zNTN1cH",
+    "sources": [
+      {
+        "name": "lg_energy",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFVha3dwU0lWRmpYeVJqZ0FtcWNVangzcXJrbzhhckZHY2h6SUJUMWNqZ2N6LXZOSHJSVi1XWE1HWUtWQkU2cHpXcFU3TXF0RDdHSXVCRHFHaml5d3R4ZG1BUElGUklySF9zNTN1cHptNmVlZjRUbTEzY0hWdE9idU9hSG1ud3ExWEtZSVh0WUNqQWV4Qkw4TXdObw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-12-003",
+    "date": "2026-12-12",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI Wins Korea Presidential Award for EV Battery Technology - Machine Maker",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3U1bnl6SlVvNGFaVklMLVp2NTd0cUtPTUszeTA1bjVwUlljUEd6aTFndVFlZ1pLczFkY25waWNUX2txWWFuUml2djBkdnpVNTdhaFB3RWRIMDJxUEFUYlJVak9wY045QXRxYlJRT0",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3U1bnl6SlVvNGFaVklMLVp2NTd0cUtPTUszeTA1bjVwUlljUEd6aTFndVFlZ1pLczFkY25waWNUX2txWWFuUml2djBkdnpVNTdhaFB3RWRIMDJxUEFUYlJVak9wY045QXRxYlJRT0hNRkJvUlA4RkdpRlprS0ZfVV9MeEhZMkppbDNtb3ROeXFtdkxQWXdRSkowOXktNklwQkFz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-004",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New battery that ‘shouldn’t exist’ can be charged in as little as 36 seconds - WhichCar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnJfWmFMU3RoV3ZHNFpVaVgyTkJSRzJHWUNYYlplUHByZ1JCRDFCWEdsckdyTFNEN1FDWElLSkh2aHppNTVVUmFjOHhvajU4ZDFsQlRxV1pGUHhlTFdZci1HT3FTV2dCSno3T0x4X3",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnJfWmFMU3RoV3ZHNFpVaVgyTkJSRzJHWUNYYlplUHByZ1JCRDFCWEdsckdyTFNEN1FDWElLSkh2aHppNTVVUmFjOHhvajU4ZDFsQlRxV1pGUHhlTFdZci1HT3FTV2dCSno3T0x4X3dtM2t4U0ZaSHVKcGJnb3NLNmtsQldwR0Q0bG5pQ2JB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-12-005",
+    "date": "2026-12-12",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD's next-gen Dolphin EV spotted in China with a European look and potential Flash Charging [VIDEO] - CarNewsChina.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNZFNoUFBQYkNaVTFWeTZ1bmlneVdmY0VOeFpLOWNHWlRGdkVxMUpVcGhUQnlRSGFLSG9WSHo4c1Q3ZGNRdlA3V2JiWGV2NUxZelBHbUNlU29EYkZxYWF6ZExCc211OHAxNGlhRS05Rm",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZFNoUFBQYkNaVTFWeTZ1bmlneVdmY0VOeFpLOWNHWlRGdkVxMUpVcGhUQnlRSGFLSG9WSHo4c1Q3ZGNRdlA3V2JiWGV2NUxZelBHbUNlU29EYkZxYWF6ZExCc211OHAxNGlhRS05RmZvc1VGNHozQ3FlUE9nNmo2dHBpUUxOMTNZTFRNeE1uYUtvT3ZhWnJkMEl2S3cwbXRzdUwzZGtFMklWYmFPLVFkbnlNeVpnTVpmc1BuV2U0TEVzeU5vQ2prNU5zYjhHWVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-12-006",
+    "date": "2026-12-12",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why Rivian CEO RJ Scaringe bet that winning in self-driving will be the key to winning in electric vehicles - Fortune",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fVTY3T1ViWUx3dGltMC1wZ0ltRjZqODl4N1BLblFpZlFoVU5GTjNITGJfNlU3aVVxZFluZ0xmQkk0d2JjS003UXU0SUFubkJzODVxYlNQUW1Lb2Fmd1loUGZjc2I?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fVTY3T1ViWUx3dGltMC1wZ0ltRjZqODl4N1BLblFpZlFoVU5GTjNITGJfNlU3aVVxZFluZ0xmQkk0d2JjS003UXU0SUFubkJzODVxYlNQUW1Lb2Fmd1loUGZjc2I?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-12-007",
+    "date": "2026-12-12",
+    "companies": [
+      "tesla",
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lucid Tops Consumer Reports Road Tests, With Tesla 10th and Rivian 11th - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkVENC1MMlhUU2ZGSnJWV2c1azhXRzdYQWpuZTRxako4a2pTV1dvSjVkQUxXOU1qN2N1YjVvMHc4Wi11dVhHRjQ4YnQ4WDhUMEtmeUUwcVRIWkF4emUyMHQxb0xCY25LdWVGVk1sOT",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkVENC1MMlhUU2ZGSnJWV2c1azhXRzdYQWpuZTRxako4a2pTV1dvSjVkQUxXOU1qN2N1YjVvMHc4Wi11dVhHRjQ4YnQ4WDhUMEtmeUUwcVRIWkF4emUyMHQxb0xCY25LdWVGVk1sOTZPOGU1bTVCZ2tid2ptMENhX0VLWHJoaG1XTDZWbWIyV2VoTGRTRGE3N1JvMHNvWm90ZFh4S0dYUEZpZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-12-008",
+    "date": "2026-12-12",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly - CnEVPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnNVaVMxbGpBYUVDV05VOEVPMW5jNV9uSlpiNVRpdjJlc3hfR1E0VEdmWDFwZnJ4aXFoODhlOXpWaFI5MTJDUFpaRGw3bkNKY3JCLU43Y09ydjEwUW1JX1FqLWVHWUxyV0REZWxTS2",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnNVaVMxbGpBYUVDV05VOEVPMW5jNV9uSlpiNVRpdjJlc3hfR1E0VEdmWDFwZnJ4aXFoODhlOXpWaFI5MTJDUFpaRGw3bkNKY3JCLU43Y09ydjEwUW1JX1FqLWVHWUxyV0REZWxTS284X0NTanRKU292ZlVjM2J4SVlFb2plbkl5amN5U2czUFpyVklz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-12-009",
+    "date": "2026-12-12",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio’s Venture With Chery and JAC Follows January Pact, Leaves 15% Unnamed - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVRpOTdTeUdNYXk4aUFuZzlyS1dQWVdjUXNYdTdrQ2lEaHRDb2xzNUkyZGYwS3RlaW5QM21uc2hsRzZQcjhSc0JQZDRKLUFhdjBMbmRaLU5QekVXY1V0WENmNENEaGZEUkppT05XTG",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVRpOTdTeUdNYXk4aUFuZzlyS1dQWVdjUXNYdTdrQ2lEaHRDb2xzNUkyZGYwS3RlaW5QM21uc2hsRzZQcjhSc0JQZDRKLUFhdjBMbmRaLU5QekVXY1V0WENmNENEaGZEUkppT05XTGdROEpmYVFOdmZEa1JLWTgwcS1NODY0Wlg1c1EyQ1NINGFqNkhKamhVOXMzc1RoRWVqM3pLY1RIYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-12-010",
+    "date": "2026-12-12",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Chief Digital Architect Leaves After 12 Years Working on Every EV Model - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXR5dFZIeG9zT212SFpJcFFLUHR0eWhfRkFMMUR4SE8wenpzekNBUzhqSW5IR2F0Ul9aLUsybVJOVXNCVDI4WFNlWXNqdzBRaTNwYnY0QjRXZFNvRl85Y19ZOVEyZ2EtVUxUbUstX0",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXR5dFZIeG9zT212SFpJcFFLUHR0eWhfRkFMMUR4SE8wenpzekNBUzhqSW5IR2F0Ul9aLUsybVJOVXNCVDI4WFNlWXNqdzBRaTNwYnY0QjRXZFNvRl85Y19ZOVEyZ2EtVUxUbUstX0JzTzNkS19LQTJaamFGQXpmOW5UMFZVYmNMRXgtUEh4RzE4SUlkeU9pdXZKZ0p2WTNaY3dXdl8wak9DRUo5cGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-011",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/IVECO_S_banner.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Spanish logisti",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-012",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/brazil_main.png?w=1600\" /></div><p class=\"wp-block-paragraph\">This week, the Geely-owned Zeekr brand surpassed ",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-12-013",
+    "date": "2026-12-12",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
+    "summary": "Chevy’s Model Y rival was once one of the best-selling non-Tesla EVs in the United States. It’s now a used bargain.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-014",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026121213084448.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The 900L starts at 289,800 yuan ($43,200) with a limited-time ",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/12/lynk-co-launches-900l-hybrid-suv/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-12-015",
+    "date": "2026-12-12",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026121212194780.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The collector's edition is priced at 181,800 yuan ($27,100) in",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/12/nio-firefly-launches-glow-rod-edition-sells-out-instantly/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-016",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026121211093633.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The move is intended to gain insight into a US bill and to rem",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-12-017",
+    "date": "2026-12-12",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
+    "summary": "<p>Elon Musk took to X to debunk rumors regarding the now-terminated Tesla-SpaceX merger. The CEO spelled out simply that the report, which claimed Musk was more explicitly involved in the talks, was ",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-018",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
+    "summary": "<p>What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas?</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-019",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility",
+    "summary": "<p>California’s Enersponse evaluation shows why customer load, estimated demand response and planning capability are different measures of grid flexibility.</p>\n<p>The post <a href=\"https://cleantechn",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/12/californias-300-mw-of-customer-load-wasnt-300-mw-of-grid-flexibility/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-020",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
+    "summary": "<p>Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia&#8217;s progress towards its renewable energy target. Eve",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-021",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
+    "summary": "<p>XPENG officially establishes its Hong Kong R&#38;D Centre at Hong Kong Science Park, aiming to build its largest international R&#38;D hub, leveraging Hong Kong&#8217;s advantages as an internation",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/11/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-022",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+    "summary": "<p>Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announc",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-023",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "France considers 25 MW grid connections for hybrid solar and storage",
+    "summary": "<p>France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW lim",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-024",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tracker evolution",
+    "summary": "<p>Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/12/tracker-evolution/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung_sdi-2026-12-11-001",
     "date": "2026-12-11",
     "companies": [
@@ -1279,6 +1736,106 @@
       {
         "name": "pv_magazine",
         "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-11-068",
+    "date": "2026-12-11",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Qair, CATL sign contracts for 200MW/800MWh Polish battery projects - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHd0eXZMNUdBTC1jLW1GVUVwNm50NFRQUjEwVU8wUElXdDlGcS1qWExtNUEwME8tNnFENzVlUFhaV2RWaXBrcER6Mld6clhYTmRxRVRxbGdDVHVReGptbnZyQjBwTXQwZ1BWOXNlZm",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHd0eXZMNUdBTC1jLW1GVUVwNm50NFRQUjEwVU8wUElXdDlGcS1qWExtNUEwME8tNnFENzVlUFhaV2RWaXBrcER6Mld6clhYTmRxRVRxbGdDVHVReGptbnZyQjBwTXQwZ1BWOXNlZm94TTR6VEtRU1V1d2h6Nk5tcC13?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-11-069",
+    "date": "2026-12-11",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Synopsys Partners With Samsung SDI on Battery Manufacturing Simulation - thelec.net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40VEpXQ3dSaXUxN1I2RnRjUXlSM3hlZWxaeUoyWFdEcUVHOUxGeVpKUTliMW9lalcwcW83VWpmMW9mcnU3SnE5MU9lczAxVW4ybTRYeUJWcUNnOERNU2cyVlFiblhCdU0?oc=5\" targ",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40VEpXQ3dSaXUxN1I2RnRjUXlSM3hlZWxaeUoyWFdEcUVHOUxGeVpKUTliMW9lalcwcW83VWpmMW9mcnU3SnE5MU9lczAxVW4ybTRYeUJWcUNnOERNU2cyVlFiblhCdU0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ganfeng-2026-12-11-070",
+    "date": "2026-12-11",
+    "companies": [
+      "ganfeng"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ganfeng Lithium (01772.HK) adds RMB 840 million in guarantees; offshore bond issuance completed - 富途牛牛",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXhMU01JLXdaOGE0UWxfT3llYkZCcS1HZXIzR29wZDUwb0FTbHRNUWlMRFhzLVpNTkZ6bW9qUFBZdElnRnVrV05icXF5WEttYjB3eXk2eVFxcXRlZWh4WUdTWGg1SGhab2dPZzQ5aX",
+    "sources": [
+      {
+        "name": "ganfeng",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXhMU01JLXdaOGE0UWxfT3llYkZCcS1HZXIzR29wZDUwb0FTbHRNUWlMRFhzLVpNTkZ6bW9qUFBZdElnRnVrV05icXF5WEttYjB3eXk2eVFxcXRlZWh4WUdTWGg1SGhab2dPZzQ5aXNBY3I4a0tIaG5rcm9TeGhhU1R6NXBLejMyTnc4bHBFX29NUkJMXzY2X3FGMklXUWhBR05pXw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-11-071",
+    "date": "2026-12-11",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Firefly unveils new 'Glow Rod' edition limited to only 3 units - CnEVPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFB6alhNTTFFb2x4YTdScHJkNm9OMVBWdUdqQXJ5bkstUm44NTFuSUxPX3U0NGlyVVFyanBhOTJDUmxmVzk3eEdodC1zMVFVb2tzTXB2RzZsVzJFQzAwRS16OE5zYUpLZXppTW1aSjBxek",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6alhNTTFFb2x4YTdScHJkNm9OMVBWdUdqQXJ5bkstUm44NTFuSUxPX3U0NGlyVVFyanBhOTJDUmxmVzk3eEdodC1zMVFVb2tzTXB2RzZsVzJFQzAwRS16OE5zYUpLZXppTW1aSjBxekFRcXE0VWJ6Sg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-11-072",
+    "date": "2026-12-11",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Firefly unveils new 'Glow Rod' edition limited to only 3 units",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026121111531797.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The model will go on sale in China on December 12, with a pric",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/11/nio-firefly-unveils-glow-rod-edition/",
         "type": "rss"
       }
     ]
@@ -4843,6 +5400,102 @@
       {
         "name": "nio",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHREOWNHZnZnQThobzdmcVdiUURxTktnOG1nYmpjakNzQjRYdEhmbHdQTmtHVkJpcmxmWHd0R1lqUWZUVWhFbGd4bGFyZlNJY2xQM2NiT0c5VFByWHZhWVNTVEVtM1B3UlpVa3ZaMmt2VzlkMTI2QW9nWGd6SDUtZTlNSTlhYl9ORU1zMjBLWlNzMUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-09-096",
+    "date": "2026-12-09",
+    "companies": [
+      "catl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Indonesia’s Prabowo launches battery cell plant backed by CATL consortium - Mining.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUZ0NkVFNXYxQmhxTzhEWlE1NFJ6Ui14Z0dhdDVEQlJVTEdyZHVYdWZ4OG00cXhkem1Ebkt6am9ISkdhejhlUVAybTl6QzNiUHpldkh1Yno4Rmg4RnNZZlNNY094ZmV2d3d5TkhHU0",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUZ0NkVFNXYxQmhxTzhEWlE1NFJ6Ui14Z0dhdDVEQlJVTEdyZHVYdWZ4OG00cXhkem1Ebkt6am9ISkdhejhlUVAybTl6QzNiUHpldkh1Yno4Rmg4RnNZZlNNY094ZmV2d3d5TkhHU0R5dGVidDhMLWgzdXlnNDdMdE52VFpBbVBEUXZkQjdKN1V2dGVFd0EzVENnRXFxYmx5WHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-09-097",
+    "date": "2026-12-09",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI reports 18-fold cycle-life gain for sodium batteries - bestmag.co.uk",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE40UzlTRk1hOTQtLVkzX2lxc3A1dDFWQlNGOXZ2N2Q0MThzWENzSjE0TDNlWkI4eWpBeTNDLVFKVFZmRzZjVVZ0Wk9lX20ycDdseEcxeDhVTlpQSWFHaHRqM01YWXdvd3NYSW9VcGZyNl",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40UzlTRk1hOTQtLVkzX2lxc3A1dDFWQlNGOXZ2N2Q0MThzWENzSjE0TDNlWkI4eWpBeTNDLVFKVFZmRzZjVVZ0Wk9lX20ycDdseEcxeDhVTlpQSWFHaHRqM01YWXdvd3NYSW9VcGZyNlVrUWRhdGZ1ZHZTYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-09-098",
+    "date": "2026-12-09",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rivian reveals Point to Point, enhanced AI, and Driverless Rideshare Vehicle - Rivian",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbjROV2VUUE1WSEM1TVJjeXo1OWI4SXc2SXZwWmZTaEN4M09QRGxWbzdzbFNtMkNPSHJmOUNYTEE2M2dUOTZ4Z2dKZVZCSEFxMHV1MlhuTHo1NTh6MkgwYmc3NFFTZk9ud3c3TVA5cT",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbjROV2VUUE1WSEM1TVJjeXo1OWI4SXc2SXZwWmZTaEN4M09QRGxWbzdzbFNtMkNPSHJmOUNYTEE2M2dUOTZ4Z2dKZVZCSEFxMHV1MlhuTHo1NTh6MkgwYmc3NFFTZk9ud3c3TVA5cTFTZmoyRXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-09-099",
+    "date": "2026-12-09",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Rivian unveils D2 robotaxi as part of autonomous vehicle agreement with Uber (RIVN:NASDAQ) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTFJMFZxbmdRSktaRWhhLU1qNWNGcE1YQUMxS2FzbmlfR1NzOGNoNE42RFNKTnBpdTV5dlNtZEN5SkR4VGlyaDVWVlRkbFFxQUVUR29tUkVIcU9zcVVTOFppMGh4cGNHQ29IZGwzTz",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTFJMFZxbmdRSktaRWhhLU1qNWNGcE1YQUMxS2FzbmlfR1NzOGNoNE42RFNKTnBpdTV5dlNtZEN5SkR4VGlyaDVWVlRkbFFxQUVUR29tUkVIcU9zcVVTOFppMGh4cGNHQ29IZGwzTzd6UUc4bk9Ba0Rjb3habERaUzZrM21VbWNydkhhWDBINFJpcGtDVEp3MklZalBJdXpxMzd0OVF0UmJEN0l2dlVhdnoyZm8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-100",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What happens to your ASX mining stocks if copper, gold, lithium and iron ore crash? - Livewire Markets",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmxnVWR5TU5aMnhQc0loMlZ5QXlNbEVoUGNkYlIwTTVjeU44NWVLYlZ3V3B3NzlZc1FkU0ZaOXFVMmItTXlycXp0SzJxcElsTjZzSTByTmhUV3BXTkRGUGttN094cGdQb1ZLNkRTYz",
+    "sources": [
+      {
+        "name": "google_news_lithium",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmxnVWR5TU5aMnhQc0loMlZ5QXlNbEVoUGNkYlIwTTVjeU44NWVLYlZ3V3B3NzlZc1FkU0ZaOXFVMmItTXlycXp0SzJxcElsTjZzSTByTmhUV3BXTkRGUGttN094cGdQb1ZLNkRTYzFjN0VxUDBIYVRsc0RNblhSYWEzM2Y5bWstc0NWSk1nQWpScTg5WHFFd0lLdk1TVWJmVFBUWUZ4SGtiVmxUMkFidmx6eWVKTGgyemc?oc=5",
         "type": "rss"
       }
     ]
@@ -8444,6 +9097,24 @@
       {
         "name": "sk_on",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0ZKaUhzT051eW42S1JPanNndk5hZXNUS1AzTWh0QjhLNy00OGhtWExObDVFd0lkQ0F0Y2t6ZUIyTWJvWXZpUXFfY3NCcWs0SV9ZSUFKYTZFQVNiZHVUd29lZzBKSDVqQXdXdWZiRTJnTjgwdjA0M2JTcndLS3ZIUGJtUlJLUTBXNEZHNjFSZ0dFV19PV0FBZUw3SC03UHk3MC0wWFpCcExiNERpdGxuLXhzSGhIODZqOUFBSmlPNGJvUkk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_energy-2026-12-07-093",
+    "date": "2026-12-07",
+    "companies": [
+      "lg_energy"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Energy Solution suspends global production following cyberattack - The Korea Herald",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsUk9iendPeFAxbTh3WG13Z3ROWENpNkZEQmhSRHE4d1loZndjSnh4OVBrRG51cV9HZVgxYmd2dnlqSzdUTjNmRWNHOG96T2MyU3ZUdS00dw?oc=5\" target=\"_blank\">LG Energy",
+    "sources": [
+      {
+        "name": "lg_energy",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsUk9iendPeFAxbTh3WG13Z3ROWENpNkZEQmhSRHE4d1loZndjSnh4OVBrRG51cV9HZVgxYmd2dnlqSzdUTjNmRWNHOG96T2MyU3ZUdS00dw?oc=5",
         "type": "rss"
       }
     ]

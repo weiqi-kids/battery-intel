@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T01:18:06.783168Z",
+  "generated_at": "2026-12-12T23:50:06.070320Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,53 +18,53 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 224,
+      "this_week": 247,
       "last_week": 167,
-      "week_over_week_change": "+34%",
-      "sentiment_this_week": -0.01
+      "week_over_week_change": "+48%",
+      "sentiment_this_week": 0.01
     },
     "cathode_material": {
-      "this_week": 9,
+      "this_week": 10,
       "last_week": 14,
-      "week_over_week_change": "-36%",
+      "week_over_week_change": "-29%",
       "sentiment_this_week": 0.0
     },
     "ev_sales": {
-      "this_week": 1,
+      "this_week": 2,
       "last_week": 0,
       "week_over_week_change": "N/A",
-      "sentiment_this_week": 0.75
+      "sentiment_this_week": 0.38
     }
   },
   "company_7d_summary": {
     "catl": {
       "event_count": 17,
       "sentiment_avg": 0.03,
-      "rank": 4
-    },
-    "byd": {
-      "event_count": 16,
-      "sentiment_avg": 0.03,
       "rank": 5
     },
+    "byd": {
+      "event_count": 17,
+      "sentiment_avg": 0.03,
+      "rank": 6
+    },
     "lg_energy": {
-      "event_count": 28,
+      "event_count": 30,
       "sentiment_avg": 0.04,
       "rank": 1
     },
     "samsung_sdi": {
-      "event_count": 12,
-      "sentiment_avg": 0.0,
-      "rank": 9
-    },
-    "eve": {
       "event_count": 13,
       "sentiment_avg": 0.0,
       "rank": 8
     },
+    "eve": {
+      "event_count": 13,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
     "tesla": {
-      "event_count": 26,
-      "sentiment_avg": 0.06,
+      "event_count": 29,
+      "sentiment_avg": 0.05,
       "rank": 2
     },
     "panasonic": {
@@ -83,14 +83,14 @@
       "rank": 11
     },
     "rivian": {
-      "event_count": 19,
+      "event_count": 21,
       "sentiment_avg": 0.0,
       "rank": 3
     },
     "nio": {
-      "event_count": 16,
-      "sentiment_avg": -0.19,
-      "rank": 6
+      "event_count": 20,
+      "sentiment_avg": -0.15,
+      "rank": 4
     },
     "volkswagen": {
       "event_count": 15,
@@ -116,9 +116,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 467,
+        "this": 502,
         "last": 447,
-        "change_pct": 4.5
+        "change_pct": 12.3
       }
     }
   },
@@ -130,7 +130,7 @@
     },
     {
       "date": "2026-12-07",
-      "event_count": 92,
+      "event_count": 93,
       "sentiment_avg": 0.01
     },
     {
@@ -140,7 +140,7 @@
     },
     {
       "date": "2026-12-09",
-      "event_count": 95,
+      "event_count": 100,
       "sentiment_avg": -0.01
     },
     {
@@ -150,17 +150,17 @@
     },
     {
       "date": "2026-12-11",
-      "event_count": 67,
+      "event_count": 72,
       "sentiment_avg": 0.0
     },
     {
       "date": "2026-12-12",
-      "event_count": 0,
-      "sentiment_avg": 0.0
+      "event_count": 24,
+      "sentiment_avg": 0.15
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 467 則事件，重點為「NIO Stock And BYD Shares In Focus As China EV T...」。電池產業通用、正極材料、電動車銷量為本週焦點話題。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 502 則事件，重點為「NIO Stock And BYD Shares In Focus As China EV T...」。電池產業通用、正極材料、電動車銷量為本週焦點話題。",
     "watchlist": [
       {
         "company": "寧德時代",
@@ -168,11 +168,11 @@
       },
       {
         "company": "比亞迪",
-        "reason": "本週出現 16 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 17 則相關事件，為高關注企業，動態頻繁。"
       },
       {
         "company": "LG新能源",
-        "reason": "本週出現 28 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 30 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
   },

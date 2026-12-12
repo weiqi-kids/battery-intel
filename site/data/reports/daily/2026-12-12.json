@@ -1,29 +1,209 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:18:06.634361Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:50:05.971132Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tesla-2026-12-12-007",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Lucid Tops Consumer Reports Road Tests, With Tesla 10th and Rivian 11th - Electric Vehicles",
+      "companies": [
+        "tesla",
+        "rivian"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkVENC1MMlhUU2ZGSnJWV2c1azhXRzdYQWpuZTRxako4a2pTV1dvSjVkQUxXOU1qN2N1YjVvMHc4Wi11dVhHRjQ4YnQ4WDhUMEtmeUUwcVRIWkF4emUyMHQxb0xCY25LdWVGVk1sOTZPOGU1bTVCZ2tid2ptMENhX0VLWHJoaG1XTDZWbWIyV2VoTGRTRGE3N1JvMHNvWm90ZFh4S0dYUEZpZw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-12-012",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-12-020",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-12-024",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Tracker evolution",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/12/tracker-evolution/"
+    },
+    {
+      "rank": 5,
+      "event_id": "lg_energy-2026-12-12-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "TEN 610 | EV Sales Grow Globally, LiveWire’s Chapter 11, LG Energy Solution Hacked - Transport Evolved",
+      "companies": [
+        "lg_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_sales",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFI3dDhlVlIyM2NBbW9RQlNtUF92MkhNTGpQdFE0eTM2U2NqNUYwbDI0UEY0bnR1dXRGZmpORkQ1bnpRSGIyNHFlOEY3X2RTOWFEc2Rfc3RVUVBud2FoMHN0QlR3b0s5QWVCaU01c2dSTnVRSkJHdmpmMWlUeHNVdDBsOUlHZ1ZGMHJuZ3A4b0FhMUtxaXo2UDBFa2tQWndyYjNsZnlfd1VxdWxpaEpBdmYtUFgyN1BmVTg2Qm55QQ?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "ev_sales": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 23,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.16,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 24,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 0,
+      "positive": 4,
+      "neutral": 20,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 4
+      },
+      {
+        "id": "tesla",
+        "count": 3
+      },
+      {
+        "id": "lg_energy",
+        "count": 2
+      },
+      {
+        "id": "rivian",
+        "count": 2
+      },
+      {
+        "id": "samsung_sdi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 23
+      },
+      {
+        "id": "ev_sales",
+        "count": 1
+      },
+      {
+        "id": "cathode_material",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 417,
-    "dup_title": 245,
-    "too_old": 50,
-    "gate1_blocked": 20,
-    "gate2_blocked": 28,
-    "passed": 74,
-    "pass_rate": "43.0%",
-    "gate2_block_rate": "16.3%",
+    "total_raw": 835,
+    "dup_title": 529,
+    "too_old": 99,
+    "gate1_blocked": 40,
+    "gate2_blocked": 58,
+    "passed": 109,
+    "pass_rate": "35.6%",
+    "gate2_block_rate": "19.0%",
     "gate2_samples": [
       "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
       "LG Energy Solution Restarts Factories After Cyberattack - Environment+Energy Leader",
@@ -34,14 +214,18 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無電池產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 24 則事件，焦點為蔚來、特斯拉、LG新能源相關動態：「Lucid Tops Consumer Reports Road Tests, With Tesla 10th a...」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
+        "text": "Lucid Tops Consumer Reports Road Tests, With Tesla 10th and Rivian 11th - Ele...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion（電池產業通用）",
         "level": "green"
       },
       {
-        "text": "建議持續監控後續發展動態。",
+        "text": "電動車銷量持續受關注，產業趨勢帶動需求成長。",
         "level": "green"
       }
     ]
