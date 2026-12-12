@@ -1,8 +1,8 @@
 {
   "catl": {
     "earliest": "2018-06-11",
-    "latest": "2026-12-10",
-    "count": 2062,
+    "latest": "2026-12-11",
+    "count": 2063,
     "history_complete": true
   },
   "lg_energy": {
@@ -25,8 +25,8 @@
   },
   "eve": {
     "earliest": "2009-10-30",
-    "latest": "2026-12-10",
-    "count": 4157,
+    "latest": "2026-12-11",
+    "count": 4158,
     "history_complete": true
   },
   "sk_on": {
@@ -37,20 +37,20 @@
   },
   "albemarle": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6776,
+    "latest": "2026-12-11",
+    "count": 6777,
     "history_complete": true
   },
   "sqm": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6776,
+    "latest": "2026-12-11",
+    "count": 6777,
     "history_complete": true
   },
   "ganfeng": {
     "earliest": "2018-10-11",
-    "latest": "2026-12-10",
-    "count": 2010,
+    "latest": "2026-12-11",
+    "count": 2011,
     "history_complete": true
   },
   "pilbara": {
@@ -67,50 +67,50 @@
   },
   "umicore": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-10",
-    "count": 6924,
+    "latest": "2026-12-11",
+    "count": 6925,
     "history_complete": true
   },
   "basf": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6886,
+    "latest": "2026-12-11",
+    "count": 6887,
     "history_complete": true
   },
   "tesla": {
     "earliest": "2010-06-29",
-    "latest": "2026-12-10",
-    "count": 4139,
+    "latest": "2026-12-11",
+    "count": 4140,
     "history_complete": true
   },
   "rivian": {
     "earliest": "2021-11-10",
-    "latest": "2026-12-10",
-    "count": 1276,
+    "latest": "2026-12-11",
+    "count": 1277,
     "history_complete": true
   },
   "nio": {
     "earliest": "2018-09-12",
-    "latest": "2026-12-10",
-    "count": 2073,
+    "latest": "2026-12-11",
+    "count": 2074,
     "history_complete": true
   },
   "volkswagen": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6886,
+    "latest": "2026-12-11",
+    "count": 6887,
     "history_complete": true
   },
   "etf_lit": {
     "earliest": "2010-07-23",
-    "latest": "2026-12-10",
-    "count": 4122,
+    "latest": "2026-12-11",
+    "count": 4123,
     "history_complete": true
   },
   "etf_batt": {
     "earliest": "2018-06-06",
-    "latest": "2026-12-10",
-    "count": 2141,
+    "latest": "2026-12-11",
+    "count": 2142,
     "history_complete": true
   }
 }
