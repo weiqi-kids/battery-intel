@@ -1,0 +1,16 @@
+{
+  "total_raw": 417,
+  "dup_title": 298,
+  "no_date": 0,
+  "too_old": 51,
+  "gate1_fail": 17,
+  "gate2_fail": 32,
+  "passed": 19,
+  "gate2_samples": [
+    "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
+    "Northern Trust Company Ceases to Be Substantial Holder in Pilbara Minerals on 3 December 2026 - Kalk",
+    "2027 Rivian R2: Driven, Tested, Rated - Edmunds",
+    "Rivian Hands-Free Driving Reaches First Customers Next Week, and I Tested It - CNET",
+    "Rivian’s Claude Push, Tesla’s FSD Vote and More: This Week in Mobility - Benzinga"
+  ]
+}
