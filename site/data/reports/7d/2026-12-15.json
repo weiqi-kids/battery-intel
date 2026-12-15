@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-15",
+  "date_range": {
+    "start": "2026-12-09",
+    "end": "2026-12-15"
+  },
+  "generated_at": "2026-12-15T04:41:54.969545Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "tesla-2026-12-09-063",
+      "date": "2026-12-09",
+      "title": "Automakers' November shares of China's NEV exports: BYD leads with 30.7%, Tesla falls to 5.7%",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 126,
+      "last_week": 254,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.01
+    },
+    "cathode_material": {
+      "this_week": 3,
+      "last_week": 20,
+      "week_over_week_change": "-85%",
+      "sentiment_this_week": 0.0
+    },
+    "ev_sales": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "catl": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "eve": {
+      "event_count": 10,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "lg_energy": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "samsung_sdi": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "sqm": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "pilbara": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "byd": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "rivian": {
+      "event_count": 15,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "tesla": {
+      "event_count": 11,
+      "sentiment_avg": 0.04,
+      "rank": 4
+    },
+    "nio": {
+      "event_count": 14,
+      "sentiment_avg": -0.14,
+      "rank": 2
+    },
+    "volkswagen": {
+      "event_count": 8,
+      "sentiment_avg": 0.06,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 384,
+        "last": 480,
+        "change_pct": -20.0
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-09",
+      "event_count": 101,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-10",
+      "event_count": 93,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 77,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 28,
+      "sentiment_avg": 0.15
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 13,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 59,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 13,
+      "sentiment_avg": -0.08
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-09 ~ 2026-12-15）共 384 則事件，重點為「Automakers' November shares of China's NEV expo...」。電池產業通用、正極材料、電動車銷量為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "寧德時代",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "億緯鋰能",
+        "reason": "本週出現 10 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "LG新能源",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

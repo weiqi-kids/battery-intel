@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:41:54.881157Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-15-012",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "The Decline of the ICE Industry: Is the Tipping Point Closer Than We Think?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/14/the-decline-of-the-ice-industry-is-the-tipping-point-closer-than-we-think/"
+    },
+    {
+      "rank": 2,
+      "event_id": "samsung_sdi-2026-12-15-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung SDI secures 10GWh US energy storage battery order - digitimes",
+      "companies": [
+        "samsung_sdi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXl1djA3bm9UZDM2WHJNcnhKbnIzS2k2MHplTTBVWEJ6N3FlRjA1bUZQMmwtbzZVelB5bTVHazRManRjaGpJWktUbEpiOElhcnVtTzhTd0RsOXhXdHo3NVktTWpVTXZIMVJoN1h2ekJxZzlBaGd6VnZwVWx6VHhQMExTdC1qbEM5bzRBZ0hCV0ZWMjE4VEhvSHNsbw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "samsung_sdi-2026-12-15-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung SDI Earnings Call Signals Battery-Led Recovery - TipRanks",
+      "companies": [
+        "samsung_sdi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1lLTXB2MmtDNTM0WXdvS0M1MUdXZmpKci1wMUR2cFZBVEJ2V3FROE1tTkp3eHJhSll3Z3o4QzllZ1pVYlg2TENoX1VVZFdMUlZHRTBmck1vVHExVUk3QmFScXZkdWE2YXJ0MmJCTXZ2S1ZjOU5lMHlfNlBLMkU1MW9WRWoyTlZ0bE1XN3h4MEh3OVJMT216bnRSVlExY21aVUJlbFJwekxDdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "byd-2026-12-15-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "BYD’s 5-minute EV chargers are coming to the UK - Electrek",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnNpRjNvZlREX095N3pETks3VHAyTXNFUEpjS2JXX1FmNEZRY3JSTnFQdHRsVzY4cElPSmNKRkRwakYyVHotLXJfYTlhOVNuN1phSGl2RjNQbTYtVXVMbkthQmQwZXY4Y2ZTQlA3S0dtd3ZDdHFYRnBuTGRXMWRnWUtabw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "nio-2026-12-15-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nio Firefly now allows existing owners to upgrade standard-range batteries to long-range packs - CnEVPost",
+      "companies": [
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQlV5VzRmN19PYXBVR2lWOWJZb3VnV3lMc0Q1R29HendvRFVSOXk4blZXNEJCcWRvNVJ1LVNpMzd5bzZYTEFVQXZGT2MtUU5XMXg0RklWSkQxMEk4VWJscUxhUDN1ZWF3T2dHanJENlRMcTB4ejZxQmNObGpaRWlzYWh1Q2JUMWFHYnlyYWRhNmtPeVVKUVIwdFk3VQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 12,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 3
+      },
+      {
+        "id": "samsung_sdi",
+        "count": 2
+      },
+      {
+        "id": "byd",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 417,
+    "dup_title": 234,
+    "too_old": 52,
+    "gate1_blocked": 28,
+    "gate2_blocked": 25,
+    "passed": 78,
+    "pass_rate": "42.6%",
+    "gate2_block_rate": "13.7%",
+    "gate2_samples": [
+      "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
+      "First Ride: Rivian Autonomy+ Point to Point Is Here to Battle Tesla FSD - MotorTrend",
+      "Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival - Electrek",
+      "2027 Rivian R2: Driven, Tested, Rated - Edmunds",
+      "Rivian’s Claude Push, Tesla’s FSD Vote and More: This Week in Mobility - Benzinga"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為蔚來、三星SDI、比亞迪相關動態：「The Decline of the ICE Industry: Is the Tipping Point Clo...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "The Decline of the ICE Industry: Is the Tipping Point Closer Than We Think?（電池產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Samsung SDI secures 10GWh US energy storage battery order - digitimes（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

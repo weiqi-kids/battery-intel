@@ -1,0 +1,16 @@
+{
+  "total_raw": 417,
+  "dup_title": 234,
+  "no_date": 0,
+  "too_old": 52,
+  "gate1_fail": 28,
+  "gate2_fail": 25,
+  "passed": 78,
+  "gate2_samples": [
+    "LG Energy Solution Suffers Crippling Cyberattack - IndustryWeek",
+    "First Ride: Rivian Autonomy+ Point to Point Is Here to Battle Tesla FSD - MotorTrend",
+    "Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival - Electrek",
+    "2027 Rivian R2: Driven, Tested, Rated - Edmunds",
+    "Rivian’s Claude Push, Tesla’s FSD Vote and More: This Week in Mobility - Benzinga"
+  ]
+}
