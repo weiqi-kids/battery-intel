@@ -1,28 +1,44 @@
 {
   "date": "2026-12-16",
-  "total_events": 8,
+  "total_events": 52,
   "by_company": {
     "lg_energy": {
-      "count": 1,
+      "count": 2,
       "sentiment_avg": 0.0
     },
     "byd": {
-      "count": 2,
+      "count": 8,
       "sentiment_avg": 0.0
     },
     "nio": {
-      "count": 2,
+      "count": 4,
       "sentiment_avg": 0.0
     },
     "volkswagen": {
-      "count": 1,
+      "count": 6,
+      "sentiment_avg": -0.08
+    },
+    "catl": {
+      "count": 5,
       "sentiment_avg": 0.0
+    },
+    "ganfeng": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "rivian": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "tesla": {
+      "count": 3,
+      "sentiment_avg": 0.33
     }
   },
   "by_topic": {
     "industry_general": {
-      "count": 6,
-      "sentiment_avg": 0.17
+      "count": 47,
+      "sentiment_avg": -0.02
     }
   },
   "baselines_used": {

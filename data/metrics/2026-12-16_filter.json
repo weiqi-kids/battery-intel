@@ -1,11 +1,11 @@
 {
-  "total_raw": 416,
-  "dup_title": 243,
+  "total_raw": 831,
+  "dup_title": 509,
   "no_date": 0,
-  "too_old": 51,
-  "gate1_fail": 27,
-  "gate2_fail": 28,
-  "passed": 67,
+  "too_old": 101,
+  "gate1_fail": 53,
+  "gate2_fail": 53,
+  "passed": 115,
   "gate2_samples": [
     "The Rivian R2 Is One of Car and Driver’s 2027 10Best Winners, and Here’s What Makes It So Good - Car",
     "First Ride: Rivian Autonomy+ Point to Point Is Here to Battle Tesla FSD - MotorTrend",

@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:33:44.793364Z",
+  "generated_at": "2026-12-16T18:44:37.749045Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,10 +18,10 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 55,
+      "this_week": 96,
       "last_week": 314,
-      "week_over_week_change": "-82%",
-      "sentiment_this_week": 0.07
+      "week_over_week_change": "-69%",
+      "sentiment_this_week": 0.02
     },
     "ev_sales": {
       "this_week": 1,
@@ -40,50 +40,60 @@
     "samsung_sdi": {
       "event_count": 4,
       "sentiment_avg": 0.0,
-      "rank": 4
+      "rank": 8
     },
     "lg_energy": {
-      "event_count": 5,
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "byd": {
+      "event_count": 11,
       "sentiment_avg": 0.0,
       "rank": 2
     },
-    "byd": {
+    "rivian": {
       "event_count": 5,
       "sentiment_avg": 0.0,
-      "rank": 3
-    },
-    "rivian": {
-      "event_count": 2,
-      "sentiment_avg": 0.0,
-      "rank": 7
+      "rank": 6
     },
     "tesla": {
-      "event_count": 3,
-      "sentiment_avg": 0.0,
+      "event_count": 6,
+      "sentiment_avg": 0.17,
       "rank": 5
     },
     "nio": {
-      "event_count": 10,
+      "event_count": 12,
       "sentiment_avg": 0.0,
       "rank": 1
     },
     "eve": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 8
+      "rank": 9
     },
     "volkswagen": {
-      "event_count": 3,
+      "event_count": 8,
+      "sentiment_avg": -0.06,
+      "rank": 3
+    },
+    "catl": {
+      "event_count": 5,
       "sentiment_avg": 0.0,
-      "rank": 6
+      "rank": 7
+    },
+    "ganfeng": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 10
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 350,
+        "this": 398,
         "last": 503,
-        "change_pct": -30.4
+        "change_pct": -20.9
       }
     }
   },
@@ -110,22 +120,22 @@
     },
     {
       "date": "2026-12-14",
-      "event_count": 65,
+      "event_count": 66,
       "sentiment_avg": 0.02
     },
     {
       "date": "2026-12-15",
-      "event_count": 64,
+      "event_count": 67,
       "sentiment_avg": -0.01
     },
     {
       "date": "2026-12-16",
-      "event_count": 8,
-      "sentiment_avg": 0.12
+      "event_count": 52,
+      "sentiment_avg": 0.01
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 350 則事件，重點為「Gasgoo Daily: Chery, NIO and JAC plan EV R&D jo...」。事件量較上週減少，市場進入觀望階段。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 398 則事件，重點為「Gasgoo Daily: Chery, NIO and JAC plan EV R&D jo...」。贛鋒鋰業表現正面，整體氣氛穩健。",
     "watchlist": [
       {
         "company": "三星SDI",
@@ -133,11 +143,11 @@
       },
       {
         "company": "LG新能源",
-        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
       },
       {
         "company": "比亞迪",
-        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 11 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
   },

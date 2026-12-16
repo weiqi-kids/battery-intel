@@ -1,9 +1,60 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:33:44.673491Z",
+  "generated_at": "2026-12-16T18:44:37.649101Z",
   "top_events": [
     {
       "rank": 1,
+      "event_id": "byd-2026-12-16-022",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Nio, XPeng, BYD Keep EV Tax Edge as China Moves Car Tax to Dealers: BOCOM - Electric Vehicles",
+      "companies": [
+        "byd",
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2lNSllWUXpDcTZDWWNiUDRWVGJaRzhSZmNXVWRQMTkwU1Zqb1JTcGV3bUFNcHRRbnY2MU5nVldQT2NxTll2WURRM191UEREUDN0MU0wZFpmZk5DQjZoalNZSGNBQ3VCS2V5cHJtNTk4bTNWRkxNbDlMdkJEUGF0ekx0VXU3YVVkY2hUN2NEb2Q4Y19SRTRGXy0zRzN4enNZX0tWX3otMA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rivian-2026-12-16-025",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Volkswagen to Adapt XPeng-Linked Tech for Europe, Keep Rivian: Report - Electric Vehicles",
+      "companies": [
+        "rivian",
+        "volkswagen"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFF6LXV4anBxTkcyYjRqTzZuN0lldWhBNnB5MDd5TEtwbjhZUGdjMUNWZWxMQXJPVVNHTkZKRW9EWDVSSlNpa19HSnpVN3pDRDZ0elZxM2YyZEFoX2VDLVFOZ3p4SFJoRFFRU2M3WFROSWtWUi1vamU4NEN6czZaTkc3Zm9BdzJ6djZseEJvM0o1STllbDYyQ1FJRzJ3dElhMlI0aFJXQ3VNZw?oc=5"
+    },
+    {
+      "rank": 3,
       "event_id": "unknown-2026-12-16-003",
       "importance_score": 0.65,
       "importance_reasons": [
@@ -25,7 +76,29 @@
       "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnNE1rQm8ybDRBMlRvZjNpU0h4UTNZQTVMNVVqNjdwVjJ2QW9fc3RiUUFfWHZnM3pzT0JrcnItWFBDcEszNFN2YlZmUHlSMUN0S0FwZTZaekJDU01K?oc=5"
     },
     {
-      "rank": 2,
+      "rank": 4,
+      "event_id": "tesla-2026-12-16-040",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
+      "companies": [
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/"
+    },
+    {
+      "rank": 5,
       "event_id": "unknown-2026-12-16-001",
       "importance_score": 0.5,
       "importance_reasons": [],
@@ -43,127 +116,67 @@
         "score": 0.0
       },
       "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MUUpMSzRMR2hrdUloMGVfXzRIOF8yclgwNEY0VF90RHhfRzY4LWFRdncxc2dwOGp5ZnNPbGtuUnFKQk1QSUZodTZTelVxd0tleDlB?oc=5"
-    },
-    {
-      "rank": 3,
-      "event_id": "lg_energy-2026-12-16-002",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "LG Energy Solution restarts all 15 plants following cyber attack - www.bestmag.co.uk",
-      "companies": [
-        "lg_energy"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TZE8tRFlWa1F6QzhubXA0OXFzaC1jdGZheEY1MzhTVTBYYlA2aVY2Ty1DamJ1ckZXRHJnYjZ2S09OXzFyRkZFbkpxbzJtemZjQVNnNlp3a1BDQmpDbDhzaXBpbFV0Rk5ndG9hZkoyN1gwS3ktWDF3?oc=5"
-    },
-    {
-      "rank": 4,
-      "event_id": "byd-2026-12-16-004",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "BYD launches third-gen Qin Plus EV in China starting below $15,000 - CnEVPost",
-      "companies": [
-        "byd"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [
-        "industry_general"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84TFNmSjZvT05BbWNma2xVUzVTV1dGMXBiVmJEbjhUYWlPQmhaZHlrZGRUQWprTnl4eG9PQ2xSTUJVZDU3RkdhYW9PYURhbFNNRjdPMlhheXU2cmJiT3dPR1VjNHFpYy0wLUZydEUxOUhxVzBway16SGtpSkNydw?oc=5"
-    },
-    {
-      "rank": 5,
-      "event_id": "nio-2026-12-16-005",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "NIO (NIO) Could Be 68% Below Fair Value On China EV Subsidy Hopes - Yahoo Finance",
-      "companies": [
-        "nio"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [
-        "industry_general"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUxrQWlaanF1SmRZWEYxRjBWd1MwRm9wNV9oX2hfMUdFRE55c0txVm5xSDdVbEFRWllqeXpCNUxOZ3BIa0lCWnR0cXB6Ul9TZHV6TGxMNkVjY0RCSjQ3TVpObklGWEh3a2U5cGZjUHpyT3pQaHlHenB6YS0xaDY0NUpadm9TZjNHZTJ0amZlQkI?oc=5"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "industry_general": {
-      "today": 6,
+      "today": 47,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": 0.17,
+      "sentiment_today": -0.02,
       "sentiment_7d_avg": null
     }
   },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 8,
+    "total_events": 52,
     "sentiment_distribution": {
-      "positive": 1,
-      "neutral": 7,
-      "negative": 0
+      "positive": 3,
+      "neutral": 45,
+      "negative": 4
     },
     "top_companies": [
       {
         "id": "byd",
-        "count": 2
-      },
-      {
-        "id": "nio",
-        "count": 2
-      },
-      {
-        "id": "lg_energy",
-        "count": 1
+        "count": 8
       },
       {
         "id": "volkswagen",
-        "count": 1
+        "count": 6
+      },
+      {
+        "id": "catl",
+        "count": 5
+      },
+      {
+        "id": "nio",
+        "count": 4
+      },
+      {
+        "id": "rivian",
+        "count": 3
       }
     ],
     "top_topics": [
       {
         "id": "industry_general",
-        "count": 6
+        "count": 47
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 416,
-    "dup_title": 243,
-    "too_old": 51,
-    "gate1_blocked": 27,
-    "gate2_blocked": 28,
-    "passed": 67,
-    "pass_rate": "38.7%",
-    "gate2_block_rate": "16.2%",
+    "total_raw": 831,
+    "dup_title": 509,
+    "too_old": 101,
+    "gate1_blocked": 53,
+    "gate2_blocked": 53,
+    "passed": 115,
+    "pass_rate": "35.7%",
+    "gate2_block_rate": "16.5%",
     "gate2_samples": [
       "The Rivian R2 Is One of Car and Driver’s 2027 10Best Winners, and Here’s What Makes It So Good - Car",
       "First Ride: Rivian Autonomy+ Point to Point Is Here to Battle Tesla FSD - MotorTrend",
@@ -174,15 +187,15 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 8 則事件，焦點為比亞迪、蔚來、LG新能源相關動態：「Propow Energy Achieves the World's Highest Power Output i...」。整體情緒偏正面，市場信心回溫。",
+    "summary": "今日共 52 則事件，焦點為比亞迪、福斯、寧德時代相關動態：「Nio, XPeng, BYD Keep EV Tax Edge as China Moves Car Tax t...」。整體情緒偏負面，需留意潛在風險。",
     "signals": [
       {
-        "text": "Propow Energy Achieves the World's Highest Power Output in Golf Cart Lithium ...（電池產業通用）",
-        "level": "green"
+        "text": "Nio, XPeng, BYD Keep EV Tax Edge as China Moves Car Tax to Dealers: BOCOM - E...（電池產業通用）",
+        "level": "red"
       },
       {
-        "text": "How South Korean Battery Manufacturers Slipped into the Global Second Tier: K...（電池產業通用）",
-        "level": "green"
+        "text": "Volkswagen to Adapt XPeng-Linked Tech for Europe, Keep Rivian: Report - Elect...（電池產業通用）",
+        "level": "yellow"
       }
     ]
   },
