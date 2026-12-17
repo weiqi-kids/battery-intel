@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:57:36.373665Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "eve-2026-12-17-004",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Gasgoo Daily：CATL, CIP Ink Energy Storage Deal; EVE Energy Opens Asia Headquarters; WEY V9X Hits Qatar Market - Gasgoo",
+      "companies": [
+        "eve",
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTHhjYVNnYWVzV2Z3VHQwdnpIaGFGT0MtSTdyOGxoaHRxQTNLVnlmZ1k4M3UzRXVyalI0SXUyV29zZW1STlJiRmxNV3VjR3hrXy1kNFBDUWRJZXBTcGxNVTNBdXV1RFk0NG5icWlUV2FHNHh5blBMSUFoQXZpRzA3OWphMVpDaFcxLTlzZnotRGs5Q1FsdXctNmdxSGpOWm8wTjZkYnlQMGtwcWVtcGdNRVJpNG03ekZOTWh1aWhvdW53MU40TVFRMkQteEdoSUtmQ3hpdkdHLXZJb1BTckFhenRTaFhsNkc1NGllaVZjMGxNTVlzTThZbDBETQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "byd-2026-12-17-014",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "BYD reclaims Nürburgring production EV lap record from Porsche with Denza Z - CnEVPost",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVNNendtNWsyRnJiTC1MM0F2NThaWEQ3Q19jaWlBNFUxNUozS2pFZ3REVVNFX3FJUHdnNU1WenNveWVJU1Qwa1FaMi1pX2doZXgxVDQ5dlZ2eWNlb2dVZTA4Q2VKNXM5OE03VXlwd3RQdk5Dc1l3MHkxS1dMR09KcEJBVEo3S3VQSTlmVFJ4d05vamx6?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "byd-2026-12-17-025",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/"
+    },
+    {
+      "rank": 4,
+      "event_id": "byd-2026-12-17-034",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "BYD reclaims Nürburgring production EV lap record from Porsche with Denza Z",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/17/byd-reclaims-nurburgring-production-ev-lap-record-denza-z/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-17-040",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.75
+      },
+      "source_url": "https://www.energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 57,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 57,
+    "sentiment_distribution": {
+      "positive": 7,
+      "neutral": 47,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "byd",
+        "count": 9
+      },
+      {
+        "id": "volkswagen",
+        "count": 8
+      },
+      {
+        "id": "catl",
+        "count": 5
+      },
+      {
+        "id": "nio",
+        "count": 3
+      },
+      {
+        "id": "lg_energy",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 57
+      },
+      {
+        "id": "cathode_material",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 414,
+    "dup_title": 237,
+    "too_old": 51,
+    "gate1_blocked": 28,
+    "gate2_blocked": 27,
+    "passed": 71,
+    "pass_rate": "40.1%",
+    "gate2_block_rate": "15.3%",
+    "gate2_samples": [
+      "PILBARA MINERALS LTD ORD (PILBF) Stock Price and Data - Business Insider",
+      "The Rivian R2 Is One of Car and Driver’s 2027 10Best Winners, and Here’s What Makes It So Good - Car",
+      "Rivian’s Play to Dominate Robocars - Heatmap News",
+      "Rivian’s Most Accessible SUV Just Got a Lot More Affordable (Sort of) - Gear Patrol",
+      "Are Tesla & Rivian Competing for the Same Pie or Growing the Pie Party? - CleanTechnica"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 57 則事件，焦點為比亞迪、福斯、寧德時代相關動態：「Gasgoo Daily：CATL, CIP Ink Energy Storage Deal; EVE Energ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Gasgoo Daily：CATL, CIP Ink Energy Storage Deal; EVE Energy Opens Asia Headqua...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "BYD reclaims Nürburgring production EV lap record from Porsche with Denza Z -...（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

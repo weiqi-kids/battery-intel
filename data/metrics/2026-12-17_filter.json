@@ -1,0 +1,16 @@
+{
+  "total_raw": 414,
+  "dup_title": 237,
+  "no_date": 0,
+  "too_old": 51,
+  "gate1_fail": 28,
+  "gate2_fail": 27,
+  "passed": 71,
+  "gate2_samples": [
+    "PILBARA MINERALS LTD ORD (PILBF) Stock Price and Data - Business Insider",
+    "The Rivian R2 Is One of Car and Driver’s 2027 10Best Winners, and Here’s What Makes It So Good - Car",
+    "Rivian’s Play to Dominate Robocars - Heatmap News",
+    "Rivian’s Most Accessible SUV Just Got a Lot More Affordable (Sort of) - Gear Patrol",
+    "Are Tesla & Rivian Competing for the Same Pie or Growing the Pie Party? - CleanTechnica"
+  ]
+}
