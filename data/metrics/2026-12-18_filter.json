@@ -1,0 +1,16 @@
+{
+  "total_raw": 416,
+  "dup_title": 230,
+  "no_date": 0,
+  "too_old": 49,
+  "gate1_fail": 26,
+  "gate2_fail": 31,
+  "passed": 80,
+  "gate2_samples": [
+    "China's CATL sues United States over military designation - Korea JoongAng Daily",
+    "LG Energy Solution showcases integrated AI energy solutions at RE+ 2026 - The Korea Times",
+    "Morgan Stanley Ceases Substantial Holding in Pilbara Minerals with Voting Power Falling to 4.94% - K",
+    "The Rivian R2 Is One of Car and Driver’s 2027 10Best Winners, and Here’s What Makes It So Good - Car",
+    "Rivian’s Play to Dominate Robocars - Heatmap News"
+  ]
+}

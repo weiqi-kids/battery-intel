@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:48:23.159698Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "byd-2026-12-18-011",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "South Korea's Samsung SDI to Supply NCA Batteries for Tata Daewoo Mobility's Mid-Size Electric Truck, Replacing BYD Volumes - BigGo Finance",
+      "companies": [
+        "byd",
+        "samsung_sdi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cathode_material",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WanJRbExsTUtVSy1WT1dhSGF1V3Z4dWFwXzFTSmF5UUc4TTViQ3RVcWh2SHZqNU82ZXJkZldiU3BaUVl1dGlMLWdGdEl1RW5tcG5RUDJQVHEySXpSMUxIVjJvbGRZR00zOFQ2bmZuMElLR1ZfZUE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "catl-2026-12-18-041",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "CATL sues Pentagon to overturn military designation, calling it arbitrary and unlawful",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/"
+    },
+    {
+      "rank": 3,
+      "event_id": "catl-2026-12-18-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Chinese battery company CATL sues US over military designation - Reuters",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGxnOTdyS0hncWRoNjlkS19tNlhkcDRWVm1hQnA0QW85cmxxc1U1MjQ3NS1FM1JxS2MxZ1RPQS1DeFFRM2E3UzVuYWpuTFZLWFl2cXNKZXZiS2lyb3J6LUtjcFJ4NV9YaWstZmpVMVN1WVFzUG1HLUJkYlJVc2laS2JsQlNXQXQwMURnOHlVQ09xZU5ldlkzM09mV1liYWNQU2FpLXVlaw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-18-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "The World’s Biggest EV Battery Maker Just Sued The Pentagon - InsideEVs",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5aHl2clotN3cxN2pfb2JkamEtRVNSTTBDcnhkcFIySUZ1SE9JQTh0aWI4VmxlWWY3Nm1vZmN0Um9ERDl1Q1NHTUNQTWplbDBvcm03QXZQU0d3S2dHaUlITmhINFBmWFhY?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "catl-2026-12-18-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "World's largest battery maker CATL sues the Pentagon over \"Chinese military company\" label - CarNewsChina.com",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdXFSQ2NrWEdUTFRVeUJfc1U0aHdWd25OZWh0NWZhaHJ0VFR6Z1ZMVWtaeHhQZFFudDJyei1qZ3JaaDdPWFdfQWZsUFNIdHU0M2FSYU5oMjB2enN0eFVuQklobEQ0dTR3S3VlWmRoWHUxUUF0RjVtMEE5aTFYUXlNeXBhV3JIek5NZWlnam1rcmZnUW5MVGNRSDlJQUdsX1VCZlRybm4yUWoyN2ZhbVhpeWpoRjNURDM5YmkyRjR1ZFRDQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 55,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 58,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 53,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 11
+      },
+      {
+        "id": "catl",
+        "count": 8
+      },
+      {
+        "id": "byd",
+        "count": 6
+      },
+      {
+        "id": "samsung_sdi",
+        "count": 4
+      },
+      {
+        "id": "rivian",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 55
+      },
+      {
+        "id": "cathode_material",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 416,
+    "dup_title": 230,
+    "too_old": 49,
+    "gate1_blocked": 26,
+    "gate2_blocked": 31,
+    "passed": 80,
+    "pass_rate": "43.0%",
+    "gate2_block_rate": "16.7%",
+    "gate2_samples": [
+      "China's CATL sues United States over military designation - Korea JoongAng Daily",
+      "LG Energy Solution showcases integrated AI energy solutions at RE+ 2026 - The Korea Times",
+      "Morgan Stanley Ceases Substantial Holding in Pilbara Minerals with Voting Power Falling to 4.94% - K",
+      "The Rivian R2 Is One of Car and Driver’s 2027 10Best Winners, and Here’s What Makes It So Good - Car",
+      "Rivian’s Play to Dominate Robocars - Heatmap News"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 58 則事件，焦點為蔚來、寧德時代、比亞迪相關動態：「South Korea's Samsung SDI to Supply NCA Batteries for Tat...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "South Korea's Samsung SDI to Supply NCA Batteries for Tata Daewoo Mobility's ...（正極材料、電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "CATL sues Pentagon to overturn military designation, calling it arbitrary and...（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
