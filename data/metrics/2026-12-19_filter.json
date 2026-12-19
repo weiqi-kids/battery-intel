@@ -1,0 +1,16 @@
+{
+  "total_raw": 396,
+  "dup_title": 247,
+  "no_date": 0,
+  "too_old": 50,
+  "gate1_fail": 26,
+  "gate2_fail": 22,
+  "passed": 51,
+  "gate2_samples": [
+    "LG Energy Solution showcases integrated AI energy solutions at RE+ 2026 - The Korea Times",
+    "Morgan Stanley Ceases Substantial Holding in Pilbara Minerals with Voting Power Falling to 4.94% - K",
+    "Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analyst",
+    "Rivian’s Play to Dominate Robocars - Heatmap News",
+    "Rivian’s Most Accessible SUV Just Got a Lot More Affordable (Sort of) - Gear Patrol"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-19",
+  "total_events": 19,
+  "by_company": {
+    "byd": {
+      "count": 2,
+      "sentiment_avg": 0.5
+    },
+    "rivian": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "nio": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 17,
+      "sentiment_avg": 0.18
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

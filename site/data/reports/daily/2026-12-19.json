@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:56:19.466002Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "byd-2026-12-19-012",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "BYD to launch Denza Z electric supercar in China at end of December after Nürburgring record",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/19/byd-to-launch-denza-z-china-end-dec/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-19-016",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-19-017",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "New metric assesses pole-mounted solar performance based on footprint",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "World’s Biggest EV Battery Maker Is Suing the Pentagon - Autoblog",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTktHMGxHSEtqZTBTVWNPVUxNdDNmdlk2MnNlVE40N0paN1ZHQnI4Wm04V3BMQTYyRmtGd1hCcXJXWWhrdFZnNGFQeDBCdzZxRkF4NFNMOGhaZm02dkpoUUlIV0oxcHV4alVDUkFzQzAzLVI5UmhVRlFaS3g0Z1lBcFFzd0dtVUtDNkZz?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Topic: Samsung Battery Box 17 - The Korea Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MR1RIU1pUdUtGUExWNlFtRUxoOFpyeXZNbWlDUGpmVTg1NUpnQXZVR2pGd3VULU5hRE1ma1JrOTBFWk1HT1Jlb1RvSWNYWVJwVHBtWmkzck1wNXF3N2c2Z3dEbEVCaGpxVUQxSjFobw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 17,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.18,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 16,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rivian",
+        "count": 3
+      },
+      {
+        "id": "nio",
+        "count": 3
+      },
+      {
+        "id": "byd",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 17
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 396,
+    "dup_title": 247,
+    "too_old": 50,
+    "gate1_blocked": 26,
+    "gate2_blocked": 22,
+    "passed": 51,
+    "pass_rate": "34.2%",
+    "gate2_block_rate": "14.8%",
+    "gate2_samples": [
+      "LG Energy Solution showcases integrated AI energy solutions at RE+ 2026 - The Korea Times",
+      "Morgan Stanley Ceases Substantial Holding in Pilbara Minerals with Voting Power Falling to 4.94% - K",
+      "Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analyst",
+      "Rivian’s Play to Dominate Robocars - Heatmap News",
+      "Rivian’s Most Accessible SUV Just Got a Lot More Affordable (Sort of) - Gear Patrol"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為Rivian、蔚來、比亞迪相關動態：「BYD to launch Denza Z electric supercar in China at end o...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "BYD to launch Denza Z electric supercar in China at end of December after Nür...（電池產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
