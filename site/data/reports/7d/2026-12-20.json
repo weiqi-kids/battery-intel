@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-20",
+  "date_range": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "generated_at": "2026-12-20T14:10:43.081203Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "catl-2026-12-14-027",
+      "date": "2026-12-14",
+      "title": "Gasgoo Daily: Chery, NIO and JAC plan EV R&D joint venture; SERES launches AIROB; Changan, CATL target 1 million swappable EVs - Gasgoo",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 198,
+      "last_week": 246,
+      "week_over_week_change": "-20%",
+      "sentiment_this_week": 0.04
+    },
+    "cathode_material": {
+      "this_week": 2,
+      "last_week": 9,
+      "week_over_week_change": "-78%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "samsung_sdi": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "byd": {
+      "event_count": 28,
+      "sentiment_avg": 0.16,
+      "rank": 1
+    },
+    "nio": {
+      "event_count": 27,
+      "sentiment_avg": 0.09,
+      "rank": 2
+    },
+    "lg_energy": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "volkswagen": {
+      "event_count": 15,
+      "sentiment_avg": -0.03,
+      "rank": 4
+    },
+    "catl": {
+      "event_count": 19,
+      "sentiment_avg": -0.05,
+      "rank": 3
+    },
+    "ganfeng": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 11
+    },
+    "rivian": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "tesla": {
+      "event_count": 7,
+      "sentiment_avg": 0.14,
+      "rank": 6
+    },
+    "eve": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "pilbara": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "sk_on": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 415,
+        "last": 504,
+        "change_pct": -17.7
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-14",
+      "event_count": 68,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 67,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 67,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 79,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 93,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 32,
+      "sentiment_avg": 0.16
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 9,
+      "sentiment_avg": 0.22
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-14 ~ 2026-12-20）共 415 則事件，重點為「Gasgoo Daily: Chery, NIO and JAC plan EV R&D jo...」。贛鋒鋰業表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "三星SDI",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "比亞迪",
+        "reason": "本週出現 28 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "蔚來",
+        "reason": "本週出現 27 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
