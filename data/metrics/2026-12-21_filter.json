@@ -1,0 +1,16 @@
+{
+  "total_raw": 380,
+  "dup_title": 224,
+  "no_date": 0,
+  "too_old": 40,
+  "gate1_fail": 29,
+  "gate2_fail": 15,
+  "passed": 72,
+  "gate2_samples": [
+    "CATL ships its first sodium-ion storage systems in China - ESS News",
+    "CATL-backed AutoFlight in the race to be first flying car maker listed in China - South China Mornin",
+    "LG Energy Solution showcases integrated AI energy solutions at RE+ 2026 - The Korea Times",
+    "Morgan Stanley Ceases Substantial Holding in Pilbara Minerals with Voting Power Falling to 4.94% - K",
+    "Son’s illegal electric motorbike landed his California father in felony charges"
+  ]
+}
