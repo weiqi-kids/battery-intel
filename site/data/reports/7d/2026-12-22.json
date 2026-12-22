@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-22",
+  "date_range": {
+    "start": "2026-12-16",
+    "end": "2026-12-22"
+  },
+  "generated_at": "2026-12-22T15:39:55.620307Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "byd-2026-12-16-022",
+      "date": "2026-12-16",
+      "title": "Nio, XPeng, BYD Keep EV Tax Edge as China Moves Car Tax to Dealers: BOCOM - Electric Vehicles",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 277,
+      "last_week": 126,
+      "week_over_week_change": "+120%",
+      "sentiment_this_week": 0.05
+    },
+    "cathode_material": {
+      "this_week": 6,
+      "last_week": 3,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": -0.08
+    },
+    "ev_sales": {
+      "this_week": 3,
+      "last_week": 1,
+      "week_over_week_change": "+200%",
+      "sentiment_this_week": -0.08
+    }
+  },
+  "company_7d_summary": {
+    "lg_energy": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "byd": {
+      "event_count": 30,
+      "sentiment_avg": 0.21,
+      "rank": 2
+    },
+    "nio": {
+      "event_count": 41,
+      "sentiment_avg": 0.12,
+      "rank": 1
+    },
+    "volkswagen": {
+      "event_count": 17,
+      "sentiment_avg": -0.03,
+      "rank": 4
+    },
+    "catl": {
+      "event_count": 25,
+      "sentiment_avg": 0.02,
+      "rank": 3
+    },
+    "ganfeng": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 11
+    },
+    "rivian": {
+      "event_count": 13,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "tesla": {
+      "event_count": 15,
+      "sentiment_avg": 0.07,
+      "rank": 5
+    },
+    "eve": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "pilbara": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "samsung_sdi": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "sk_on": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 412,
+        "last": 450,
+        "change_pct": -8.4
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-16",
+      "event_count": 68,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 79,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 96,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 35,
+      "sentiment_avg": 0.14
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 15,
+      "sentiment_avg": 0.2
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 85,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-22",
+      "event_count": 34,
+      "sentiment_avg": 0.01
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-16 ~ 2026-12-22）共 412 則事件，重點為「Nio, XPeng, BYD Keep EV Tax Edge as China Moves...」。比亞迪、贛鋒鋰業表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "LG新能源",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "比亞迪",
+        "reason": "本週出現 30 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "蔚來",
+        "reason": "本週出現 41 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

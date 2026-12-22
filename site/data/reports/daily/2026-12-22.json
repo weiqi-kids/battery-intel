@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:39:55.522998Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nio-2026-12-22-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Nio Signs CATL Deal for Large Cylindrical Cells Ahead of 2028 Switch - Electric Vehicles",
+      "companies": [
+        "nio",
+        "catl"
+      ],
+      "related": {
+        "customers": [
+          "nio"
+        ],
+        "suppliers": [
+          "catl"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc25mNG0yM0dVaXViY1dtN1Q5c2FRUld1TzJ2a1RqMVNBOXo5M01VbVdWUU9BTThreWVuN2tld3A1RmZGanBXaGpJTlZMV2tXS1BVYnZkUGtzRllkeU1pN0xzbEo2R1NvQ2RlT0tfQnZPZkhGRnpDZnBpZ0FFNGdBdldzcVlod0V2S053UGRNNUQ3MThHdmpGc0tYaHN0cWd4bGtSaw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "catl-2026-12-22-024",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "CATL sues Pentagon over ‘Chinese military company’ designation",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-22-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "EU Battery Passport Deadline Brings New Responsibilities for Automakers and Suppliers - Gasgoo",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQUVWd0l4cU1kU0EtWV9OT2hSMGxoR0hhOEdjOFNhdnAyM29tYkY5NDgyN2U1dGx3ZERrcnlUTkJ4YTR6RzZnMFNsSHh3MFliNlJuTGVueTdFNC1IdmVqTTlPYkc4b2xqX0U3U2RId2lZYTlxRU43T1U0ZXp0QWRiYUwxcFp2ZmxkWG02VFZvUUVHM1hmUDh1M1F4MkJIUTNJOTQzR3YteVJBbXppOG04bldpZlR5NnNidmVZbTlUYWxXNzl5WnYtR1hxM1dQWkxuQ1dKMk9BX1o4VWdFc0E?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "sk_on-2026-12-22-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Glovis, SK On team up to build North American battery supply chain - The Korea Times",
+      "companies": [
+        "sk_on"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdDRDY1BSX0x0emNKbmx4SEc2ZGpCQ1M3ejVhc0U2Sy1ZREZ2MzZCdU9CNU1jZ2h3eVJnTV9UbnRfZzBSc2xOZEI1Z2JGUmg5a0p6X3kxYmJYaUZSWHRtUVE3SWtDYmVaTE9adjFfZ2o4WkNzQkU3OGVFVlpyeGZsZmI1ZHJSLUc5Mkt4dmNJaWFEMF9YRXNvclptUnhKRGZNLUxkcTU5ckxPUzhLODNLaU0zaWJuQmtFc3ByNXVrcVNDeUhGLXNaaGl30gHPAUFVX3lxTE9FWHIyc2o5N0ZiUFN5SktLY1FzOUFQWnE3Z2hHN0JxaGZGS0h5MU5QSVhZTTFXSmNPSnNOY2lDTHk4QkpNRFdiRzdhZllkbXVsUmtENnlib3lqUDlGV0pyblhfM2c3b3k0SkdWNnE2S2U4czM3alFsT1lBM1M0RVZuaThrMHJyb2EzT1NkTFZQY1NkQnpnMkV3N09EY2tZQWhielJNblJlbl9wTTRjTVhUVVlMUF9OVXNRSnZzM1A0MHAyaFhNOF9LanlnbTUycw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "sk_on-2026-12-22-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Glovis to Build North American Battery Supply Chain With SK On - Seoul Economic Daily",
+      "companies": [
+        "sk_on"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cathode_material",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0p2emhWNlp3WnZEREpJVm5CQnQ3dEdRY0kyRExMOVpvUk5KZ050dGJDOWZNcmhabElOSm42TnA1bkd5ZWVWLTY0XzdpdE9tV1lONmYzbXpuNXU1eGFLa1EwZ1pmMkJWWmllZXF6RU5FakhmeFE0LWlqOVNlYklwU3RORFRjNjZYYXI0cThGcXlZOUZwN3p2amkxakhUVE0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 33,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "ev_sales": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 34,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 28,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 5
+      },
+      {
+        "id": "catl",
+        "count": 3
+      },
+      {
+        "id": "tesla",
+        "count": 3
+      },
+      {
+        "id": "sk_on",
+        "count": 2
+      },
+      {
+        "id": "rivian",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 33
+      },
+      {
+        "id": "cathode_material",
+        "count": 2
+      },
+      {
+        "id": "ev_sales",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 417,
+    "dup_title": 246,
+    "too_old": 47,
+    "gate1_blocked": 33,
+    "gate2_blocked": 31,
+    "passed": 60,
+    "pass_rate": "35.1%",
+    "gate2_block_rate": "18.1%",
+    "gate2_samples": [
+      "CATL sues Pentagon over ‘Chinese military company’ designation - Energy-Storage.News",
+      "CATL ships its first sodium-ion storage systems in China - ESS News",
+      "LG Energy Solution showcases integrated AI energy solutions at RE+ 2026 - The Korea Times",
+      "Morgan Stanley Ceases Substantial Holding in Pilbara Minerals with Voting Power Falling to 4.94% - K",
+      "Rivian Is Catching Up to Tesla Faster Than You Might Think - The Motley Fool"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 34 則事件，焦點為蔚來、寧德時代、特斯拉相關動態：「Nio Signs CATL Deal for Large Cylindrical Cells Ahead of ...」。主要關注主題為電池產業通用、正極材料、電動車銷量，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Nio Signs CATL Deal for Large Cylindrical Cells Ahead of 2028 Switch - Electr...（電池產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "CATL sues Pentagon over ‘Chinese military company’ designation（電池產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "電動車銷量持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

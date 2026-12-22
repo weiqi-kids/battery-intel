@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-22",
+  "total_events": 34,
+  "by_company": {
+    "nio": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "catl": {
+      "count": 3,
+      "sentiment_avg": 0.5
+    },
+    "sk_on": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "ganfeng": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "pilbara": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "rivian": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "volkswagen": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "tesla": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 33,
+      "sentiment_avg": 0.02
+    },
+    "cathode_material": {
+      "count": 2,
+      "sentiment_avg": -0.25
+    },
+    "ev_sales": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

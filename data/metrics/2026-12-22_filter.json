@@ -1,0 +1,16 @@
+{
+  "total_raw": 417,
+  "dup_title": 246,
+  "no_date": 0,
+  "too_old": 47,
+  "gate1_fail": 33,
+  "gate2_fail": 31,
+  "passed": 60,
+  "gate2_samples": [
+    "CATL sues Pentagon over ‘Chinese military company’ designation - Energy-Storage.News",
+    "CATL ships its first sodium-ion storage systems in China - ESS News",
+    "LG Energy Solution showcases integrated AI energy solutions at RE+ 2026 - The Korea Times",
+    "Morgan Stanley Ceases Substantial Holding in Pilbara Minerals with Voting Power Falling to 4.94% - K",
+    "Rivian Is Catching Up to Tesla Faster Than You Might Think - The Motley Fool"
+  ]
+}
