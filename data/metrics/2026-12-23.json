@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-23",
+  "total_events": 38,
+  "by_company": {
+    "catl": {
+      "count": 9,
+      "sentiment_avg": 0.06
+    },
+    "nio": {
+      "count": 10,
+      "sentiment_avg": -0.05
+    },
+    "tesla": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "sk_on": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "lg_energy": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "samsung_sdi": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "volkswagen": {
+      "count": 1,
+      "sentiment_avg": -1.0
+    },
+    "byd": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 35,
+      "sentiment_avg": 0.03
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "catl",
+      "to": "nio",
+      "relation": "supplier_customer",
+      "co_mention_count": 8,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ]
+}

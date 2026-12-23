@@ -1,0 +1,16 @@
+{
+  "total_raw": 393,
+  "dup_title": 234,
+  "no_date": 0,
+  "too_old": 46,
+  "gate1_fail": 28,
+  "gate2_fail": 21,
+  "passed": 64,
+  "gate2_samples": [
+    "Morgan Stanley Ceases Substantial Holding in Pilbara Minerals with Voting Power Falling to 4.94% - K",
+    "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide. - The Motley Fool",
+    "Rivian rolls out a more affordable version of its R2 SUV - Crain's Chicago Business",
+    "Rivian Automotive climbs 8% as its three-day gain extends (RIVN) - Seeking Alpha",
+    "Rivian R2 becomes a police SUV, with first US department lined up - Electrek"
+  ]
+}
