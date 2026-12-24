@@ -1,0 +1,16 @@
+{
+  "total_raw": 219,
+  "dup_title": 119,
+  "no_date": 0,
+  "too_old": 12,
+  "gate1_fail": 29,
+  "gate2_fail": 14,
+  "passed": 45,
+  "gate2_samples": [
+    "CATL sues Pentagon over ‘Chinese military company’ designation - Energy-Storage.News",
+    "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
+    "The US Air Force is using solar panels that can outsmart shade",
+    "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M",
+    "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly"
+  ]
+}

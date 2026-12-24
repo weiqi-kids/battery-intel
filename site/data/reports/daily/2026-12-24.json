@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:31:26.443303Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-24-006",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cathode_material",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-24-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Xiaomi invests nearly US$100 million in CALB as China battery rivalry heats up - South China Morning Post",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2xwRUlNSDdEUUJYNHZlQ2dxbWlLYkJxSHE3M3Z1dVhRd05WLXlkWXU3cXg0MktrSDl2NmNOampKU1ZyZzVGdEdtNzBIQ0hRV04zN0VsOVBoM0otcy1wdTVDTkctSFZZaVkzOVdLaUZua3E5NFktejloYWtxa2p1QktCQ241SUlSa0hNNTJHcm5SNHVTaXN3Q0c0alY1UHlPNmU3OWgtcE5YU3BSc3RUU3NGajNvanhNQS1hR2hvVzNjeDZwVnJpd1FjN0htRGdZSmfSAdIBQVVfeXFMUGJscGxiTkwwcVJ4a1YyeW9lbEY3NGxneTZyQy1KR2g0dzFIUlJ1Y3lDQkQ2bDVTWTVpWEFqSF85MHhvbUpkZmxKMUpHMTRUSUhSb1NubVZ1Nlg4dlF3bk8yeUpucEpqaEtBRS1kY3ZUUE5FeDhESlJGU2JUN2ptODZObnIyUE9JYlBBQVFRUDBTbFVVZFdrQVI2a25pdXlXSk5OQ2w3N3NzN3JHS1VXa18wMk42QU50LVRtNTExTExhVGJZaUIzb29MUTVhMlMxLVZB?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "lg_energy-2026-12-24-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "LG Energy Solution Hack Prompts Power Grid Security Review - THE ELEC, Korea Electronics Industry Media",
+      "companies": [
+        "lg_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lMTlSRUNEUkpMLTdVb0Y0ZGI0M3M5OHhvc2RXVGp5ektIQnBSV01aX1ZXem5MczhOOXBlZ3hDRkc1dVVlSzFoUWM5OUNnUE56V1JGTkhuWnVPV0ZVb3R4MzNBTW5FWnM?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nio-2026-12-24-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "NIO to Fully Switch to Large Cylindrical Batteries by 2028, Challenging the Dominance of Prismatic Cells - BigGo Finance",
+      "companies": [
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZOUhTMFVJM3FQejJpQlRXNUxUY1FNOVZKeVVRUlpBbTBwUUxkem1rN2RrZnFQekhFd29hR1NBUDJZdl9KZGYxSnFKZWhfTmppb3I0emFLQzNOTWk3STdEQ2FiV214ZDJoWk9ReWNGX3JTUHZ4WEE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "byd-2026-12-24-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How BYD brought megawatt flash charging to Europe's tight grids - GlobalChinaEV",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaUpEMlFmNkczSGxjQ016Uk90eUlaSG4walFSX1daY3B3YnRnNXE4c3BBQ3pDSmFVR0RHMXZuS0hqN1J2aDhVNkZ4Q3p3ZDM4X2RyVVZ6Sk81Ymd1TVpWRjFLeVdSbUJzQ3ZtcGFFazVwTl9EeURveTFRRk9jTkl4V2lsQjNJNTJ4c3k2Z3NHWi1sYzZZZUp2c3VYNnNJdw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 23,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 21,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 2
+      },
+      {
+        "id": "byd",
+        "count": 2
+      },
+      {
+        "id": "lg_energy",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 23
+      },
+      {
+        "id": "cathode_material",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 219,
+    "dup_title": 119,
+    "too_old": 12,
+    "gate1_blocked": 29,
+    "gate2_blocked": 14,
+    "passed": 45,
+    "pass_rate": "45.0%",
+    "gate2_block_rate": "14.0%",
+    "gate2_samples": [
+      "CATL sues Pentagon over ‘Chinese military company’ designation - Energy-Storage.News",
+      "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
+      "The US Air Force is using solar panels that can outsmart shade",
+      "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M",
+      "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為蔚來、比亞迪、LG新能源相關動態：「Another myth busted: 19 of 19 Chinese cars scored 5 stars...」。主要關注主題為電池產業通用、正極材料，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP（正極材料、電池產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Xiaomi invests nearly US$100 million in CALB as China battery rivalry heats u...（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

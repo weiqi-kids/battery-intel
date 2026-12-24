@@ -1,74 +1,74 @@
 {
   "catl": {
     "earliest": "2018-06-11",
-    "latest": "2026-12-23",
-    "count": 2071,
+    "latest": "2026-12-24",
+    "count": 2072,
     "history_complete": true
   },
   "lg_energy": {
     "earliest": "2022-01-27",
-    "latest": "2026-12-23",
-    "count": 1197,
+    "latest": "2026-12-24",
+    "count": 1198,
     "history_complete": true
   },
   "samsung_sdi": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-23",
-    "count": 6742,
+    "latest": "2026-12-24",
+    "count": 6743,
     "history_complete": true
   },
   "panasonic": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-23",
-    "count": 6728,
+    "latest": "2026-12-24",
+    "count": 6729,
     "history_complete": true
   },
   "eve": {
     "earliest": "2009-10-30",
-    "latest": "2026-12-23",
-    "count": 4166,
+    "latest": "2026-12-24",
+    "count": 4167,
     "history_complete": true
   },
   "sk_on": {
     "earliest": "2007-07-25",
-    "latest": "2026-12-23",
-    "count": 4791,
+    "latest": "2026-12-24",
+    "count": 4792,
     "history_complete": true
   },
   "albemarle": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "sqm": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "ganfeng": {
     "earliest": "2018-10-11",
-    "latest": "2026-12-23",
-    "count": 2019,
+    "latest": "2026-12-24",
+    "count": 2020,
     "history_complete": true
   },
   "pilbara": {
     "earliest": "2007-09-19",
-    "latest": "2026-12-23",
-    "count": 4875,
+    "latest": "2026-12-24",
+    "count": 4876,
     "history_complete": true
   },
   "byd": {
     "earliest": "2002-07-31",
-    "latest": "2026-12-23",
-    "count": 6053,
+    "latest": "2026-12-24",
+    "count": 6054,
     "history_complete": true
   },
   "umicore": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-23",
-    "count": 6933,
+    "latest": "2026-12-24",
+    "count": 6934,
     "history_complete": true
   },
   "basf": {
@@ -79,20 +79,20 @@
   },
   "tesla": {
     "earliest": "2010-06-29",
-    "latest": "2026-12-23",
-    "count": 4148,
+    "latest": "2026-12-24",
+    "count": 4149,
     "history_complete": true
   },
   "rivian": {
     "earliest": "2021-11-10",
-    "latest": "2026-12-23",
-    "count": 1285,
+    "latest": "2026-12-24",
+    "count": 1286,
     "history_complete": true
   },
   "nio": {
     "earliest": "2018-09-12",
-    "latest": "2026-12-23",
-    "count": 2082,
+    "latest": "2026-12-24",
+    "count": 2083,
     "history_complete": true
   },
   "volkswagen": {
@@ -103,14 +103,14 @@
   },
   "etf_lit": {
     "earliest": "2010-07-23",
-    "latest": "2026-12-23",
-    "count": 4131,
+    "latest": "2026-12-24",
+    "count": 4132,
     "history_complete": true
   },
   "etf_batt": {
     "earliest": "2018-06-06",
-    "latest": "2026-12-23",
-    "count": 2150,
+    "latest": "2026-12-24",
+    "count": 2151,
     "history_complete": true
   }
 }

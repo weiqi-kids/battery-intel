@@ -1,5 +1,430 @@
 [
   {
+    "id": "unknown-2026-12-24-001",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xiaomi invests nearly US$100 million in CALB as China battery rivalry heats up - South China Morning Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2xwRUlNSDdEUUJYNHZlQ2dxbWlLYkJxSHE3M3Z1dVhRd05WLXlkWXU3cXg0MktrSDl2NmNOampKU1ZyZzVGdEdtNzBIQ0hRV04zN0VsOVBoM0otcy1wdTVDTkctSFZZaVkzOVdLaU",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2xwRUlNSDdEUUJYNHZlQ2dxbWlLYkJxSHE3M3Z1dVhRd05WLXlkWXU3cXg0MktrSDl2NmNOampKU1ZyZzVGdEdtNzBIQ0hRV04zN0VsOVBoM0otcy1wdTVDTkctSFZZaVkzOVdLaUZua3E5NFktejloYWtxa2p1QktCQ241SUlSa0hNNTJHcm5SNHVTaXN3Q0c0alY1UHlPNmU3OWgtcE5YU3BSc3RUU3NGajNvanhNQS1hR2hvVzNjeDZwVnJpd1FjN0htRGdZSmfSAdIBQVVfeXFMUGJscGxiTkwwcVJ4a1YyeW9lbEY3NGxneTZyQy1KR2g0dzFIUlJ1Y3lDQkQ2bDVTWTVpWEFqSF85MHhvbUpkZmxKMUpHMTRUSUhSb1NubVZ1Nlg4dlF3bk8yeUpucEpqaEtBRS1kY3ZUUE5FeDhESlJGU2JUN2ptODZObnIyUE9JYlBBQVFRUDBTbFVVZFdrQVI2a25pdXlXSk5OQ2w3N3NzN3JHS1VXa18wMk42QU50LVRtNTExTExhVGJZaUIzb29MUTVhMlMxLVZB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_energy-2026-12-24-002",
+    "date": "2026-12-24",
+    "companies": [
+      "lg_energy"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "LG Energy Solution Hack Prompts Power Grid Security Review - THE ELEC, Korea Electronics Industry Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lMTlSRUNEUkpMLTdVb0Y0ZGI0M3M5OHhvc2RXVGp5ektIQnBSV01aX1ZXem5MczhOOXBlZ3hDRkc1dVVlSzFoUWM5OUNnUE56V1JGTkhuWnVPV0ZVb3R4MzNBTW5FWnM?oc=5\" targ",
+    "sources": [
+      {
+        "name": "lg_energy",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lMTlSRUNEUkpMLTdVb0Y0ZGI0M3M5OHhvc2RXVGp5ektIQnBSV01aX1ZXem5MczhOOXBlZ3hDRkc1dVVlSzFoUWM5OUNnUE56V1JGTkhuWnVPV0ZVb3R4MzNBTW5FWnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-24-003",
+    "date": "2026-12-24",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "NIO to Fully Switch to Large Cylindrical Batteries by 2028, Challenging the Dominance of Prismatic Cells - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBZOUhTMFVJM3FQejJpQlRXNUxUY1FNOVZKeVVRUlpBbTBwUUxkem1rN2RrZnFQekhFd29hR1NBUDJZdl9KZGYxSnFKZWhfTmppb3I0emFLQzNOTWk3STdEQ2FiV214ZDJoWk9ReWNGX3",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZOUhTMFVJM3FQejJpQlRXNUxUY1FNOVZKeVVRUlpBbTBwUUxkem1rN2RrZnFQekhFd29hR1NBUDJZdl9KZGYxSnFKZWhfTmppb3I0emFLQzNOTWk3STdEQ2FiV214ZDJoWk9ReWNGX3JTUHZ4WEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-24-004",
+    "date": "2026-12-24",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How BYD brought megawatt flash charging to Europe's tight grids - GlobalChinaEV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPaUpEMlFmNkczSGxjQ016Uk90eUlaSG4walFSX1daY3B3YnRnNXE4c3BBQ3pDSmFVR0RHMXZuS0hqN1J2aDhVNkZ4Q3p3ZDM4X2RyVVZ6Sk81Ymd1TVpWRjFLeVdSbUJzQ3ZtcGFFaz",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaUpEMlFmNkczSGxjQ016Uk90eUlaSG4walFSX1daY3B3YnRnNXE4c3BBQ3pDSmFVR0RHMXZuS0hqN1J2aDhVNkZ4Q3p3ZDM4X2RyVVZ6Sk81Ymd1TVpWRjFLeVdSbUJzQ3ZtcGFFazVwTl9EeURveTFRRk9jTkl4V2lsQjNJNTJ4c3k2Z3NHWi1sYzZZZUp2c3VYNnNJdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-005",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/juiced-scrambler-mini-header.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">T",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-006",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/china_NCAP.jpg?quality=82&#038;strip=all&#038;w=1408\" /></div><p class=\"wp-block-paragraph\">Somewhere, a guy in",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-007",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Much Charging Time Do You Need For A 1,000-Mile Winter Road Trip? Not Much, Apparently",
+    "summary": "A new BMW i3 winter road trip test proves one thing: The best modern EVs make road trips a non-issue.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819611/bmw-i3-winter-range-test/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-008",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Li Auto enters Kuwait and Lebanon, bringing 3 EREV SUVs to more Middle East markets",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122410301111.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Li Auto plans to launch its L-series models in Egypt and Saudi",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/24/li-auto-enters-kuwait-lebanon/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-24-009",
+    "date": "2026-12-24",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD commercial vehicles enter flash charging era as T5 light truck charges from 10% to 70% in 8 minutes",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122409330895.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The flash charging T5 light truck uses a 1,000V high-voltage a",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/24/byd-commercial-vehicles-enter-flash-charging-era/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-24-010",
+    "date": "2026-12-24",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio battery asset operator Mirattery completes $83.2 million first expansion of power battery REIT",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122408284880.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The expansion raised 558 million yuan ($83.2 million), with pr",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/24/mirattery-completes-first-expansion-power-battery-reit/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-011",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xiaomi boosts stake in EV battery maker CALB following Sunwoda deal",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122406095934.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>A wholly-owned Xiaomi subsidiary will subscribe for about 73.8",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/24/xiaomi-boosts-stake-calb/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-012",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Zeekr starts pre-sales of refreshed 001, with launch and deliveries set for January 8",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122403300751.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The 2027 Zeekr 001 comes standard with a 900-volt high-voltage",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/24/zeekr-starts-pre-sales-2027-001/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-013",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chery's iCar refutes viral photos of torn EV, releases icy-road crash data and scene images",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122402285174.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>iCar said that the accident was caused by the vehicle skidding",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/24/chery-icar-refutes-viral-photos-torn-ev/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-014",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+    "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-015",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+    "summary": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-016",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US Solar Industry Cheers Passage of the Farm Bill",
+    "summary": "<p>US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch. Tech billionaires and tril",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-017",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Avalon revives 130 MW green hydrogen project in Spain",
+    "summary": "<p>Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-018",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Swatten unveils 120 kWh C&I battery storage system",
+    "summary": "<p>Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-019",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘We came up with the recipe for the perfect solar panel in Ireland’",
+    "summary": "<p>Irish solar installer Activ8 Solar Energies has developed its own bifacial n-type TOPCon solar panel series, with power outputs of 450 W to 470 W and efficiencies of up to 23.5%. The company has se",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/24/we-came-up-with-the-recipe-for-the-perfect-solar-panel-in-ireland/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-020",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
+    "summary": "<p>Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lin",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-021",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+    "summary": "<p>Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-022",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+    "summary": "<p>SunWize Power &#38; Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshap",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-023",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Livguard launches all-in-one wall-mounted energy storage system for homes",
+    "summary": "<p>Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on b",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "catl-2026-12-23-001",
     "date": "2026-12-23",
     "companies": [
@@ -723,6 +1148,342 @@
       {
         "name": "pv_magazine",
         "url": "https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "eve-2026-12-23-039",
+    "date": "2026-12-23",
+    "companies": [
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tulip Innovation Files Three Patent Infringement Actions in Germany Against EVE Energy - StreetInsider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQXUwZFdYUzk4a3U1QVZyNzZJSlhSNHZ4emt4bzlLem91UFR5V0dCVnA0WFhlQkVKVnpnRW5IWC1CM01kUUJiUS1nd2dWU2tLU3RCdzdweFFjbXpwTDRBdHZIaExvWmJUblJUUjlJMk",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQXUwZFdYUzk4a3U1QVZyNzZJSlhSNHZ4emt4bzlLem91UFR5V0dCVnA0WFhlQkVKVnpnRW5IWC1CM01kUUJiUS1nd2dWU2tLU3RCdzdweFFjbXpwTDRBdHZIaExvWmJUblJUUjlJMkNBM0Z6SE0ycnZVemI5OWhadmRNYUFGZmdYQ0dXUm9FN3hvNTVxVW1ERjdhZk53VEZjOE9ZSmE4QVNiazNJMVRKR1NGMUNwWU5GczdOdTR4ZENNRzNzSGFBZW1vdDJ4eGxHUlFtb2l6MG0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "eve-2026-12-23-040",
+    "date": "2026-12-23",
+    "companies": [
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EVE Energy Faces Three German Suits Over Cylindrical Cell Patents - Securities.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGh2NHZKY1JUMUg4TXptdG1ydzBMRFJoZnFYOHdEcjJNYVZoWkx0SE4wVk5QRXBtSlJPUVBQUUM2ZGJkNlZiTC1mTDNwYk1mdjV4TW9pcUh5bVdNNzdxQ1BjN0xWY1JzdHZ2NzJBRE",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGh2NHZKY1JUMUg4TXptdG1ydzBMRFJoZnFYOHdEcjJNYVZoWkx0SE4wVk5QRXBtSlJPUVBQUUM2ZGJkNlZiTC1mTDNwYk1mdjV4TW9pcUh5bVdNNzdxQ1BjN0xWY1JzdHZ2NzJBREJXNjNReFFTN2cyaU5ETmdyb0JwSDNTd29qQjhhRUtuckJuVi1SUDFz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-23-041",
+    "date": "2026-12-23",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video] - Electrek",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGhZeHplSDZ0YTRDWWlTOUlBT01RX05Qek8xejlYRkR2bHhVVk5ONzFaNEFYSVk1cnpsS1lZeW5DMXpZdERMcEhjTGZBbElMeFFQY0lvZXQxZXhRanN5OFBVNUc5b2U1Z3BvbTVRNi",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGhZeHplSDZ0YTRDWWlTOUlBT01RX05Qek8xejlYRkR2bHhVVk5ONzFaNEFYSVk1cnpsS1lZeW5DMXpZdERMcEhjTGZBbElMeFFQY0lvZXQxZXhRanN5OFBVNUc5b2U1Z3BvbTVRNi1TcktYQS1sUk42cTJmMjZUQmVlcThxR2pkbGlF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-042",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sweden has a clever way to get more solar power when the sun is low",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/assets_MS2053217_000001_A-Vajatrack-installation-completed-Summer-2026-in-Vallentuna-Sweden.jpg?quality=82&#038",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-043",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/slate_MAIN.jpg?quality=82&#038;strip=all&#038;w=1408\" /></div><p class=\"wp-block-paragraph\">After years of teas",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-044",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The 8 cheapest EVs to lease right now, starting under $400/month",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Cheapest-EVs-to-lease.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">You don",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/23/8-cheapest-evs-to-lease-right-now-starting-under-400-month/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-045",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Podcast: Electrek car of the year, 2026 in the EV world, and more",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">On the <a href",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-23-046",
+    "date": "2026-12-23",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Tesla d",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-23-047",
+    "date": "2026-12-23",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-EV-BYD-Flash-Charger.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">BMW’",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-048",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "This EV maker is throwing in a free e-bike and home charger with its $40K SUV",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/VinFast-free-e-bike-SUV.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">Buyin",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-23-049",
+    "date": "2026-12-23",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+    "summary": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers. ",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-050",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Waymo Now Has Over 7,000 Driverless Taxis Across 15 U.S. Cities",
+    "summary": "The robotaxi giant has tripled its commercial footprint during 2026, delivering over seven million miles of driverless rides weekly.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819871/waymo-7000-driverless-taxis/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-23-051",
+    "date": "2026-12-23",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tesla’s Model Y And Model 3 Can Now Power Appliances In Europe",
+    "summary": "The only EVs sold by Tesla in Europe finally gain vehicle-to-load functionality.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819849/tesla-model-3-model-y-vehicle-to-load-europe/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-052",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Toyota Says Its 621-Mile Solid-State EV Battery Is On Track For 2027 Or 2028",
+    "summary": "The company is building out production line processes, but a big question mark hovers over the durability of the cells.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819839/toyota-solid-state-ev-battery-2027-production/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-23-053",
+    "date": "2026-12-23",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
+    "summary": "<p>A Tesla Cybercab drove itself to its owner&#8217;s house today, completing the first delivery of the vehicle, and of course, it happened fully autonomously. The car arrived this morning to Matt Hol",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-054",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
+    "summary": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-055",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes",
+    "summary": "<p>A 61-kilogram cargo bike, 200 watts of fixed solar and a French heatwave turned a simple question into a real-world test of small-scale solar mobility. By Shawn Ryan Before I built a solar-powered ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/23/what-1300-kilometres-across-the-alps-taught-me-about-solar-powered-e-bikes/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-056",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up",
+    "summary": "<p>California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
         "type": "rss"
       }
     ]
@@ -1837,6 +2598,81 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/22/why-do-we-need-to-protect-natural-watersheds/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-059",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A Used Polestar 2 Might Be The Best EV Deal Available Right Now",
+    "summary": "Higher-mile examples can be had for as little as $14,000. That's a great deal, even considering Polestar's exit from the U.S. market.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819823/polestar-used-car-buy-good/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-060",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "battery_cost",
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "EVs Don't Need A Battery Breakthrough To Get Cheaper Than Gas Cars",
+    "summary": "Just switching to LFP chemistry could cut EV battery costs by 29%, according to a new study. ",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819589/evs-cheaper-without-battery-breakthrough/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-061",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GM Just Starting Rolling Out Its In-House OnStar AI Assistant To The Cadillac Lyriq",
+    "summary": "The Onstar AI Assistant comes first to the 2027 Cadillac Lyriq, followed by the 2027 Chevrolet Silverado and GMC Sierra trucks. ",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819795/gm-onstar-ai-assistant-rolling-out/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-062",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "ev_sales",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "U.S. EV Sales Set To Be Down 24% In 2026",
+    "summary": "The market is finally resetting after everybody rushed to take advantage of the discontinued $7,500 federal tax credit last year.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/819674/us-ev-sales-forecast-down-2026/",
         "type": "rss"
       }
     ]
