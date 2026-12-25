@@ -1,8 +1,8 @@
 {
   "catl": {
     "earliest": "2018-06-11",
-    "latest": "2026-12-24",
-    "count": 2072,
+    "latest": "2026-12-25",
+    "count": 2073,
     "history_complete": true
   },
   "lg_energy": {
@@ -19,14 +19,14 @@
   },
   "panasonic": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "eve": {
     "earliest": "2009-10-30",
-    "latest": "2026-12-24",
-    "count": 4167,
+    "latest": "2026-12-25",
+    "count": 4168,
     "history_complete": true
   },
   "sk_on": {

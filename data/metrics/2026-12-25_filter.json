@@ -1,0 +1,16 @@
+{
+  "total_raw": 412,
+  "dup_title": 263,
+  "no_date": 0,
+  "too_old": 51,
+  "gate1_fail": 28,
+  "gate2_fail": 23,
+  "passed": 47,
+  "gate2_samples": [
+    "CATL and NIO Deepen Strategic Cooperation Across Multiple Areas - 宁德时代·CATL",
+    "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M",
+    "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+    "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide. - The Motley Fool",
+    "Meet The Rivian R2 Police SUV: A Cheaper Electric Cruiser Is On The Way - Motor1.com"
+  ]
+}

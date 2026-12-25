@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:33:18.236551Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "byd-2026-12-25-014",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "BYD Fang Cheng Bao surpasses 700,000 cumulative sales as 2026 volume more than doubles",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/25/byd-fang-cheng-bao-surpasses-700000-cumulative-sales/?ref=rss"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-25-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "LG, LS Battery Materials Partnership Bears Fruit in US - THE ELEC, Korea Electronics Industry Media",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMRklNUE52ZGFDTHZMWnA5ODZOQ0E0X2VoejVtSTAwSlpVa1hRWjN5cFlKUlJyQS1Yd3lmR3ItQ0F1ZUk2alJDTUlrN09WeWhoYnlLZzdQb3NqUGVPbVBsRkNjaUVWekk?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Battery makers ramp up US ESS push as AI power demand surges - The Korea Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUpnNEhsSURpVGloRW9hVkxIa2pLRDJRb1I0UzJXUzcwemROUUFCZVU1MHZKYzVtX1d5RXpxYzZ0WHhHOU1nWnZkVThvcFo1ZUhlVU1acnhUSnE3MEdWdjZibHFkVVJkUG5EU3dBWGlsbkkzWFZ5U0JfVDlob0hKMEwzM1U4cXRmbWc5ZjItNGpEb1o1R0gwUWdLOHUweEJtTjd4aGJlZENDTHNCR2k4RHJReE81MkFocHViYdIBwgFBVV95cUxNMXZiYVA2d3JnWWhjZmU0NEZVMGEzZklpbXo2RkZMdFVrcUVwNXJtVWFKQlpxUUVDUnBWS1lYcktYeVFJQldpM1FRcmZKWUJGbWJqSEN2dl9xZF9zS2lIcjRJQ3JTM3Z2dF9SQmJSLUpFUlNnQzBaZ0E0a1hrZ3dhRGs5M3hITjJGdGVSazZ3VldCRVdESUlyLUFvVERiTVRwSjBSSHQwRHE5MnQyTGl1czdhSGM1N2QwQzA0TVVjVGhUdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "eve-2026-12-25-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tulip Innovation Files Three Suits Against EVE Energy in German Court - energynews.pro",
+      "companies": [
+        "eve"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdThFZkUwX3g0Z2Rlb29tejdRdnczNVpPbG13RGh3VlVrc3E3bGpuLWlrYndacFZ4ckVZS0I3Vjdod1ZSZDAyYk9Mblcxc18zUEJKakVwRkY4M21hVjNxNG1NdloxOEV2ZmRfSG5UelNoaVpVcTlURm0wR0hINm44SVhyd0FPSzVqQmJoVGE3NmN0UzFzbGVr?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "eve-2026-12-25-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "EVE Energy collects more interest on Halmahera HPAL venture loan - Petromindo",
+      "companies": [
+        "eve"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUs2Nk9YR1ZkOVpDTWZTSmxDeU1DengzRnk4ZFdPWS1WZHZfd0w5V2lpZTBOZXZ6eDlfRGlaWFY0UUZRckFjQXA3bUJ1eWFUb19TU2w3ZE5VbnRrNVcwYjVnVlJJOTdwM2FPYjA0RDdycVZzcVhKdVFOMlV3VHoxX0staWdQZ0pjT1ZRa1VsSVhoR2tPTkdPOWZXX25seGpuaGtoUzBsOA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.14,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 11,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "volkswagen",
+        "count": 6
+      },
+      {
+        "id": "byd",
+        "count": 3
+      },
+      {
+        "id": "eve",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 14
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 412,
+    "dup_title": 263,
+    "too_old": 51,
+    "gate1_blocked": 28,
+    "gate2_blocked": 23,
+    "passed": 47,
+    "pass_rate": "31.5%",
+    "gate2_block_rate": "15.4%",
+    "gate2_samples": [
+      "CATL and NIO Deepen Strategic Cooperation Across Multiple Areas - 宁德时代·CATL",
+      "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M",
+      "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+      "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide. - The Motley Fool",
+      "Meet The Rivian R2 Police SUV: A Cheaper Electric Cruiser Is On The Way - Motor1.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為福斯、比亞迪、億緯鋰能相關動態：「BYD Fang Cheng Bao surpasses 700,000 cumulative sales as ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "BYD Fang Cheng Bao surpasses 700,000 cumulative sales as 2026 volume more tha...（電池產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "LG, LS Battery Materials Partnership Bears Fruit in US - THE ELEC, Korea Elec...（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
