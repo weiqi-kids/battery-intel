@@ -1,5 +1,157 @@
 [
   {
+    "id": "unknown-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MIIT plans 2027 EV battery digital ID and capacity controls - GlobalChinaEV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmFDNFNkMmFxSUozeVdkenlpNWxmVFFpMDBvc3V4RDlseU9ZSkI5eEFOS1RIRlY4V1RueHlMeE50NHIyajBOajdQWWtPOFVCOTVQRU5INmY2cnE4UmxXYUkxUHJGV0w1RDBkM2dVbT",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmFDNFNkMmFxSUozeVdkenlpNWxmVFFpMDBvc3V4RDlseU9ZSkI5eEFOS1RIRlY4V1RueHlMeE50NHIyajBOajdQWWtPOFVCOTVQRU5INmY2cnE4UmxXYUkxUHJGV0w1RDBkM2dVbTR4OUtwT1otTF9nRUxPNExDNmJDV3p0TGV3LWxaRWRlMk9ZZGlvdVJRM21R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_energy-2026-12-26-002",
+    "date": "2026-12-26",
+    "companies": [
+      "lg_energy"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Energy Solution Halts Global Production After Cyberattack - tovima.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPQl9DWHZ1UUh1WjZGT3h5Ym1ZS3lnNjNPcWk2MVJDbjJmRF96a2NtSWRBY0ZJdFhDZEFTT0FZZk50c1ZRWUM0ZENXUXYwOXpZcWNxZXZRcDh0aThKeE43YWtWeC02SmsyREdPRmQzUD",
+    "sources": [
+      {
+        "name": "lg_energy",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQl9DWHZ1UUh1WjZGT3h5Ym1ZS3lnNjNPcWk2MVJDbjJmRF96a2NtSWRBY0ZJdFhDZEFTT0FZZk50c1ZRWUM0ZENXUXYwOXpZcWNxZXZRcDh0aThKeE43YWtWeC02SmsyREdPRmQzUDNfWllHeWNZcGdOQ2RhRzYxVU9FRFloV2VVSUdZY3pfWk9xYnEy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-26-003",
+    "date": "2026-12-26",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000 - CnEVPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE0zREtIbEVXN2FOT3Q0VDFheE1BNDBQYWg1dTBEZEVBaWl3WEpxRGpNZENNUHVSVjlOZUx0b3JfUjg2c2F1Z2t3RWtKSktxeVp4bk8wdzlJS0pwVDdic3kzUUtzajBKS0dZdVM4N2V3cw",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zREtIbEVXN2FOT3Q0VDFheE1BNDBQYWg1dTBEZEVBaWl3WEpxRGpNZENNUHVSVjlOZUx0b3JfUjg2c2F1Z2t3RWtKSktxeVp4bk8wdzlJS0pwVDdic3kzUUtzajBKS0dZdVM4N2V3cw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-26-004",
+    "date": "2026-12-26",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122614335676.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Firefly took about 20 months to reach the 110,000th milestone ",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-26-005",
+    "date": "2026-12-26",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD opens 3,000th highway flash-charging station in China, plans 3,000 more in 2027",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122610432488.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>As of December 25, BYD had 31,894 flash-charging connectors ac",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-26-006",
+    "date": "2026-12-26",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio's semi-solid-state battery supplier WeLion completes nearly $300 million pre-IPO financing",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2026/12/2026122604404032.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>WeLion completed about 2 billion yuan in pre-IPO financing, wi",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2026/12/26/welion-completes-pre-ipo-financing/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-26-007",
+    "date": "2026-12-26",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+    "summary": "<p>Japan drops steering wheel and pedal rules on December 27, opening doors for Tesla Cybercab.</p>\n<p>The post <a href=\"https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/\">Tesla Cyb",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-008",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
+    "summary": "<p>Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [],
@@ -269,6 +421,106 @@
       {
         "name": "cnevpost",
         "url": "https://cnevpost.com/2026/12/25/byd-fang-cheng-bao-surpasses-700000-cumulative-sales/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-015",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "cathode_material",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GAC solid state battery misses 2026 EV goal: here's why - CarNewsChina.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2FpRHllNVhjbFBUZnN2ejdqdXk5UkpPa0xkSE1wSnZFMUxvSmFzcy13VlRGSDNPeU40LUh4OFN6RDNERmhPWXRxc1NuYlpLQ3VDb2ZkdHQ0NWZaczhzeVZySDJYY0JVMmFUZm1mVD",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2FpRHllNVhjbFBUZnN2ejdqdXk5UkpPa0xkSE1wSnZFMUxvSmFzcy13VlRGSDNPeU40LUh4OFN6RDNERmhPWXRxc1NuYlpLQ3VDb2ZkdHQ0NWZaczhzeVZySDJYY0JVMmFUZm1mVDBUNk11SjNmcDVCMmVJYkJWUk9fMGQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "catl-2026-12-25-016",
+    "date": "2026-12-25",
+    "companies": [
+      "catl",
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CATL, NIO Sign Deal Focused on Large Cylindrical Batteries - The EV Report",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5YVzdNN1E2OE9uZUxrZmlEbkluZ1hjbEtzUjdadTN2LVBUZmtFOEY3YkR6RDFVNWJSQnRia0FyNzlPRW1OMWRUVW5DZ1ZsTEZDX0FnamVNT29nX080LXZGVXBSX09iQ1BfZ0diVDU1Vz",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YVzdNN1E2OE9uZUxrZmlEbkluZ1hjbEtzUjdadTN2LVBUZmtFOEY3YkR6RDFVNWJSQnRia0FyNzlPRW1OMWRUVW5DZ1ZsTEZDX0FnamVNT29nX080LXZGVXBSX09iQ1BfZ0diVDU1VzNwWTVET0dz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ganfeng-2026-12-25-017",
+    "date": "2026-12-25",
+    "companies": [
+      "ganfeng"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ganfeng Lithium Group Co., Ltd. (GANFENG23.BK) - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5kRmJnNUpWM1JrMUQ4cWxkRllkeVhkZGVxdncyQUVjM25DWGpNSHNFR3VPY210T1hNRENJM1F6MFc1VUprdGI5N1ZmTk9Ua2p4VVJPTVVPckJSTWxLcnRQblNQZllYa21rN0VXOHFzS1",
+    "sources": [
+      {
+        "name": "ganfeng",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kRmJnNUpWM1JrMUQ4cWxkRllkeVhkZGVxdncyQUVjM25DWGpNSHNFR3VPY210T1hNRENJM1F6MFc1VUprdGI5N1ZmTk9Ua2p4VVJPTVVPckJSTWxLcnRQblNQZllYa21rN0VXOHFzS1dzSEU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ganfeng-2026-12-25-018",
+    "date": "2026-12-25",
+    "companies": [
+      "ganfeng"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ganfeng Lithium Group Co., Ltd. (GANFENG23.BK) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA3UDZLTmVVaUFMOVV6ZUdqWENxeDl4VVVSTWZ0Ql9Vblc4VUpiVlZPRFczLS0zMWpnNk5Wb2tacGxPVDN4OTdVdDRkTW9BMEY3VjhJVS1fUnY2bmg1cDdZeGJ2bU5FVUdnLUV5ZktoRk",
+    "sources": [
+      {
+        "name": "ganfeng",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3UDZLTmVVaUFMOVV6ZUdqWENxeDl4VVVSTWZ0Ql9Vblc4VUpiVlZPRFczLS0zMWpnNk5Wb2tacGxPVDN4OTdVdDRkTW9BMEY3VjhJVS1fUnY2bmg1cDdZeGJ2bU5FVUdnLUV5ZktoRk1RRFU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ganfeng-2026-12-25-019",
+    "date": "2026-12-25",
+    "companies": [
+      "ganfeng"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ganfeng Lithium Group Co., Ltd. (GANFENG23.BK) insider ownership and holdings - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZXdLRWx0ZFlqVlE2SlBvSFZhN3pFYnlyZGd1bTVzU3d4WUVJQTE2NGx1STBTU0pxLTlHUklkcTloMnJJWlh4SDFPWmxtNkR3VDRRWEVaQW0wbkp4b3M4MGxBa0pfWkxCQkctcW9pR2",
+    "sources": [
+      {
+        "name": "ganfeng",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZXdLRWx0ZFlqVlE2SlBvSFZhN3pFYnlyZGd1bTVzU3d4WUVJQTE2NGx1STBTU0pxLTlHUklkcTloMnJJWlh4SDFPWmxtNkR3VDRRWEVaQW0wbkp4b3M4MGxBa0pfWkxCQkctcW9pR24?oc=5",
         "type": "rss"
       }
     ]
@@ -1083,6 +1335,42 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-044",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CALB raises $99.3M from Xiaomi for a 20GWh battery plant in Xiamen - The Next Web",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBkNF84OWNpMGhvVWdKTHEwaTNWSW5hTEFXVG5vSk5SbXRBMU1ZdHl2cmZDX1d4MlFTazlGNlBLN1RTaVRIVnJzVU9nd21oQVE5a2RPQXRneHZqNGUwNmNQUnVFNmhGbXdLbUZpOFl0RW",
+    "sources": [
+      {
+        "name": "catl",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkNF84OWNpMGhvVWdKTHEwaTNWSW5hTEFXVG5vSk5SbXRBMU1ZdHl2cmZDX1d4MlFTazlGNlBLN1RTaVRIVnJzVU9nd21oQVE5a2RPQXRneHZqNGUwNmNQUnVFNmhGbXdLbUZpOFl0RWUxYUVHeTYwdlJZNEk2Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-045",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Onvo’s SUV Spotted Camouflaged With New Design Language Expected - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxObTh3T3doU09aWkFxd29wTVhmVXZ6bDVVTnB2MVRvbXJyRlAxamRjeThwNzk0V0RKd0NsckhfdFBFLTRiUzhyTFpTRXdmVXp2Uy1NYjZ1NHE2eTB0MHNDejlIRWxnMTI4VDkyRm94dz",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTh3T3doU09aWkFxd29wTVhmVXZ6bDVVTnB2MVRvbXJyRlAxamRjeThwNzk0V0RKd0NsckhfdFBFLTRiUzhyTFpTRXdmVXp2Uy1NYjZ1NHE2eTB0MHNDejlIRWxnMTI4VDkyRm94dzA1QUlOdUpxenNXdDc2X3NVdWxpMmlpa3V3ZkxFT1Q0TGxfM0ZRaUF4QmhwblNxc0tVcm5XQw?oc=5",
         "type": "rss"
       }
     ]
@@ -2226,6 +2514,24 @@
       {
         "name": "rivian",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3ZucXZrRGhlVXdyT09GSGgxemQ3dk9VYlRPNnNub0xCRlh4YmxranNiOTMybkc3TGtJck5tRzVKQVZSODV4WVk5ZHptdHFaT1dHSV9QNWVvQ2Y1NVRrQ3NxLTlWNUt3RzFGOEx3QlBlTnpiVXFUR0Z6UERGeDY0TDI3bFU2MjVWVHlrdTh6QUhSMndaT0cweGpYZDNYeUh3Q0EydS1sRDBUQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-23-061",
+    "date": "2026-12-23",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Rivian Needs About 25,200 Deliveries This Quarter to Hit Guidance. Should You Buy the Stock Before the Report? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPTFhCRUw4c215WDhLWHVHaHhJS2pqSkltd3Q5TkxUbGJhdkw5Z3VCUXljOENrUFQzUXZFbnE4eEhCWFBwbm5xeHFocktuOEhGa0E5VmszeldFNzlGTm1Oajh2WFVMSENwaHprUXlaVG",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTFhCRUw4c215WDhLWHVHaHhJS2pqSkltd3Q5TkxUbGJhdkw5Z3VCUXljOENrUFQzUXZFbnE4eEhCWFBwbm5xeHFocktuOEhGa0E5VmszeldFNzlGTm1Oajh2WFVMSENwaHprUXlaVG8xQnpTU2tBdkdUbWpxMXpaVWtDYUstNlBhNDZ6aDczcWhqM2x1UUJKT2NsQQ?oc=5",
         "type": "rss"
       }
     ]
@@ -3534,6 +3840,44 @@
       {
         "name": "volkswagen",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEI0TTE1ekxfZ2hPcFhNNG9fYlI3em5vblFZN3pwbnB0Y09aZldRajctS01TSDlQazl4UG42MU5TckE1dGN0Z19pTzM3T1NqY3daRlFvaEg2bWh6Uy1xY3ZyLXBCUTlsY2JOZ1UzaUU3TjlZby1PcDRJN012ZnlETjdiaW9vOEttenV5a2NSc0NBTC05Q0tTQnVLaEV2b3dQeF8ycnI3alA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-069",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Chairman Jay Y. Lee Buys Genesis GV90 With Samsung Battery as Hyundai Motor Shares Jump 15 Percent - AutoSpies",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFAwRlBZNGY0UV9ncW5LbE9GWWJucDRQYXQwdlBuQ1hGYUswbHlzaE8zcXVVVkZ4QjdxbElMVndta3ZhVEdNWHFwdzN4N2FaeDJHQ0lSeEVwZzZYTGtkZTFENDdxTTlfZzlHbm1iVkNBX2",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwRlBZNGY0UV9ncW5LbE9GWWJucDRQYXQwdlBuQ1hGYUswbHlzaE8zcXVVVkZ4QjdxbElMVndta3ZhVEdNWHFwdzN4N2FaeDJHQ0lSeEVwZzZYTGtkZTFENDdxTTlfZzlHbm1iVkNBX2NTajg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ganfeng-2026-12-22-070",
+    "date": "2026-12-22",
+    "companies": [
+      "ganfeng"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ganfeng Lithium Group Co., Ltd. Class A Market Cap – SZSE:002460 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5PY2doMklYdDkweW56RTlydFNVSFlUYUJhb0lwUXhJWXAycVhkZ1h3d0FObFJqLS0wbzdhbG5pVUdEeXVyWnd2amE3THhGcFg1d2NZMVFwRU9NcWxUbi01Y3RiS1Q1Vko2X0dyQy1Ndn",
+    "sources": [
+      {
+        "name": "ganfeng",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PY2doMklYdDkweW56RTlydFNVSFlUYUJhb0lwUXhJWXAycVhkZ1h3d0FObFJqLS0wbzdhbG5pVUdEeXVyWnd2amE3THhGcFg1d2NZMVFwRU9NcWxUbi01Y3RiS1Q1Vko2X0dyQy1NdnZONG1BTVZnZjFR?oc=5",
         "type": "rss"
       }
     ]
@@ -5191,6 +5535,26 @@
       {
         "name": "volkswagen",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SMThqRFhfbF9OS2xyMWx5YUZOR3dhYjNXN3NBQ3NzaDZWcTdnRC1xNXoyWmlnek1Gc01QSVhOa3lPUE5kVXprMTd3QjI5dlRUMFNmb3hwdWpsa3dPajVCS0h4M2xEdXF4MEF5NTZYbVV4V3hjcEtz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2026-12-21-088",
+    "date": "2026-12-21",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio’s New ET5 Touring Can Sell 80,000 a Year, Deutsche Bank Says - Electric Vehicles",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkZmU0tocDBqYVhDRU0xZERCOFFCVG1ETFJBMC16ZU92ZHN0UmpiYklUR25zY2E0S1VpVmN6bjBKNFh0dE9OMnk1MldGSjVJamVCNlNxN2NnRl9UVkN6MnVSSkJ5TU9UTUp3MHppUk",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkZmU0tocDBqYVhDRU0xZERCOFFCVG1ETFJBMC16ZU92ZHN0UmpiYklUR25zY2E0S1VpVmN6bjBKNFh0dE9OMnk1MldGSjVJamVCNlNxN2NnRl9UVkN6MnVSSkJ5TU9UTUp3MHppUkUzUl9yOE5EdExZeExPWHVNYUh4TEhJUS1ia3lrQ3pHTDBZVDNWZlJKLXlXbw?oc=5",
         "type": "rss"
       }
     ]

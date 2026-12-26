@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:46:43.358199Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-26-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "MIIT plans 2027 EV battery digital ID and capacity controls - GlobalChinaEV",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmFDNFNkMmFxSUozeVdkenlpNWxmVFFpMDBvc3V4RDlseU9ZSkI5eEFOS1RIRlY4V1RueHlMeE50NHIyajBOajdQWWtPOFVCOTVQRU5INmY2cnE4UmxXYUkxUHJGV0w1RDBkM2dVbTR4OUtwT1otTF9nRUxPNExDNmJDV3p0TGV3LWxaRWRlMk9ZZGlvdVJRM21R?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_energy-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "LG Energy Solution Halts Global Production After Cyberattack - tovima.com",
+      "companies": [
+        "lg_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQl9DWHZ1UUh1WjZGT3h5Ym1ZS3lnNjNPcWk2MVJDbjJmRF96a2NtSWRBY0ZJdFhDZEFTT0FZZk50c1ZRWUM0ZENXUXYwOXpZcWNxZXZRcDh0aThKeE43YWtWeC02SmsyREdPRmQzUDNfWllHeWNZcGdOQ2RhRzYxVU9FRFloV2VVSUdZY3pfWk9xYnEy?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nio-2026-12-26-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000 - CnEVPost",
+      "companies": [
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zREtIbEVXN2FOT3Q0VDFheE1BNDBQYWg1dTBEZEVBaWl3WEpxRGpNZENNUHVSVjlOZUx0b3JfUjg2c2F1Z2t3RWtKSktxeVp4bk8wdzlJS0pwVDdic3kzUUtzajBKS0dZdVM4N2V3cw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nio-2026-12-26-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000",
+      "companies": [
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/?ref=rss"
+    },
+    {
+      "rank": 5,
+      "event_id": "byd-2026-12-26-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "BYD opens 3,000th highway flash-charging station in China, plans 3,000 more in 2027",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/?ref=rss"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 3
+      },
+      {
+        "id": "lg_energy",
+        "count": 1
+      },
+      {
+        "id": "byd",
+        "count": 1
+      },
+      {
+        "id": "tesla",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 415,
+    "dup_title": 295,
+    "too_old": 51,
+    "gate1_blocked": 28,
+    "gate2_blocked": 22,
+    "passed": 19,
+    "pass_rate": "15.8%",
+    "gate2_block_rate": "18.3%",
+    "gate2_samples": [
+      "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M",
+      "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+      "Meet The Rivian R2 Police SUV: A Cheaper Electric Cruiser Is On The Way - Motor1.com",
+      "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mi",
+      "Rivian rolls out a more affordable version of its R2 SUV - Crain's Chicago Business"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為蔚來、LG新能源、比亞迪相關動態：「MIIT plans 2027 EV battery digital ID and capacity contro...」。主要關注主題為電池產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "MIIT plans 2027 EV battery digital ID and capacity controls - GlobalChinaEV（電池產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "LG Energy Solution Halts Global Production After Cyberattack - tovima.com",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 415,
+  "dup_title": 295,
+  "no_date": 0,
+  "too_old": 51,
+  "gate1_fail": 28,
+  "gate2_fail": 22,
+  "passed": 19,
+  "gate2_samples": [
+    "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M",
+    "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+    "Meet The Rivian R2 Police SUV: A Cheaper Electric Cruiser Is On The Way - Motor1.com",
+    "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mi",
+    "Rivian rolls out a more affordable version of its R2 SUV - Crain's Chicago Business"
+  ]
+}
