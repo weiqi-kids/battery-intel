@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T15:11:11.162276Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "byd-2026-12-27-007",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
+      "companies": [
+        "byd",
+        "tesla"
+      ],
+      "related": {
+        "customers": [
+          "tesla"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss"
+    },
+    {
+      "rank": 2,
+      "event_id": "nio-2026-12-27-005",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "NIO delivers 50,000th ES9, leading premium EVs for six months - GlobalChinaEV",
+      "companies": [
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1RSdExGa19kVU1kOU4yS0x0LTBhY3Y3bXNpdWx5enZQcEpsc0w0c2lJR0l1aV9reXh3MDd1OVd0U1E3emkyNVUzMFJJdkxFdHVQRzRRV3p0ZGpmeXo3dnJxR0JoU0ZNbjlJNUZxZk5ycUNMMEZlbDNFdTNLQ2x2QWRqZWJZZ090Ql9IYW1mZ3hNT2c0NEFTQTF3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "catl-2026-12-27-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth - Yahoo Finance",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWjB3ZXZLSXc4VDNFTFF0SjUxb3NlaXdaOWpuNHlwVjVRdmxrMkJ2MVg3UUxoZ2puS19xZk40amdBam9BU2FWa3pud0Vxa0V6OWNzMjgzV1JTYmRHT09BaThvQ0ljSlN4ZGpzeDhLNUJwczVOSkF6MFEyTVVtYnZ4ZWQ4VXFqcFNtM0E?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "catl-2026-12-27-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How CATL smokes the competition in the EV battery race - Mining.com.au",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0o3bzFIeWVKdU9EMDhXQWNDRmwtZ0lzbktTd1BpdjRmQlA4Sm5UdlZpUmQ0X0VjSDU0RmFZVTJWa0dERVp6blNHTGdtZXZhZVktUHFINndmalgzSmpEekIxSzVvSG9ud1RDZTNxbUlrN2V2RUZjSnAtcHFlT2tTU0pTMA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "nio-2026-12-27-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days - CnEVPost",
+      "companies": [
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40LWZMNEdIUENsd1Mzc0ZudTNVQWp3Z1VaQWFoVmFiTkRJQTVRYTRUQ3dUZnNQcVpYZW95NU10dzhGODdsVV9iQzRWRVhuelpCT00yNXFfRXNfMFRCMm96TTNkSktlOU9LWGJaZFVRWFRYbk9xajdv?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.18,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 4
+      },
+      {
+        "id": "catl",
+        "count": 2
+      },
+      {
+        "id": "byd",
+        "count": 2
+      },
+      {
+        "id": "tesla",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 11
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 417,
+    "dup_title": 291,
+    "too_old": 53,
+    "gate1_blocked": 29,
+    "gate2_blocked": 22,
+    "passed": 22,
+    "pass_rate": "17.5%",
+    "gate2_block_rate": "17.5%",
+    "gate2_samples": [
+      "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+      "What Could Rivian Automotive (RIVN) Gain From An R2 Police SUV Push? - Yahoo Finance",
+      "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M",
+      "Meet The Rivian R2 Police SUV: A Cheaper Electric Cruiser Is On The Way - Motor1.com",
+      "Rivian rolls out a more affordable version of its R2 SUV - Crain's Chicago Business"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為蔚來、寧德時代、比亞迪相關動態：「BYD brings Tesla FSD-like city navigation to budget model...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, cove...（電池產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "NIO delivers 50,000th ES9, leading premium EVs for six months - GlobalChinaEV（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
