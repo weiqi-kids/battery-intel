@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:45:40.717800Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rivian-2026-12-28-011",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Volkswagen ID. Up Allegedly Spotted Testing in Germany, Will Be the First To Use Rivian Software - autoevolution",
+      "companies": [
+        "rivian",
+        "volkswagen"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUJrZDljTjNQSUxGcXM3aDJ5dl92dGQyeVFicGZMRFFyZ3pmNWRISHp1UUlqc3lhLU1POEF6MXlPQXdNS2NSbmdDVl9QbXkzcU02NmhXMkNnVTduWEtaWVdjTGtKRk9ydHc0Xy1ZTnZsRkVfUzVyT2VuakZMTGh1V2ZtSVF4OVVWb2dEb3VyNEY3NlZRRU0wTGUtVW8waWt1SHBVZXFBNUZIYW5SeXY0WEx6SmJHZHBNTEFtZTJOMENvS21OcEgxd0pMTkMwcEJBbkVHYzFPTHk?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rivian-2026-12-28-012",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Losing $4,200 a Truck vs. a $1.55T Robotaxi Cult: Pick Rivian’s Turnaround or Tesla’s Hype - 24/7 Wall St.",
+      "companies": [
+        "rivian",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNal9YX1U5VGpabld0NTZKVGVBMDV4aEJEaXg5ejVPMGlscUtsQkhNMmMtQUZGUkQ4d1ZpeDlVSTlXcHEtbmljTjEtU09mXzdsbDEzOUJvZWI1aWNFbkZlVFpfdHVDbnAzUkw0cXp1N0t3cGF0R1Z2UWM1U2pXTWZVY3ZtLWNfQWVlOTI2QVUwb01FaW5nMC05TnZnQmpfZ1FJVVRlVmZqQjRNSkhyMHc4bkR4WVZCZmF1aElPNFlCYi12LWVEcnc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rivian-2026-12-28-014",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Why Are Tesla, Rivian and Lucid Stocks Falling Today? EV Stocks Slide Amid Tech Sell-Off - Stocks Down Under",
+      "companies": [
+        "rivian",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JMnNyUHRoQ1JGZmM5OEtWcTFqVi1ONWNYN1ZrMlRQSDRtTEdXeDJ6RWRualYxNGZYQ2p3aHZKMjhRSlNZanJreTI5U1NFcXNyZDFhajdkemxfcG1YUHZTSkxrS3FMblExZDYxcU5pbVJ3T1RZUzZn?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rivian-2026-12-28-023",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
+      "companies": [
+        "rivian",
+        "volkswagen"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/"
+    },
+    {
+      "rank": 5,
+      "event_id": "rivian-2026-12-28-038",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
+      "companies": [
+        "rivian",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 44,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "rivian",
+      "to": "tesla",
+      "relation": "co_mention",
+      "co_mention_count": 3,
+      "topics": [
+        "industry_general"
+      ]
+    },
+    {
+      "from": "rivian",
+      "to": "volkswagen",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 45,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 37,
+      "negative": 5
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 9
+      },
+      {
+        "id": "rivian",
+        "count": 7
+      },
+      {
+        "id": "catl",
+        "count": 5
+      },
+      {
+        "id": "tesla",
+        "count": 5
+      },
+      {
+        "id": "sk_on",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 44
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 417,
+    "dup_title": 253,
+    "too_old": 53,
+    "gate1_blocked": 30,
+    "gate2_blocked": 26,
+    "passed": 55,
+    "pass_rate": "33.5%",
+    "gate2_block_rate": "15.9%",
+    "gate2_samples": [
+      "What Could Rivian Automotive (RIVN) Gain From An R2 Police SUV Push? - Yahoo Finance",
+      "Free Press auto critic Mark Phelan looks again at the Rivian R2 after driving the vehicle earlier th",
+      "Rivian Still Loses Money On The Cars It Sells - Trefis",
+      "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+      "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 45 則事件，焦點為蔚來、Rivian、寧德時代相關動態：「Volkswagen ID. Up Allegedly Spotted Testing in Germany, W...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Volkswagen ID. Up Allegedly Spotted Testing in Germany, Will Be the First To ...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Losing $4,200 a Truck vs. a $1.55T Robotaxi Cult: Pick Rivian’s Turnaround or...",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 417,
+  "dup_title": 253,
+  "no_date": 0,
+  "too_old": 53,
+  "gate1_fail": 30,
+  "gate2_fail": 26,
+  "passed": 55,
+  "gate2_samples": [
+    "What Could Rivian Automotive (RIVN) Gain From An R2 Police SUV Push? - Yahoo Finance",
+    "Free Press auto critic Mark Phelan looks again at the Rivian R2 after driving the vehicle earlier th",
+    "Rivian Still Loses Money On The Cars It Sells - Trefis",
+    "Tesla tops car brands owners would buy again. See the top 10 - USA Today",
+    "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real M"
+  ]
+}
