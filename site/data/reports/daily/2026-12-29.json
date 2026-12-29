@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:19:00.330646Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "volkswagen-2026-12-29-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "E-Weekly Highlights | NIO-CATL Battery Collaboration; VW's First China-Developed NEV Export - Gasgoo",
+      "companies": [
+        "volkswagen",
+        "nio",
+        "catl"
+      ],
+      "related": {
+        "customers": [
+          "volkswagen",
+          "nio"
+        ],
+        "suppliers": [
+          "catl"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeFAycV9HWUQxREpfS0lvSkc1OHI2cXF3dFE5aHNrMTdfQnphWEdrMUtueE0yZ05uOEdHeXZWZ1JONGxCRkVQZEZWZk1qaTQ1VEJxWEZPRFVQNkQwR3B3RTZ2enZpbGFPSUxPdXVYOGg2UjgzT0VKTUpKSVJ0dzhWTVQ5NmgyYmtDMnp3UEpkN29HUUMwYTBJZXp2RVJ5MmQwTVBnT0plSUx3SDh4ZWpFVUtUdWtBejE4dmN6UlNNTjc3OUE5WHY2VmFZM3czWFpYQV9WbEJzWlMzellxaTJIekhIbw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "nio-2026-12-29-009",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Nio Supplier CXMT Leaves Pentagon Military List Still Naming Nio, BYD, CATL - Electric Vehicles",
+      "companies": [
+        "nio",
+        "byd",
+        "catl"
+      ],
+      "related": {
+        "customers": [
+          "nio",
+          "byd"
+        ],
+        "suppliers": [
+          "catl"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOemJXc0JfV2VkRkFYUGl6VElqaTdLSkV5ajlfYnZkVlh5YWR4WUJvUW1NSE5VOFVXeFhxZkhWOFpFYlVUZ29FWWxBQVdUcU9mVm0zUldlV1hRaGNqYjgwbmZtVG5ZUWtES2JHdlVPYlhVamRFM2k4Q0xzRDIxOWdtSDNIbHZpMnRQSXozOW84TDlRWTFRVURENjJ6c2RJeW1PaUlqZWY3bFVlYk0?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tesla-2026-12-29-016",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "From laughed-at rival to EV king: BYD exec dismisses Musk’s dig as Tesla trails - The Financial Express",
+      "companies": [
+        "tesla",
+        "byd"
+      ],
+      "related": {
+        "customers": [
+          "tesla"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSXZaN1hrYTZyMUo3QmdRMGRnOE51Qnk4Skk3RHVSVUZhaWhkbU5EaHlqWE1hNnZ0akhjcHRSLUtrRkh0a0J3U1hqZkdFUm9hd0trQU1yUVJfdXh4QlhxRmJ0dFV5eko1LTlOaDM2QVZJbEdqaEdBVkFPVl9pN1NmYnJId0ctZC1CRThoNlM4WXR3WUNPWEhsWkhjVXZMaEM2T3hYTmtKVUtZRF9ySEREb1puWUc0WG1DM3h1T216TERoSmlGcEl3eXFR0gHQAUFVX3lxTE9TczdVMjhnWno5OXdMYlN2VHRpRUNVX3lscm0xbWpxa1AtVkJlTkJDVGxpQlJuaHMxR09Za1Z1V1hlQ2k3WG1DUlVYM0diSmVKMWRRV2k3clMxdXZORjFyV0dsUE5lR0UyLWk4X1Z1UHJuWFVsVkNLZEpzVV9paE9yNzRhaWp3WEdYbzhlNTdVeHR4Tl9OM0RrS2YxQ1ZrWkRMWDFQaWx0bEo5eS1CSnRqV3dwRHNPbU5mNUVvYl9kbXp0V2tlT0lyTVU5bHhubGs?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "volkswagen-2026-12-29-017",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Volkswagen’s new ID. Up to debut Rivian-developed software - WardsAuto",
+      "companies": [
+        "volkswagen",
+        "rivian"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGhlV3N5TWZNallVeWNGdV83NTNZM3UyV1FuSmhiT2RZb2dSa2dEeXM0NHFTME9ZT0p6eTlWeTJTanNyMXd1TVg2MTFHbnVrOHc0WGJJRzFBVl9lbDZsUnUtSWp5U2s5S216aUh6MmRRUG9sX2hTUWd1Q1R3NmdJN0VEVzRHMWNTdTlDR2xQUjN3VlVfMlhlOWRGMA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "volkswagen-2026-12-29-018",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Volkswagen ID. Up: VW’s $22,000 EV With Rivian Software Has A Name - InsideEVs",
+      "companies": [
+        "volkswagen",
+        "rivian"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTUx6bFNiTk91bU80ckotTzJIRHVuY01DaGptb0d1bjNIaVJrZTdXcW4xVDNVeTlTWGRCeThXX0daV3RpdXZJSEVMODJMODUwMy1xeTJLWFdjRWRFVFVCV2I0anlXYWRxdE1nTUMxSnNVTlpEbF8wTEk0VW9PT192VQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 60,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "cathode_material": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "rivian",
+      "to": "volkswagen",
+      "relation": "co_mention",
+      "co_mention_count": 8,
+      "topics": [
+        "industry_general"
+      ]
+    },
+    {
+      "from": "catl",
+      "to": "nio",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 62,
+    "sentiment_distribution": {
+      "positive": 8,
+      "neutral": 51,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "volkswagen",
+        "count": 16
+      },
+      {
+        "id": "catl",
+        "count": 10
+      },
+      {
+        "id": "rivian",
+        "count": 10
+      },
+      {
+        "id": "byd",
+        "count": 6
+      },
+      {
+        "id": "nio",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 60
+      },
+      {
+        "id": "cathode_material",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 409,
+    "dup_title": 239,
+    "too_old": 54,
+    "gate1_blocked": 23,
+    "gate2_blocked": 25,
+    "passed": 68,
+    "pass_rate": "40.0%",
+    "gate2_block_rate": "14.7%",
+    "gate2_samples": [
+      "Rivian Still Loses Money On The Cars It Sells - Trefis",
+      "Lucid Is Surprisingly About to Get a Head Start on Rivian in a Key Strategy - The Motley Fool",
+      "Lucid Is About to Learn a Lesson Rivian Already Knows - The Motley Fool",
+      "Volkswagen brings back the Up nameplate for its electric city car with Rivian software (VLKAF) - See",
+      "Free Press auto critic Mark Phelan looks again at the Rivian R2 after driving the vehicle earlier th"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 62 則事件，焦點為福斯、寧德時代、Rivian相關動態：「E-Weekly Highlights | NIO-CATL Battery Collaboration; VW'...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "E-Weekly Highlights | NIO-CATL Battery Collaboration; VW's First China-Develo...（電池產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Nio Supplier CXMT Leaves Pentagon Military List Still Naming Nio, BYD, CATL -...（電池產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
