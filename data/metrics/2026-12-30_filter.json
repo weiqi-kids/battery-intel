@@ -1,0 +1,16 @@
+{
+  "total_raw": 412,
+  "dup_title": 224,
+  "no_date": 0,
+  "too_old": 52,
+  "gate1_fail": 16,
+  "gate2_fail": 25,
+  "passed": 95,
+  "gate2_samples": [
+    "CATL sues Pentagon over Chinese military links - Electrifying.com",
+    "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Lucid Is About to Learn a Lesson Rivian Already Knows - The Motley Fool",
+    "Rivian Still Loses Money On The Cars It Sells - Trefis",
+    "Nio’s Head of Safety Products & Engineering Exits After Five Years - eletric-vehicles.com"
+  ]
+}
