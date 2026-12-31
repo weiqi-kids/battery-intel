@@ -1,0 +1,16 @@
+{
+  "total_raw": 412,
+  "dup_title": 236,
+  "no_date": 0,
+  "too_old": 56,
+  "gate1_fail": 17,
+  "gate2_fail": 27,
+  "passed": 76,
+  "gate2_samples": [
+    "CATL sues Pentagon over Chinese military links - Electrifying.com",
+    "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Rivian Still Loses Money On The Cars It Sells - Trefis",
+    "Rivian R2 Owners Lose Heat to Thermal Faults, Some Get New Compressors - eletric-vehicles.com",
+    "Rivian R2 With In-House Chip May Come Without LiDAR: Report - eletric-vehicles.com"
+  ]
+}

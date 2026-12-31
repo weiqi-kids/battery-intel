@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:05:50.316937Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "volkswagen-2026-12-31-020",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Volkswagen's First Electric Car With Rivian Technology Will Be the ID. Up - Mezha",
+      "companies": [
+        "volkswagen",
+        "rivian"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamVYVTNGRWM4c25hTWNuamUyRlRNXy1uSmhkZ0paMFJ0bW1ueTdMYzZZb3c4WEE1OHVjeFBlR2ZqVV9HV3RCMG9TTUZnd2E5MWFyNl9Weks1bDVjM3R5YU5kejdoWkswRGxpVzdIZkxuQjdpeklpbHlKNkxBb3J4OUJmNWhKdDFCdnB6XzdOTnNsX3Fwd0JNQ19HNHVKZVZoTW81MHNZZEg3UU5G0gGyAUFVX3lxTFAtU2xVVWk5dTRNNVdvb2NPcTlMVkVES1JCTU1MbFl0ZWN2RUE5OTN2dUszSHZlakxQNXgxWGh3eGlHQWNXX2pYQ1d2ZGthampZakRrR3Y5MXZKVnV5M05ab0VRcG5wVEJsYk5FeGR4UEtob1pnd0swMFUwWEw5X2R0U3ZGWnFXRmJBVnVRWnE1NkJLM205MVc5RHp5T0N3SlJEMHBXeUVyM1RxMXBPMDVzMGc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "catl-2026-12-31-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "CATL-backed AutoFlight's 2-ton hybrid eVTOL flies 905.6 km, claims world range record [video] - CarNewsChina.com",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFFNLWs0QmVFa2I5YUpnMG0tZWJkSU41TGJ5aXVZZEI5ai1ua2duWGhlYUduNzUxZ3FCSVZFTUFXNnMxY1FjTWV2cENGd2RPSVhXZHhmRkt5S3ZFaUc2RnRoc2JITHp4ZWN0aDlFb0lNMUtUTnVWd1J4OV92TUlvM1gwR25rUEFnUzZBNTMtVFF2dlA5WjRwRkY3TmdFZVBxeFBhUEZoTTFaaDFsclZrQkxDUWg5SmxXaHhaZ3lKS01jVkVn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "catl-2026-12-31-003",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight - CnEVPost",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdy04T1ZfYTFTVGFBN0RHRFFnNzl0UUluTWVfNE95TFRFSTJDVExRSW9rYXFjaWtTR2ZqTXR0M1ZGWS1PaGVMNmdTU25lX2tNM3VMNHBVbW85WlpmaFQwSVpYZk5YZG5mZnIxRklHazZqazZUdUtnWHA3ODB6eU1JcGc5VUxrMzBqSUV5V1dWU1Q4MGs?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "catl-2026-12-31-027",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight",
+      "companies": [
+        "catl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cnevpost.com/2026/12/31/autoflights-2-ton-hybrid-evtol-sets-record-single-flight/?ref=rss"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-31-036",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Media Predicts Massive Charging Chaos Over Holidays",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 41,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.13,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 45,
+    "sentiment_distribution": {
+      "positive": 8,
+      "neutral": 35,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 7
+      },
+      {
+        "id": "samsung_sdi",
+        "count": 6
+      },
+      {
+        "id": "catl",
+        "count": 5
+      },
+      {
+        "id": "volkswagen",
+        "count": 3
+      },
+      {
+        "id": "eve",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 41
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 412,
+    "dup_title": 236,
+    "too_old": 56,
+    "gate1_blocked": 17,
+    "gate2_blocked": 27,
+    "passed": 76,
+    "pass_rate": "43.2%",
+    "gate2_block_rate": "15.3%",
+    "gate2_samples": [
+      "CATL sues Pentagon over Chinese military links - Electrifying.com",
+      "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance UK",
+      "Rivian Still Loses Money On The Cars It Sells - Trefis",
+      "Rivian R2 Owners Lose Heat to Thermal Faults, Some Get New Compressors - eletric-vehicles.com",
+      "Rivian R2 With In-House Chip May Come Without LiDAR: Report - eletric-vehicles.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 45 則事件，焦點為蔚來、三星SDI、寧德時代相關動態：「Volkswagen's First Electric Car With Rivian Technology Wi...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Volkswagen's First Electric Car With Rivian Technology Will Be the ID. Up - M...（電池產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "CATL-backed AutoFlight's 2-ton hybrid eVTOL flies 905.6 km, claims world rang...（電池產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

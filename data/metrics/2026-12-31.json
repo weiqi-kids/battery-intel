@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-31",
+  "total_events": 45,
+  "by_company": {
+    "catl": {
+      "count": 5,
+      "sentiment_avg": 0.6
+    },
+    "samsung_sdi": {
+      "count": 6,
+      "sentiment_avg": 0.08
+    },
+    "eve": {
+      "count": 2,
+      "sentiment_avg": -0.12
+    },
+    "nio": {
+      "count": 7,
+      "sentiment_avg": 0.0
+    },
+    "volkswagen": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "rivian": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "tesla": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 41,
+      "sentiment_avg": 0.13
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
