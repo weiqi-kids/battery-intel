@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "total_events": 43,
+  "by_company": {
+    "rivian": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "nio": {
+      "count": 13,
+      "sentiment_avg": 0.15
+    },
+    "tesla": {
+      "count": 3,
+      "sentiment_avg": 0.61
+    },
+    "byd": {
+      "count": 4,
+      "sentiment_avg": 0.46
+    },
+    "volkswagen": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 41,
+      "sentiment_avg": 0.18
+    },
+    "ev_sales": {
+      "count": 3,
+      "sentiment_avg": 0.28
+    },
+    "lithium_price": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "byd",
+      "to": "tesla",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "ev_sales"
+      ]
+    }
+  ]
+}

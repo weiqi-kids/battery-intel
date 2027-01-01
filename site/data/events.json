@@ -1,5 +1,822 @@
 [
   {
+    "id": "unknown-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Stellantis Offloads Stake in USA Battery JV - Rigzone",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFpxNTVhMTFRd3psRXpxS0Y2QU4wOG1jMHBFOGxYU29RZWg2Vk9iRndubDVtNHB1Nkl2M3FmMTJWNkxLMXdhT0hfS2I4Mk9zdTVwcTVoaVRKakw1UzQ5NHB3a1ZIUkdqRVJKb0lJZG",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFpxNTVhMTFRd3psRXpxS0Y2QU4wOG1jMHBFOGxYU29RZWg2Vk9iRndubDVtNHB1Nkl2M3FmMTJWNkxLMXdhT0hfS2I4Mk9zdTVwcTVoaVRKakw1UzQ5NHB3a1ZIUkdqRVJKb0lJZGRfcVEzRGpoa2lxNnY2ZFM1RzVRNmtlNWJoTDNvWXFSdGlUYWZWYnhndEdpUTRweGRiWVdudlItbkg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rivian Wins Doug DeMuro’s Car of the Year for Third Time With R2 | EV - eletric-vehicles.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlA5UFhhNXhfZ2wtSUxIX2pJLVUxc1JUcVE5NU1Ic0dFQk43cmRFaUhFYTdQbndqTEEtb1JidEozcUFVY3Fpa2NzcWs2R256OU1qN3ZGaTUxWVN6YkNpbTVLOUFCYlBrMHRORmRab0",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlA5UFhhNXhfZ2wtSUxIX2pJLVUxc1JUcVE5NU1Ic0dFQk43cmRFaUhFYTdQbndqTEEtb1JidEozcUFVY3Fpa2NzcWs2R256OU1qN3ZGaTUxWVN6YkNpbTVLOUFCYlBrMHRORmRab0N2LURiNlRaOHgwTGtzT3hWU2NlcFBVeVZqUUcxeVNNYXpLUFd3dzBLVDNmWllqX3BKNUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NIO says Dec EV deliveries fall 26% - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFctT1I3ck5IWmFYLXVPOWRockh4TlVrMWU3VWVoU0Y4dnJGTEpmUkZwTXh2Wm1LbWNROFFJMEdFbTl3U19scjQzdXVNRlN5LTlmYTRudHp5ckFobFcwbTZrZDlWT2pZdVpLUDdCNk",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFctT1I3ck5IWmFYLXVPOWRockh4TlVrMWU3VWVoU0Y4dnJGTEpmUkZwTXh2Wm1LbWNROFFJMEdFbTl3U19scjQzdXVNRlN5LTlmYTRudHp5ckFobFcwbTZrZDlWT2pZdVpLUDdCNkpEOTd3Q081dmwyQ1RMTUFKakZrRHFlMkx1WXVabmhoY0lCX0hHdHl2WGNfbG8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [
+      "nio",
+      "tesla",
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "China EV Makers BYD, XPeng, Nio Report Record Sales With Tesla Deliveries Due - Investor's Business Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnQ4d3FOTGhUUndXQzRhNGV4bDhNb2FGdGxUY2pEV2swZElVNUZWRFdTUWZYVGhHYnVYcWdYR2Q5N2pteHNTeTRmTmNhck5NWUNNNE1IRkYwXzZ3Z2lfMkRGMnZXX2pPM0M4T25XZE",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnQ4d3FOTGhUUndXQzRhNGV4bDhNb2FGdGxUY2pEV2swZElVNUZWRFdTUWZYVGhHYnVYcWdYR2Q5N2pteHNTeTRmTmNhck5NWUNNNE1IRkYwXzZ3Z2lfMkRGMnZXX2pPM0M4T25XZENUR3Zac0ZaNzRzSmprR3ZjYVE0RHBkb05mOXlDdUgwSnFEZWpBNFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-005",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end - CnEVPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBieXRlb2ZTNG1wWlZNZ3psbHZSYWJsSjdwcnhjeS1KcEd4UFE0T0ZJRDVPSTNrOGFzdWdOd1RpaTA2c09aMkVEMEdmdWdHZGY2Y0RLb1lHV2duZGZQYkh0eEtsZVVBbTg?oc=5\" targ",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBieXRlb2ZTNG1wWlZNZ3psbHZSYWJsSjdwcnhjeS1KcEd4UFE0T0ZJRDVPSTNrOGFzdWdOd1RpaTA2c09aMkVEMEdmdWdHZGY2Y0RLb1lHV2duZGZQYkh0eEtsZVVBbTg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-006",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio CEO warns of harsher 2027 competition in New Year letter, calls smart EVs largest physical AI product - CnEVPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVE45WHNTd1l4XzZyNUVjU2k5b1I0eEVzWkIxdkFfcmdPVE9taHZ6QlNLb05ZUll2SkU1cEpaNzRrSUttX3MwWTZkbURSazA0eTlPVjNJZllmWkhsdjJVaW8yUThvclgtSXpGWkpSST",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVE45WHNTd1l4XzZyNUVjU2k5b1I0eEVzWkIxdkFfcmdPVE9taHZ6QlNLb05ZUll2SkU1cEpaNzRrSUttX3MwWTZkbURSazA0eTlPVjNJZllmWkhsdjJVaW8yUThvclgtSXpGWkpSSThnUlExQVdBay1ZUVZGSEpBWXRPa2lLdjBT?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-007",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup - CnEVPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEg3cTNNMWdPdjQ0cTZtLTdLZ0UydFhFT0dnT2I2UEZRMkN6N3VnUktuM3U5aDBoZGtIbHFmcHRNWUtXX2x5V3BVTVJRMzBiMUczbWVLLWs4YVZIbk5nbEdnMWNMelhXWFF0b01vUl",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEg3cTNNMWdPdjQ0cTZtLTdLZ0UydFhFT0dnT2I2UEZRMkN6N3VnUktuM3U5aDBoZGtIbHFmcHRNWUtXX2x5V3BVTVJRMzBiMUczbWVLLWs4YVZIbk5nbEdnMWNMelhXWFF0b01vUlRXLUgxTnY0c25zbWxPeHZmZ3hRSl9iMU50?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-008",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NIO CEO's New Year letter plans third-gen ES6 and new ONVO SUV - GlobalChinaEV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkhSVjVQaVY0ODBZTHJMb0lVUWcycXVsLWkwRDdGaDYyMWg2bGJMRE5wUUhvY3RmRnJkSGFuY2hVMzBwZUVoT2lVb1J3RlFfVkhMbERuVUNOVlo0UHRKcEZNT3NiYWNVcFJxLWlSN1",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkhSVjVQaVY0ODBZTHJMb0lVUWcycXVsLWkwRDdGaDYyMWg2bGJMRE5wUUhvY3RmRnJkSGFuY2hVMzBwZUVoT2lVb1J3RlFfVkhMbERuVUNOVlo0UHRKcEZNT3NiYWNVcFJxLWlSN1gyYXZzZWt2c0hVWUhsRVBWSHkxZE9mb3hlTTBkOTRnNUlkb2t0U21pRUpRbng?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-009",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NIO Inc. Provides December, Fourth Quarter and Full Year 2026 Delivery Update - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOU2RBYm1KelUwT3lsZjhKaS12bGV3NnRaNkJvRlFkV21vOUduTzVkZklUbnVhVlA1UHNaM3R1N2ZlMTBmRl9xRVoydWR3U0syU2R0TmhmcXpnMEc0OW16bkpqZDlnSTNaNnpPc3QxZW",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2RBYm1KelUwT3lsZjhKaS12bGV3NnRaNkJvRlFkV21vOUduTzVkZklUbnVhVlA1UHNaM3R1N2ZlMTBmRl9xRVoydWR3U0syU2R0TmhmcXpnMEc0OW16bkpqZDlnSTNaNnpPc3QxZWFHblJtY2ExMHRTNnpYWHQ3SHd5dk5sekZaTXBXLWp1R1M1eDlyUjU1WDJydi1iQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-010",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "XPeng's 61% December Surge Outpaces Nio and Li Auto as Chinese EV Rivals Diverge - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9JeWtXbUVwTGowVnVoWEZOX0VXNXhESHhhUFhmMHRKazlUc2VyZzMzRjB1NV9VcGdRR21yVHZCN2NoTlZWb1Y0eF9DdlpMS3dVNDFxRkswbWlsY1U0U1FITFhSN3BIeXFiQkxIRHJMbm",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JeWtXbUVwTGowVnVoWEZOX0VXNXhESHhhUFhmMHRKazlUc2VyZzMzRjB1NV9VcGdRR21yVHZCN2NoTlZWb1Y0eF9DdlpMS3dVNDFxRkswbWlsY1U0U1FITFhSN3BIeXFiQkxIRHJMbmFsbWt5VHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-011",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Nio ES8 Likely China’s 2026 Best Seller Around $60,000, CEO Says - eletric-vehicles.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZm5XY2YxNUk1b0hEc2RhdXRDRlZfSm9IalBxemdRUjhwcFlKLVBzczdJMU1CWFQ5UVNBdDBoNVF6M3ZKUC00SDB2dXFpUjl5RmhhaUtFMTE0N2tybHhBaTIyWkhndzkxeXd0UHo2M2",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZm5XY2YxNUk1b0hEc2RhdXRDRlZfSm9IalBxemdRUjhwcFlKLVBzczdJMU1CWFQ5UVNBdDBoNVF6M3ZKUC00SDB2dXFpUjl5RmhhaUtFMTE0N2tybHhBaTIyWkhndzkxeXd0UHo2M2xPUmFMeTU0c3lWNWlMeU1Mby1WMnZTTXZEcF9GUWNZYV9lRkJQZmdZTWh3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-012",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "NIO delivers record 404,451 cars in 2026, beating Q4 guidance - GlobalChinaEV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTNVOUowU1duZW1ZZWFvdUhFWVhZc1BGQ29ldHZRYkYwelcxYllTYW9TbHF2MEhyM000djUxYTd4eUYwWDJ2N1F4TW43NjlCTFp0dzRPTy1FTXBvY1l0RUNnME5FcGtiNVZQX0dWdD",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTNVOUowU1duZW1ZZWFvdUhFWVhZc1BGQ29ldHZRYkYwelcxYllTYW9TbHF2MEhyM000djUxYTd4eUYwWDJ2N1F4TW43NjlCTFp0dzRPTy1FTXBvY1l0RUNnME5FcGtiNVZQX0dWdDBPcVg5Z3B3VzluVlRGMnpvWk5RVEFYZ1BVZDJhcG5qSmYwRWpTbkVPci1B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-2027-01-01-013",
+    "date": "2027-01-01",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Volkswagen's cheapest EV is due in 2027 at about $21,000 — but it likely won't reach American buyers - The Cool Down",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBFR3RPbEEtdjd4Rzg2cHc2ZUFiRVRJNF9UTEVBUFZEWVZoVnI0Y2FvWHpqWXI3eDNxX1ZYRjFfdHlhNjlvR0VwWHd4Y3JjQ0QxTWQ2dlktd2h6ZmZsazg4cE9NSGNhdWJoZWZ2U3BxUm",
+    "sources": [
+      {
+        "name": "volkswagen",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFR3RPbEEtdjd4Rzg2cHc2ZUFiRVRJNF9UTEVBUFZEWVZoVnI0Y2FvWHpqWXI3eDNxX1ZYRjFfdHlhNjlvR0VwWHd4Y3JjQ0QxTWQ2dlktd2h6ZmZsazg4cE9NSGNhdWJoZWZ2U3BxUmFYaHhoTFgtRmh3dG1tdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-2027-01-01-014",
+    "date": "2027-01-01",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Volkswagen ID.1 Plant Filing Puts Palmela Upgrade at €224.5 Million - The EV Report",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFA2NHVWdlZCcVZlY1dFR2Vja2VBWm53YnlJOUhzOFZmLTcwVk1DUktzZ0w4MC1uT2JRRTRHaGNFc3NldjFOVUIwWF9uV1FGWnBLa0VTajRLcWhmeWZmcjFvWEswMHF5SmdqNTdOajF6dE",
+    "sources": [
+      {
+        "name": "volkswagen",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2NHVWdlZCcVZlY1dFR2Vja2VBWm53YnlJOUhzOFZmLTcwVk1DUktzZ0w4MC1uT2JRRTRHaGNFc3NldjFOVUIwWF9uV1FGWnBLa0VTajRLcWhmeWZmcjFvWEswMHF5SmdqNTdOajF6dENkUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-015",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/11/IMG_4541_00-e1794500646618.jpeg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">I ",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2027-01-01-016",
+    "date": "2027-01-01",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch",
+    "summary": "Since 2014, only Tesla has been allowed to sell directly to consumers. Ohio House Bill 428 allows for more, even if exceptions remain.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/820588/ohio-direct-sales-ease-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-017",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BMW's iX3 Won This EV Range Test. But The Mercedes GLC  Came Surprisingly Close",
+    "summary": "Out of Spec took several EVs on a range test. The BMW iX3 won outright, but the GLC got the closest to its rated EPA range. ",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/820533/glc-epa-ix3-range-test/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-018",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Roundup: China EV deliveries in December 2026",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010107163811.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Leapmotor and Xpeng both hit fresh monthly delivery records in",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-019",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GWM December sales rise 8.56% to 134,637 units, full-year 2026 edges down 0.93%",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010114151841.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>GWM sold 1,311,397 vehicles in full-year 2026, with overseas s",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/gwm-dec-2026-sales/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-020",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Huawei hands Shangjie leadership to SAIC in lighter cooperation model mirroring Aito, report says",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010113205686.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>This marks another major partnership adjustment within Huawei'",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/huawei-hands-shangjie-leadership-to-saic-report/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-021",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "ev_sales",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chery sells 246,154 cars in December, pushing 2026 sales past 3 million for first time",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010113023089.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>December NEV sales reached 125,040 units, accounting for more ",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/chery-sales-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-022",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio CEO warns of harsher 2027 competition in New Year letter, calls smart EVs largest physical AI product",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010110552067.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>The third-generation Nio ES6 will launch in 2027, and Onvo wil",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/nio-ceo-harsher-2027-competition-evs-physical-ai/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-023",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Geely Auto sells 262,632 cars in December, sets 2027 sales target at 3.5 million",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010110240352.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Geely Auto's full-year 2026 sales reached 3,120,533 units, up ",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-024",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "ev_sales",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD sells 483,860 NEVs in December, full-year 2026 sales flat",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010109295225.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>BYD's December NEV sales rose 15.10% year-on-year, while falli",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-025",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Zeekr delivers 28,161 vehicles in December, down 7% while full-year volume jumps over 70%",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010106275310.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Zeekr's December delivery performance ended a 13-month streak ",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/zeekr-deliveries-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-026",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Huawei-led HIMA delivers 38,930 cars in December, down over 56% year-on-year",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010106114086.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>This marks HIMA's seventh consecutive month of year-on-year de",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/huawei-hima-deliveries-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-027",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010104484264.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Nio Inc delivered 104,150 vehicles in the fourth quarter, exce",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/nio-deliveries-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-028",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Li Auto December deliveries fall 6% to 41,553, Q4 beats upper end of guidance",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010103054372.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Li Auto delivered 115,828 vehicles in the fourth quarter, exce",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/li-auto-deliveries-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-029",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Xpeng delivers record 60,252 cars in December, Q4 volume meets guidance",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010102271711.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Xpeng delivered a record 170,530 vehicles in the fourth quarte",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/xpeng-deliveries-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-030",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010102022858.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Leapmotor delivered 1,003,337 vehicles in full-year 2026, up 6",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-031",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010101293251.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Based on the lower limit of 430,000 vehicles, Xiaomi Auto achi",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-032",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010100595640.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>BYD Electronic said the matter is unrelated to the group's ope",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nio-2027-01-01-033",
+    "date": "2027-01-01",
+    "companies": [
+      "nio"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+    "summary": "<p><img src=\"https://cnevpost.com/wp-content/uploads/2027/01/2027010100155531.jpg\" alt=\"\" style=\"max-width: 100%; height: auto;\" /></p><p>Onvo L60 dropped the 60-kWh battery option, raising its starti",
+    "sources": [
+      {
+        "name": "cnevpost",
+        "url": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard/?ref=rss",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-034",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China Pushes Local Car Sales with Revival of EV Purchase Rebates",
+    "summary": "<p>China drops fossil fuel cars from 2027 auto subsidies CHINA&#8217;S decision to strip gasoline-powered cars from its 2027 national auto subsidy schedule while reviving direct rebates for electric v",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2027/01/01/china-pushes-local-car-sales-with-revival-of-ev-purchase-rebates/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2027-01-01-035",
+    "date": "2027-01-01",
+    "companies": [
+      "tesla",
+      "byd"
+    ],
+    "topics": [
+      "ev_sales",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update",
+    "summary": "<p>BEVs remain in high demand in Europe, with pure electrics reaching a record 34% share last month thanks to 395,000 fully electric passenger cars being registered in Europe. That is a 50%(!) increas",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-036",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "lithium_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+    "summary": "<p>Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast.</p>\n<p>The post <a hr",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-037",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+    "summary": "<p>India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlene",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-038",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
+    "summary": "<p>Germany's final grid fee rules set a capacity charge for batteries from 2029 and a Dec. 31 investment cutoff for keeping their exemption, but dynamic fees are still to come.</p>\n<p>The post <a href",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-039",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mexico selects 11 solar projects in second renewable energy tender",
+    "summary": "<p>The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for J",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-040",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+    "summary": "<p>Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects. Major financing deals, regulatory approvals a",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-041",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
+    "summary": "<p>Greece has installed more solar in 10 months than in any previous full year, while curtailment has cut income by 30% for projects on feed-in premiums.</p>\n<p>The post <a href=\"https://www.pv-magazi",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-042",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korean investors buy into Australian solar park with 220 MWh BESS",
+    "summary": "<p>South Korean government institution KIND and power producer KOMIPO have become co-owners of Danish developer European Energy’s 130 MW Winton North solar park and 220 MWh battery in Australia.</p>\n<",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-043",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Chile grid restrictions could increase renewable curtailment by 20%",
+    "summary": "<p>New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "catl-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [
@@ -848,6 +1665,270 @@
       {
         "name": "pv_magazine",
         "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-31-046",
+    "date": "2026-12-31",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Stellantis exits US battery joint venture in USD 812 million Samsung SDI deal - https://internationalfinance.com/",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlVFeHl4UGoxQ2IyRFM5M1V0dzh0dlZjb0U0MVZYZXRaYktYdHBLd3pQZW1aWDFnMzdKcDFKUVZ2bjdhYVZvbk5jR2kwSVBnNk51ZEpLdmNuRGlrRVpuVEM2VnhmNng0QWZvRGFBT3",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlVFeHl4UGoxQ2IyRFM5M1V0dzh0dlZjb0U0MVZYZXRaYktYdHBLd3pQZW1aWDFnMzdKcDFKUVZ2bjdhYVZvbk5jR2kwSVBnNk51ZEpLdmNuRGlrRVpuVEM2VnhmNng0QWZvRGFBT3hFaXNlbmhmS1NTVWhybUpzNVNWUnh4YU5UTk81clVxcmhDUmdNTzFrRkp6eWVNZnVDclN6NXdwSExiVUY2eEZKb21oTGJqVXQyd2hsOQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "eve-2026-12-31-047",
+    "date": "2026-12-31",
+    "companies": [
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EVE Energy Sees 2026 Net Profit Up 46-56% Y/Y - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXZoN2F6UEN1aFQ1VkxQbUlkTGlkSjlicDRuZTg2cGF4cjhSLWM5dmxiZXpRUEJXTTkzZjNvMjQyZ2JicUZ5QzF0MDFHWTdQS096ZmZJbkVkeGR3a0JZTm0xT0p6c29NNEIxbE9pbW",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXZoN2F6UEN1aFQ1VkxQbUlkTGlkSjlicDRuZTg2cGF4cjhSLWM5dmxiZXpRUEJXTTkzZjNvMjQyZ2JicUZ5QzF0MDFHWTdQS096ZmZJbkVkeGR3a0JZTm0xT0p6c29NNEIxbE9pbWxnOWs1dDg4bXdsSVVFcDhxVE1XVnJMMktaejQ1ZVRBajczbTcyOWtWVzZtM0JUQW9EbTRzSlRCRUNjVTV1c2hfNHJIMHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "eve-2026-12-31-048",
+    "date": "2026-12-31",
+    "companies": [
+      "eve"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "EVE Energy (300014.SZ) issued a profit pre-announcement, forecasting net profit attributable to shareholders for 2026 at RMB 6.036 billion to RMB 6.450 billion, representing a year-on-year increase of 46% to 56%. - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3lvRFlEUWZPcUhmNTk2OV9IOFl4MFVja0lTcEw0eEhlRDFqSEUteDI1TkpXaTExRjB6aG5FaWpqQk5jem0zMzJHWXo0TmU3VkRfYWx2bXhwMzJaaGQ0cWdKcnh4VGZlRWswNzNHWk",
+    "sources": [
+      {
+        "name": "eve",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3lvRFlEUWZPcUhmNTk2OV9IOFl4MFVja0lTcEw0eEhlRDFqSEUteDI1TkpXaTExRjB6aG5FaWpqQk5jem0zMzJHWXo0TmU3VkRfYWx2bXhwMzJaaGQ0cWdKcnh4VGZlRWswNzNHWkhudENsQlJEbG1tMV9yaEoxenp1SmJodmJmUDl4Z3lJUXc4QTFTeF9KSzdpejRmTHRYT29YVFhuWXRsQnpFdFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ganfeng-2026-12-31-049",
+    "date": "2026-12-31",
+    "companies": [
+      "ganfeng"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ganfeng Lithium — Energy company - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YnRhZWZ0eERTSUZWcV9QRXQ3bWVHTmxteTdzVUdWaEV4eHBTcVpfNVFKUFdzLUNkaDZXc185YjREbUg0VGZxaFFrV040UE9zeDlPYjlwVGtDdw?oc=5\" target=\"_blank\">Ganfe",
+    "sources": [
+      {
+        "name": "ganfeng",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YnRhZWZ0eERTSUZWcV9QRXQ3bWVHTmxteTdzVUdWaEV4eHBTcVpfNVFKUFdzLUNkaDZXc185YjREbUg0VGZxaFFrV040UE9zeDlPYjlwVGtDdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-31-050",
+    "date": "2026-12-31",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD's battery-charging DiSus-Z suspension is real, but not new - GlobalChinaEV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWhzbHlDMG1vdHZEZkRxeTZ3X0xaYUJkeFpoVGNqU0Q0TjJDd0pVNGM4SVc3ZFN1MGxycC1oa3Q4SF9sS3JSQ19nRzRzSEdnME9zdi02N21MRnRYVFRFYkxxT0FlZjVJMWowSWx2bX",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWhzbHlDMG1vdHZEZkRxeTZ3X0xaYUJkeFpoVGNqU0Q0TjJDd0pVNGM4SVc3ZFN1MGxycC1oa3Q4SF9sS3JSQ19nRzRzSEdnME9zdi02N21MRnRYVFRFYkxxT0FlZjVJMWowSWx2bXZuUE5UMl9jU2U0SWZVUVVpVWFhbUY3MFZ0MktrM0RYRzZZVkFSdnl5bTVGTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-051",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Onvo L60 Drops Cheaper 60-kWh Purchase Option, Raising Entry Price 15% | EV - eletric-vehicles.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGRSQWxuVzdZN2RfRDJ6S1NRTGhDTW1ZOVhsVGZUWV9rSkhPOTJDLXJpd2t1cjZkaTdWYXhBQVZjWUJWSjYtcFBfUmRNYmY5eGw1YnpybEZQMDh0aWYtV0VDRXVrTDFYWHRBSy1SbW",
+    "sources": [
+      {
+        "name": "nio",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGRSQWxuVzdZN2RfRDJ6S1NRTGhDTW1ZOVhsVGZUWV9rSkhPOTJDLXJpd2t1cjZkaTdWYXhBQVZjWUJWSjYtcFBfUmRNYmY5eGw1YnpybEZQMDh0aWYtV0VDRXVrTDFYWHRBSy1SbWQ3ZXJxUlg0ZXpScC1mOVFfYTJ0by1nbWFjdUYwZ0Q2Zjl4R251VUYxei1iblFzMDlYdnlQTjlGbHh6S29ybGpLSw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-052",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+    "summary": "Faster charging, bigger stations, and more retail locations are on the way.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-31-053",
+    "date": "2026-12-31",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+    "summary": "<p>Tesla&#8217;s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite. I&#8217;ve had my Tesla for about a ",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-31-054",
+    "date": "2026-12-31",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+    "summary": "<p>Tesla unveiled Optimus Gen 3 running autonomously on onboard cameras and compute without any teleoperation.</p>\n<p>The post <a href=\"https://www.teslarati.com/tesla-optimus-gen-3-autonomous/\">Tesla",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-055",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
+    "summary": "<p>Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-056",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump & Congress Ban Chinese Cars in USA",
+    "summary": "<p>If you can&#8217;t compete with a major product that&#8217;s very popular around the world, what do you do? If you&#8217;re the USA, you ban the competition. One of the top cleantech stories of the",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-057",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Sans AI Type Face Is AI Resistant",
+    "summary": "<p>AI is eating our brains &#8212; and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will lis",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-058",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
+    "summary": "<p>Scott Cooney recently sat down with Chris Harto of Consumer Reports to talk about Americans&#8217; increasing interest in greater fuel efficiency — thanks to high gas prices — but also the fact tha",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-059",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
+    "summary": "<p>E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG begins in 2027.</p>\n<p>The post <a hre",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
         "type": "rss"
       }
     ]
@@ -2734,6 +3815,146 @@
     ]
   },
   {
+    "id": "samsung_sdi-2026-12-30-099",
+    "date": "2026-12-30",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI Agrees to Pay $812 Million for Full Control of Kokomo Battery Plant - Hoodline",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXFBUGRweFByU0JuX0JwMjRSQVFJSHlfWi10Z01Ld2NjQXdiTTJqR0xaM2hLaHFhbV8zcVdaTzQ5cHIybmdZb2V5YXR1czJoZ2hGVXRTeGw3RzZpdElXLTNwTWk0ZndxTXVzZzJlX2",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXFBUGRweFByU0JuX0JwMjRSQVFJSHlfWi10Z01Ld2NjQXdiTTJqR0xaM2hLaHFhbV8zcVdaTzQ5cHIybmdZb2V5YXR1czJoZ2hGVXRTeGw3RzZpdElXLTNwTWk0ZndxTXVzZzJlX2Z2alB0YXhOd09ZZ2VfNkdjOElUdDhTWFg3VG5OMUxyQ2pjYzhxb3RwVGozcUxCMDl5Nkg5Z0dOSHQ3TkJx?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_sdi-2026-12-30-100",
+    "date": "2026-12-30",
+    "companies": [
+      "samsung_sdi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI to take full control of US battery venture with Stellantis - Merced Sun-Star",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE11NEltNnhwWjZmRFdzX3ozV0VIX1ZjTGtFZzBjV2xyY3NxSVN2V0VLUW4xNUNMYU52WDVPaTh6TzJPZHJ2cmw1b3ZzUWJJeUVBOElENVdvem9PU3RrZ1FabFp2MHREVkp1U0hHR2pWem",
+    "sources": [
+      {
+        "name": "samsung_sdi",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11NEltNnhwWjZmRFdzX3ozV0VIX1ZjTGtFZzBjV2xyY3NxSVN2V0VLUW4xNUNMYU52WDVPaTh6TzJPZHJ2cmw1b3ZzUWJJeUVBOElENVdvem9PU3RrZ1FabFp2MHREVkp1U0hHR2pWemlUZ3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ganfeng-2026-12-30-101",
+    "date": "2026-12-30",
+    "companies": [
+      "ganfeng"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ganfeng Lithium Group Co., Ltd. (GANFENG23.BK) balance sheet - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5RTEczV01fRFRNNVpjWm5TRzM4NVpxQnd3ZjRfMFVzbUEyYVF3ZW53OE04UlI1a2ZSbXVmSXoyck4tc1M3NWpEU3dYR0xhb0Y4bzlMTzlGS2RaZ2kzWmMzNGtHRDVmR0l5aENFSW5iRQ",
+    "sources": [
+      {
+        "name": "ganfeng",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RTEczV01fRFRNNVpjWm5TRzM4NVpxQnd3ZjRfMFVzbUEyYVF3ZW53OE04UlI1a2ZSbXVmSXoyck4tc1M3NWpEU3dYR0xhb0Y4bzlMTzlGS2RaZ2kzWmMzNGtHRDVmR0l5aENFSW5iRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-30-102",
+    "date": "2026-12-30",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Could Rivian Stock Set You Up for Life Now That the R2 Is Its Best Seller? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQOWFYV0YyeGhya1pjYUpqTGMtUEViaXpVcnJoNjUybTIzWmRuaHdTUlRRbnhGOE9YSm10VG1ZWERjLVZsVm9rY0VydElqY29UaVZIcjJHTXNGSHBJb25GcnppQmVaby1hUDl5V2drbl",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOWFYV0YyeGhya1pjYUpqTGMtUEViaXpVcnJoNjUybTIzWmRuaHdTUlRRbnhGOE9YSm10VG1ZWERjLVZsVm9rY0VydElqY29UaVZIcjJHTXNGSHBJb25GcnppQmVaby1hUDl5V2drblFZODJkVGUtOG1jMk5wUHZwc3hEWjNWbXk2SGJfT1d0aExvQkNSb3VJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-30-103",
+    "date": "2026-12-30",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cantor Expects Rivian to Deliver 26,700 EVs in Q4, Cuts 2028 Estimates - eletric-vehicles.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlg3UUVza0k1c1hVT3BvRWs4d0hMUHdfNGFlVmxPYUJpRUkySk0zUTVWdThJMGJCMTlnY2pzZG1YYnNuSzk5LVgyM1QxQTdSY1o0MzVNelByZ1hsdDdlbVVRQk5nQ1FTVVpXN3YyYk",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlg3UUVza0k1c1hVT3BvRWs4d0hMUHdfNGFlVmxPYUJpRUkySk0zUTVWdThJMGJCMTlnY2pzZG1YYnNuSzk5LVgyM1QxQTdSY1o0MzVNelByZ1hsdDdlbVVRQk5nQ1FTVVpXN3YyYk1IdlcxS3BuZmxxNm90VmYtbVVuOWFuMGJrWWVnZy01cWxNdkNVYllzd29rTmRhd0dZamo1QjQ5alY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rivian-2026-12-30-104",
+    "date": "2026-12-30",
+    "companies": [
+      "rivian"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rivian Files ‘Home Base’ Trademark for Two-Way Charger, Backup Battery | EV - eletric-vehicles.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmVsOVBKVlBWQmdYb3dWdnRiV19uWm9aWlFnd0ptM3RTS0hiWGhUN0JVdmdLczExR1U4SEVRd1d5dk1qckllamlVZVFrZmpZaHNUUzkzSi1MaWZJMXRoWWQ3cDJRN0g5djZzNXh1OE",
+    "sources": [
+      {
+        "name": "rivian",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmVsOVBKVlBWQmdYb3dWdnRiV19uWm9aWlFnd0ptM3RTS0hiWGhUN0JVdmdLczExR1U4SEVRd1d5dk1qckllamlVZVFrZmpZaHNUUzkzSi1MaWZJMXRoWWQ3cDJRN0g5djZzNXh1OEFqTnFjS0tmaWVYeGpOZFBYLU45eFY3TDFXNmk1UE1MclgyLWVrN1Z4NDJTSll0V3k5WkNValgtbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-2026-12-30-105",
+    "date": "2026-12-30",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Volkswagen Returns To Up Name For New Urban Budget EV - Forbes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkVQSTBZRC1wdVFvSUdUdndzZy12bndYb2pkVDlieFJ5RGlVZlMwZlVpZFpRbndWQVkwOWhYQnRDeTU2YThMbXNaX19BenhnVFYxamNxUGFRc2FJMWVZZEhXdktfNm10V1BlYXlqRm",
+    "sources": [
+      {
+        "name": "volkswagen",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkVQSTBZRC1wdVFvSUdUdndzZy12bndYb2pkVDlieFJ5RGlVZlMwZlVpZFpRbndWQVkwOWhYQnRDeTU2YThMbXNaX19BenhnVFYxamNxUGFRc2FJMWVZZEhXdktfNm10V1BlYXlqRm9OcW5jOW5nZ0h6SXZzekpfUFd1STdLZ3J4c1d6MlhLU19XN292Yl9xSDVJSnllclpqWWstUURtdklPd0k4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "catl-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [
@@ -4399,6 +5620,26 @@
     ]
   },
   {
+    "id": "volkswagen-2026-12-29-086",
+    "date": "2026-12-29",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "ID. EVERY1 becomes ID. Up - Volkswagen Newsroom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1h3cnJsbXdUYzJIa3VUd3ljNDFjdnRMZ3ZfYnFRLVYzVDJpRkd4MldJX2ZoVktpVWF4ZzBzTGd1X0pSYnFWV3VWRGJSN2JJTGdmZXZySXNlN0lVRkdlbnh4d2pxVVNtak8wSmlRVm",
+    "sources": [
+      {
+        "name": "volkswagen",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1h3cnJsbXdUYzJIa3VUd3ljNDFjdnRMZ3ZfYnFRLVYzVDJpRkd4MldJX2ZoVktpVWF4ZzBzTGd1X0pSYnFWV3VWRGJSN2JJTGdmZXZySXNlN0lVRkdlbnh4d2pxVVNtak8wSmlRVmhoTU1jbmhHZlptcGRoNVF3b05mcmFsYU1jVW1v?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "catl-2026-12-28-001",
     "date": "2026-12-28",
     "companies": [
@@ -5438,6 +6679,26 @@
       {
         "name": "volkswagen",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVjRoRndMQ3lidlhMZkppX0w2ZkpZSzV6VlNPUHdCaGNneXVCWUpGTEsyZGtDM3I3cGxxTGQxdC1zSV9wcFotRW9fQkxQUnR3OHVCSjlzNG42TkpwZ1RzQkk4LVBlcnRCYTJfTTdva0RCZmxNNm5ZMEg2U200V2Z5Q3BicENISWEyXzVZajBfSjE0d2pPdUZjd3VadUZSUWVf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sk_on-2026-12-28-055",
+    "date": "2026-12-28",
+    "companies": [
+      "sk_on"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "SK On Delays Korea EV Battery Plant Expansion Again, to End of 2027 - eletric-vehicles.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOSkxRZWdyMXl6VU1Uc0pScDdRUE5rdFByeEpkY0JkYnFGbXdnQXNDZjljU0UyeGlLUEI4ZGtWNHZkVnFxOHAzdTBDRlpMV0lsdlduMXUwblJxUkxmSUhrSjl6c2E1b1NRR2wxWlJYc3",
+    "sources": [
+      {
+        "name": "sk_on",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSkxRZWdyMXl6VU1Uc0pScDdRUE5rdFByeEpkY0JkYnFGbXdnQXNDZjljU0UyeGlLUEI4ZGtWNHZkVnFxOHAzdTBDRlpMV0lsdlduMXUwblJxUkxmSUhrSjl6c2E1b1NRR2wxWlJYc3Fjc2VvYzBxTXdxc2dYWGRsSVdYSjJVa3hWVklkcEpnbHc1ckxIVFViVFFaNmc2VkFUS1MwWW9TOA?oc=5",
         "type": "rss"
       }
     ]

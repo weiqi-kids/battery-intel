@@ -1,0 +1,259 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:28:58.179585Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nio-2027-01-01-004",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "China EV Makers BYD, XPeng, Nio Report Record Sales With Tesla Deliveries Due - Investor's Business Daily",
+      "companies": [
+        "nio",
+        "tesla",
+        "byd"
+      ],
+      "related": {
+        "customers": [
+          "tesla"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnQ4d3FOTGhUUndXQzRhNGV4bDhNb2FGdGxUY2pEV2swZElVNUZWRFdTUWZYVGhHYnVYcWdYR2Q5N2pteHNTeTRmTmNhck5NWUNNNE1IRkYwXzZ3Z2lfMkRGMnZXX2pPM0M4T25XZENUR3Zac0ZaNzRzSmprR3ZjYVE0RHBkb05mOXlDdUgwSnFEZWpBNFE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tesla-2027-01-01-035",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update",
+      "companies": [
+        "tesla",
+        "byd"
+      ],
+      "related": {
+        "customers": [
+          "tesla"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_sales",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.83
+      },
+      "source_url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/"
+    },
+    {
+      "rank": 3,
+      "event_id": "nio-2027-01-01-012",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "NIO delivers record 404,451 cars in 2026, beating Q4 guidance - GlobalChinaEV",
+      "companies": [
+        "nio"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTNVOUowU1duZW1ZZWFvdUhFWVhZc1BGQ29ldHZRYkYwelcxYllTYW9TbHF2MEhyM000djUxYTd4eUYwWDJ2N1F4TW43NjlCTFp0dzRPTy1FTXBvY1l0RUNnME5FcGtiNVZQX0dWdDBPcVg5Z3B3VzluVlRGMnpvWk5RVEFYZ1BVZDJhcG5qSmYwRWpTbkVPci1B?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2027-01-01-018",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Roundup: China EV deliveries in December 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/?ref=rss"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2027-01-01-023",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Geely Auto sells 262,632 cars in December, sets 2027 sales target at 3.5 million",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target/?ref=rss"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 41,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.18,
+      "sentiment_7d_avg": null
+    },
+    "ev_sales": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.28,
+      "sentiment_7d_avg": null
+    },
+    "lithium_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "byd",
+      "to": "tesla",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "ev_sales"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 43,
+    "sentiment_distribution": {
+      "positive": 10,
+      "neutral": 31,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "nio",
+        "count": 13
+      },
+      {
+        "id": "byd",
+        "count": 4
+      },
+      {
+        "id": "tesla",
+        "count": 3
+      },
+      {
+        "id": "volkswagen",
+        "count": 2
+      },
+      {
+        "id": "rivian",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 41
+      },
+      {
+        "id": "ev_sales",
+        "count": 3
+      },
+      {
+        "id": "lithium_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 414,
+    "dup_title": 260,
+    "too_old": 57,
+    "gate1_blocked": 9,
+    "gate2_blocked": 22,
+    "passed": 66,
+    "pass_rate": "42.9%",
+    "gate2_block_rate": "14.3%",
+    "gate2_samples": [
+      "Pilbara Minerals Ltd (PLR.HM) Seasonal returns chart - Yahoo Finance UK",
+      "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance UK",
+      "Rivian R2 Owners Lose Heat to Thermal Faults, Some Get New Compressors - eletric-vehicles.com",
+      "Rivian R2 With In-House Chip May Come Without LiDAR: Report - eletric-vehicles.com",
+      "Rivian's Gift That Keeps on Giving -- Until It Doesn't - The Globe and Mail"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 43 則事件，焦點為蔚來、比亞迪、特斯拉相關動態：「China EV Makers BYD, XPeng, Nio Report Record Sales With ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "China EV Makers BYD, XPeng, Nio Report Record Sales With Tesla Deliveries Due...（電池產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update（電動車銷量、電池產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "電動車銷量持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 414,
+  "dup_title": 260,
+  "no_date": 0,
+  "too_old": 57,
+  "gate1_fail": 9,
+  "gate2_fail": 22,
+  "passed": 66,
+  "gate2_samples": [
+    "Pilbara Minerals Ltd (PLR.HM) Seasonal returns chart - Yahoo Finance UK",
+    "Pilbara Minerals Ltd (PLR.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Rivian R2 Owners Lose Heat to Thermal Faults, Some Get New Compressors - eletric-vehicles.com",
+    "Rivian R2 With In-House Chip May Come Without LiDAR: Report - eletric-vehicles.com",
+    "Rivian's Gift That Keeps on Giving -- Until It Doesn't - The Globe and Mail"
+  ]
+}
